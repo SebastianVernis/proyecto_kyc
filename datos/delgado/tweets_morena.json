@@ -1,0 +1,1692 @@
+[
+ {
+  "type": "tweet",
+  "id": "2114393544026693770",
+  "url": "https://x.com/Oscargaleas2hp/status/2114393544026693770",
+  "twitterUrl": "https://twitter.com/Oscargaleas2hp/status/2114393544026693770",
+  "text": "@euripidesf @realDonaldTrump Además tu cabrón representas a lo más corrupto de lo corrupto no mames Mario Delgado traicionó hasta a Ebrard wey! Se ganó la presidencia de morena a billetazos del narco cuando estaban tu y el en San Lázaro, luego en morena y tú cómo su abogado siguieron corrompiendo elecciones.",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 4,
+  "quoteCount": 0,
+  "viewCount": 113,
+  "createdAt": "Sun Oct 25 16:27:59 +0000 2026",
+  "lang": "es",
+  "bookmarkCount": 0,
+  "isReply": true,
+  "possiblySensitive": false,
+  "inReplyToId": "2114320084659564830",
+  "conversationId": "2114320084659564830",
+  "displayTextRange": [
+   29,
+   309
+  ],
+  "inReplyToUserId": "82218129",
+  "inReplyToUsername": "euripidesf",
+  "author": {
+   "type": "user",
+   "userName": "Oscargaleas2hp",
+   "url": "https://x.com/Oscargaleas2hp",
+   "twitterUrl": "https://twitter.com/Oscargaleas2hp",
+   "id": "2098304726928371713",
+   "name": "Oscar galeana",
+   "isVerified": false,
+   "isBlueVerified": false,
+   "verifiedType": null,
+   "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+   "coverPicture": "",
+   "description": "",
+   "location": "",
+   "followers": 39,
+   "following": 73,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": false,
+   "createdAt": "Fri Sep 11 06:57:17 +0000 2026",
+   "entities": {
+    "description": {}
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 3885,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 31,
+   "statusesCount": 4307,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [],
+   "profile_bio": {
+    "description": "",
+    "entities": {
+     "description": {}
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {},
+  "card": null,
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "82218129",
+     "indices": [
+      0,
+      11
+     ],
+     "name": "euripides flores",
+     "screen_name": "euripidesf"
+    },
+    {
+     "id_str": "25073877",
+     "indices": [
+      12,
+      28
+     ],
+     "name": "Donald J. Trump",
+     "screen_name": "realDonaldTrump"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "quoted_tweet": null,
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ },
+ {
+  "type": "tweet",
+  "id": "2073879806874095667",
+  "url": "https://x.com/marin_serg54143/status/2073879806874095667",
+  "twitterUrl": "https://twitter.com/marin_serg54143/status/2073879806874095667",
+  "text": "#ÚLTIMAHORA : Trasciende que el abogado del #ChapoGuzmán ya entregó una lista de 32 políticos de Morena vinculados con el Narco ; López Obrador , Adan López Hernández, Andrés López Beltrán, Rubén Rocha Moya y Américo Villarreal encabezan la lista ; le siguen Mario Delgado y Jesús Ramírez Cuevas . Ya quiero ver la mañanera del lunes !\n#Mexico #Narco \n#MexicoDaVergüenza \n#MexicoNarcoGobierno",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 2,
+  "quoteCount": 0,
+  "viewCount": 147,
+  "createdAt": "Sun Jul 05 21:20:51 +0000 2026",
+  "lang": "es",
+  "bookmarkCount": 0,
+  "isReply": false,
+  "possiblySensitive": false,
+  "inReplyToId": null,
+  "conversationId": "2073879806874095667",
+  "displayTextRange": [
+   0,
+   280
+  ],
+  "inReplyToUserId": null,
+  "inReplyToUsername": null,
+  "author": {
+   "type": "user",
+   "userName": "marin_serg54143",
+   "url": "https://x.com/marin_serg54143",
+   "twitterUrl": "https://twitter.com/marin_serg54143",
+   "id": "2011827864543641603",
+   "name": "Sergio Marín",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "verifiedType": null,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2131347294750453760/w0nStQVw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/2011827864543641603/1781174312",
+   "description": "Salsero y Bailo Tango desde los 15 años \nAmo buena comida  buen vino , en compañía de mi Esposa y mis 2 hijas . Abstenerse zorros\n💯% anticorreista .",
+   "location": "",
+   "followers": 1972,
+   "following": 1220,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": false,
+   "createdAt": "Thu Jan 15 15:48:58 +0000 2026",
+   "entities": {
+    "description": {}
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 29082,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 17110,
+   "statusesCount": 24289,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2131534185915633937"
+   ],
+   "profile_bio": {
+    "description": "Salsero y Bailo Tango desde los 15 años \nAmo buena comida  buen vino , en compañía de mi Esposa y mis 2 hijas . Abstenerse zorros\n💯% anticorreista .",
+    "entities": {
+     "description": {}
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/L9yfMKJ4cJ",
+     "expanded_url": "https://x.com/marin_serg54143/status/2073879806874095667/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
+      }
+     },
+     "id_str": "2073879801593470976",
+     "indices": [
+      281,
+      304
+     ],
+     "media_key": "3_2073879801593470976",
+     "media_results": {
+      "result": {
+       "media_key": "3_2073879801593470976"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HMfmsRDWIAAh6Ti.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 538,
+        "w": 960,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 951,
+        "w": 951,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 951,
+        "w": 834,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 951,
+        "w": 476,
+        "x": 26,
+        "y": 0
+       },
+       {
+        "h": 951,
+        "w": 960,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 951,
+      "width": 960
+     },
+     "sizes": {
+      "large": {
+       "h": 951,
+       "resize": "fit",
+       "w": 960
+      },
+      "medium": {
+       "h": 951,
+       "resize": "fit",
+       "w": 960
+      },
+      "small": {
+       "h": 674,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/L9yfMKJ4cJ"
+    }
+   ]
+  },
+  "card": null,
+  "place": {},
+  "entities": {
+   "hashtags": [
+    {
+     "indices": [
+      0,
+      11
+     ],
+     "text": "ÚLTIMAHORA"
+    },
+    {
+     "indices": [
+      44,
+      56
+     ],
+     "text": "ChapoGuzmán"
+    },
+    {
+     "indices": [
+      336,
+      343
+     ],
+     "text": "Mexico"
+    },
+    {
+     "indices": [
+      344,
+      350
+     ],
+     "text": "Narco"
+    },
+    {
+     "indices": [
+      352,
+      370
+     ],
+     "text": "MexicoDaVergüenza"
+    },
+    {
+     "indices": [
+      372,
+      392
+     ],
+     "text": "MexicoNarcoGobierno"
+    }
+   ],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": []
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "quoted_tweet": null,
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ },
+ {
+  "type": "tweet",
+  "id": "2073565323517653152",
+  "url": "https://x.com/mario_dico50/status/2073565323517653152",
+  "twitterUrl": "https://twitter.com/mario_dico50/status/2073565323517653152",
+  "text": "🔴 ÚLTIMA HORA : Trasciende que el abogado del Chapo Guzmán ya entregó una lista de 32 políticos de Morena vinculados con el Narco ; López Obrador , Adan López Hernández, Andrés López Beltrán, Rubén Rocha Moya y Américo Villarreal encabezan la lista ; le siguen Mario Delgado y Jesús Ramírez Cuevas . Ya quiero ver la mañanera del lunes !",
+  "source": "",
+  "retweetCount": 4937,
+  "replyCount": 517,
+  "likeCount": 13681,
+  "quoteCount": 45,
+  "viewCount": 279927,
+  "createdAt": "Sun Jul 05 00:31:12 +0000 2026",
+  "lang": "es",
+  "bookmarkCount": 250,
+  "isReply": false,
+  "possiblySensitive": false,
+  "inReplyToId": null,
+  "conversationId": "2073565323517653152",
+  "displayTextRange": [
+   0,
+   276
+  ],
+  "inReplyToUserId": null,
+  "inReplyToUsername": null,
+  "author": {
+   "type": "user",
+   "userName": "mario_dico50",
+   "url": "https://x.com/mario_dico50",
+   "twitterUrl": "https://twitter.com/mario_dico50",
+   "id": "155342172",
+   "name": "Mario Di Costanzo",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "verifiedType": null,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1065392585705959424/VMW2VCGF_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/155342172/1635738582",
+   "description": "Analista financiero, politólogo, economista, comprometido con los Mexicanos y vocero 🇲🇽.",
+   "location": "",
+   "followers": 314135,
+   "following": 10783,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": false,
+   "createdAt": "Sun Jun 13 21:49:15 +0000 2010",
+   "entities": {
+    "description": {}
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 8767,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 17473,
+   "statusesCount": 61774,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [],
+   "profile_bio": {
+    "description": "Analista financiero, politólogo, economista, comprometido con los Mexicanos y vocero 🇲🇽.",
+    "entities": {
+     "description": {}
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {},
+  "card": null,
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": []
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "quoted_tweet": null,
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ },
+ {
+  "type": "tweet",
+  "id": "2052264617099886779",
+  "url": "https://x.com/Mex_Liber1/status/2052264617099886779",
+  "twitterUrl": "https://twitter.com/Mex_Liber1/status/2052264617099886779",
+  "text": "#SiguesTuAMLO\n#SiguesTuClaudia\n\n\"LA LICENCIA DE IMPUNIDAD: MORENA® — EL PARTIDO QUE SÍ CUBRE TODO\"\n\n**POSTLANDIA | Periodismo sin permiso**\n\nPorque en este país, la diferencia entre un criminal y un servidor público es simplemente un proceso de afiliación partidista.\n\nImagínese usted, ciudadano honesto, agobiado por las presiones cotidianas de la vida legal. Paga impuestos. Respeta semáforos. Declara lo que gana. Y aun así, no llega a fin de mes.\n\nAhora imagínese a Rubén Rocha Moya.\n\nEl gobernador de Sinaloa —ese estado que casualmente también gobierna otra organización con estructura de mando, territorio controlado y nómina propia— no tiene ese problema. Porque Rubén Rocha Moya descubrió hace tiempo lo que usted, ciudadano cándido, todavía no entiende: **en México, el escudo más efectivo contra la justicia no es un abogado. Es una credencial de Morena.**\n\nY no es metáfora. Es política pública.\n\n El Procedimiento Oficial (No Escrito, Pero Universalmente Comprendido)\n\nEl mecanismo de impunidad morenista no es tosco ni improvisado. Al contrario: es un sistema de protección institucional con pasos tan claros que podrían publicarse en el Diario Oficial de la Federación, si tuvieran el mínimo de descaro para hacerlo.\n\n**Paso 1: La Señalización Pública.**\nAlguien con credenciales, documentos o simplemente ojos, señala al funcionario. Periodistas, jueces, fiscales extranjeros, testimonios bajo juramento, fotografías, audios, videos. No importa el volumen de evidencia. El procedimiento morenista ante la evidencia es invariable: **ignorarla con la serenidad de quien sabe que el árbitro juega en su equipo.**\n\n**Paso 2: La Victimización Instantánea.**\nEl señalado activa de inmediato el protocolo de conversión narrativa. Ya no es un presunto cómplice del crimen organizado. Ahora es **una víctima de la guerra sucia**, un servidor público atacado por \"las élites\", \"los conservadores\", \"los fifís\", \"el imperialismo mediático\" o cualquier otro enemigo imaginario que ese día resulte conveniente. Mario Delgado firma el comunicado. La Cuarta Transformación cierra filas. Los diputados aplauden.\n\n**Paso 3: La Investigación que Investiga Nada.**\nLa Fiscalía General de la República —ese organismo teóricamente autónomo que en la práctica funciona como departamento de recursos humanos del Ejecutivo— abre una carpeta de investigación. La carpeta se llena de papel. El papel se archiva. El archivo se olvida. El funcionario sigue en su puesto. Nadie se inmuta porque **en Morena, abrir una investigación es precisamente el mecanismo para cerrar el asunto.**\n\n**Paso 4: El Ascenso por Méritos.**\nEste es el paso que verdaderamente distingue al sistema morenista de sus equivalentes internacionales. Mientras que en otros regímenes el funcionario señalado al menos simula discreción, aquí ocurre algo más audaz: **el señalado frecuentemente asciende.** Porque en la lógica interna del partido, quien ha sobrevivido un escándalo sin consecuencias ha demostrado lealtad, resiliencia y —sobre todo— que conoce la ubicación de suficientes esqueletos ajenos como para garantizar su propia intocabilidad.\n\nEl Catálogo de Servicios\n\nLa licencia morenista, como todo buen producto del mercado informal mexicano, viene en distintas presentaciones según las necesidades del cliente:\n\n**Licencia Básica (Gobernador con Señalamientos Narco):** Incluye protección mediática, silencio de la fiscalía estatal, descrédito automático de cualquier periodista que publique evidencias y acceso a conferencias mañaneras donde el Presidente Federal menciona su nombre con afecto. *Ideal para mercados como Sinaloa.*",
+  "source": "",
+  "retweetCount": 21,
+  "replyCount": 3,
+  "likeCount": 25,
+  "quoteCount": 0,
+  "viewCount": 266,
+  "createdAt": "Thu May 07 05:49:48 +0000 2026",
+  "lang": "es",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "possiblySensitive": false,
+  "inReplyToId": null,
+  "conversationId": "2052264617099886779",
+  "displayTextRange": [
+   0,
+   278
+  ],
+  "inReplyToUserId": null,
+  "inReplyToUsername": null,
+  "author": {
+   "type": "user",
+   "userName": "Mex_Liber1",
+   "url": "https://x.com/Mex_Liber1",
+   "twitterUrl": "https://twitter.com/Mex_Liber1",
+   "id": "1209825991671140358",
+   "name": "José Manuel Padron",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "verifiedType": null,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1432925999499554819/h_kflsFw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1209825991671140358/1664429272",
+   "description": "UNAM, Administrador, Antiamlo anticomunista, fuera gobierno narcochavista.",
+   "location": "",
+   "followers": 55369,
+   "following": 48468,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": false,
+   "createdAt": "Wed Dec 25 13:20:06 +0000 2019",
+   "entities": {
+    "description": {}
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 837339,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 15433,
+   "statusesCount": 913978,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [],
+   "profile_bio": {
+    "description": "UNAM, Administrador, Antiamlo anticomunista, fuera gobierno narcochavista.",
+    "entities": {
+     "description": {}
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "additional_media_info": {
+      "monetizable": false
+     },
+     "display_url": "pic.x.com/q9sP4sAJcf",
+     "expanded_url": "https://x.com/Mex_Liber1/status/2052264617099886779/video/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "id_str": "2052264588821835778",
+     "indices": [
+      279,
+      302
+     ],
+     "media_key": "7_2052264588821835778",
+     "media_results": {
+      "result": {
+       "media_key": "7_2052264588821835778"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/2052264588821835778/pu/img/U3lC5kDfyXYA1mYa.jpg",
+     "original_info": {
+      "focus_rects": [],
+      "height": 1024,
+      "width": 576
+     },
+     "sizes": {
+      "large": {
+       "h": 1024,
+       "resize": "fit",
+       "w": 576
+      },
+      "medium": {
+       "h": 1024,
+       "resize": "fit",
+       "w": 576
+      },
+      "small": {
+       "h": 680,
+       "resize": "fit",
+       "w": 383
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "video",
+     "url": "https://t.co/q9sP4sAJcf",
+     "video_info": {
+      "aspect_ratio": [
+       9,
+       16
+      ],
+      "duration_millis": 26354,
+      "variants": [
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/ext_tw_video/2052264588821835778/pu/pl/osjt58bnW6FMA5vB.m3u8"
+       },
+       {
+        "bitrate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/2052264588821835778/pu/vid/avc1/320x568/d0scPtsT2lepeWDl.mp4"
+       },
+       {
+        "bitrate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/2052264588821835778/pu/vid/avc1/480x852/vFwfOzad4e9i10vF.mp4"
+       },
+       {
+        "bitrate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/2052264588821835778/pu/vid/avc1/576x1024/GDw8O9WZ7_64eb1l.mp4"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "card": null,
+  "place": {},
+  "entities": {
+   "hashtags": [
+    {
+     "indices": [
+      0,
+      13
+     ],
+     "text": "SiguesTuAMLO"
+    },
+    {
+     "indices": [
+      14,
+      30
+     ],
+     "text": "SiguesTuClaudia"
+    }
+   ],
+   "symbols": [],
+   "timestamps": [],
+   "urls": [],
+   "user_mentions": []
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "quoted_tweet": null,
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ },
+ {
+  "type": "tweet",
+  "id": "2044772233587961963",
+  "url": "https://x.com/JJDiazMachuca/status/2044772233587961963",
+  "twitterUrl": "https://twitter.com/JJDiazMachuca/status/2044772233587961963",
+  "text": "¡LA NARCOPOLÍTICA DE LA 4T AL DESNUDO! 🚨🇲🇽🇺🇸 El abogado del Z-40 y su pase VIP a Palacio.\n\nLa columna de @hdemauleon hoy es una bomba: Juan Pablo Penilla, abogado del sanguinario líder de Los Zetas, Miguel Ángel Treviño (Z-40), no solo frenó 70 veces su extradición, sino que se codeaba con toda la élite de Morena.\n\n¿Quién es Penilla y por qué hace temblar al régimen?\n\n📍 El enlace con el narco: Sancionado por la OFAC de EE. UU., es señalado como intermediario del Cártel del Noreste y operador de una red de lavado en casinos que servían hasta como centros de tortura.\n\n📍 Fotos con \"todos\": No era un desconocido. Existen más de 40 fotos de él con Claudia Sheinbaum, Arturo Zaldívar, Mario Delgado, Ricardo Monreal y hasta Adán Augusto López. En Gobernación, con Olga Sánchez Cordero, hasta \"analizaba estrategias de justicia\". 🤡\n\n📍 Asesor de Américo Villarreal: Aunque lo nieguen, fue nombrado asesor honorífico del gobernador de Tamaulipas y premiado dos veces en el Congreso por Morena con el galardón \"Pro Humanitas\". ¡Vaya humanidad!\n\n📍 La propuesta de amnistía: Penilla fue quien llevó a AMLO la oferta del Z-40: \"pacificar\" Tamaulipas a cambio de no ser extraditado. Una pieza clave en la fallida estrategia de abrazos y \"paz\" negociada con el crimen.\n\nHoy, Estados Unidos lo considera colaborador de una organización terrorista. Lo grave: cualquier político que haya tenido tratos con él está bajo la mira de la justicia estadounidense.\n\nPenilla tiene información de todos los frentes, y todos apuntan al mismo partido y al mismo sexenio. Las aguas de la narcopolítica están más turbias que nunca.\n\n¿Es esta la verdadera cara de la \"Transformación\"? ¿Una alianza de escritorio con los peores criminales del país? \n\n#Z40 #Morena #Narcopolítica #Corrupción #México #Noticias #AméricoVillarreal #4T \n\nhttps://t.co/shsqBX0jGJ",
+  "source": "",
+  "retweetCount": 5,
+  "replyCount": 0,
+  "likeCount": 15,
+  "quoteCount": 1,
+  "viewCount": 2038,
+  "createdAt": "Thu Apr 16 13:37:45 +0000 2026",
+  "lang": "es",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "possiblySensitive": false,
+  "inReplyToId": null,
+  "conversationId": "2044772233587961963",
+  "displayTextRange": [
+   0,
+   278
+  ],
+  "inReplyToUserId": null,
+  "inReplyToUsername": null,
+  "author": {
+   "type": "user",
+   "userName": "JJDiazMachuca",
+   "url": "https://x.com/JJDiazMachuca",
+   "twitterUrl": "https://twitter.com/JJDiazMachuca",
+   "id": "1005155561313308672",
+   "name": "José Díaz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "verifiedType": null,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2085597926907133952/NFbCef8a_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1005155561313308672/1785447961",
+   "description": "“Ciudadano. Analizo y exhibo lo que el poder no quiere que veas. Sin concesiones.”",
+   "location": "",
+   "followers": 235974,
+   "following": 28247,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": false,
+   "createdAt": "Fri Jun 08 18:32:15 +0000 2018",
+   "entities": {
+    "description": {}
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 459185,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 79619,
+   "statusesCount": 157638,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2130313406355796135"
+   ],
+   "profile_bio": {
+    "description": "“Ciudadano. Analizo y exhibo lo que el poder no quiere que veas. Sin concesiones.”",
+    "entities": {
+     "description": {}
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {},
+  "card": {
+   "binding_values": [
+    {
+     "key": "description",
+     "value": {
+      "string_value": "Como abogado de narcotraficantes, Juan Pablo Penilla tiene información en varios frentes. Y todos apuntan al mismo sitio, al mismo partido, al mismo sexenio",
+      "type": "STRING"
+     }
+    },
+    {
+     "key": "domain",
+     "value": {
+      "string_value": "www.eluniversal.com.mx",
+      "type": "STRING"
+     }
+    },
+    {
+     "key": "site",
+     "value": {
+      "scribe_key": "publisher_id",
+      "type": "USER",
+      "user_value": {
+       "id_str": "16676396",
+       "path": []
+      }
+     }
+    },
+    {
+     "key": "creator",
+     "value": {
+      "type": "USER",
+      "user_value": {
+       "id_str": "16676396",
+       "path": []
+      }
+     }
+    },
+    {
+     "key": "vanity_url",
+     "value": {
+      "scribe_key": "vanity_url",
+      "string_value": "eluniversal.com.mx",
+      "type": "STRING"
+     }
+    },
+    {
+     "key": "title",
+     "value": {
+      "string_value": "El abogado del Z-40 agita las aguas de la narcopolítica, escribe Héctor De Mauleón",
+      "type": "STRING"
+     }
+    },
+    {
+     "key": "card_url",
+     "value": {
+      "scribe_key": "card_url",
+      "string_value": "https://t.co/shsqBX0jGJ",
+      "type": "STRING"
+     }
+    }
+   ],
+   "card_platform": {
+    "platform": {
+     "audience": {
+      "name": "production"
+     },
+     "device": {
+      "name": "Swift",
+      "version": "12"
+     }
+    }
+   },
+   "name": "summary_large_image",
+   "url": "https://t.co/shsqBX0jGJ",
+   "user_refs_results": [
+    {
+     "result": {
+      "__typename": "User",
+      "affiliates_highlighted_label": {},
+      "avatar": {
+       "image_url": "https://pbs.twimg.com/profile_images/1290059307195670529/BniAB8VL_normal.jpg"
+      },
+      "core": {
+       "created_at": "Fri Oct 10 00:09:06 +0000 2008",
+       "name": "El Universal",
+       "screen_name": "El_Universal_Mx"
+      },
+      "dm_permissions": {
+       "can_dm": false
+      },
+      "follow_request_sent": false,
+      "has_graduated_access": true,
+      "id": "VXNlcjoxNjY3NjM5Ng==",
+      "is_blue_verified": true,
+      "legacy": {
+       "default_profile": false,
+       "default_profile_image": false,
+       "description": "Sigue el canal de EL UNIVERSAL MX - Noticias en WhatsApp: https://t.co/X0tZQ46F4p",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "whatsapp.com/channel/0029Va…",
+           "expanded_url": "https://whatsapp.com/channel/0029Va4lfJc1CYoM1R8IT71e",
+           "indices": [
+            58,
+            81
+           ],
+           "url": "https://t.co/X0tZQ46F4p"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "eluniversal.com.mx",
+           "expanded_url": "http://www.eluniversal.com.mx",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/qbK5igI6xs"
+          }
+         ]
+        }
+       },
+       "fast_followers_count": 0,
+       "favourites_count": 27570,
+       "follow_request_sent": false,
+       "followers_count": 8110874,
+       "friends_count": 13737,
+       "has_custom_timelines": true,
+       "is_translator": false,
+       "listed_count": 24525,
+       "media_count": 348528,
+       "needs_phone_verification": false,
+       "normal_followers_count": 8110874,
+       "notifications": false,
+       "possibly_sensitive": false,
+       "profile_banner_url": "https://pbs.twimg.com/profile_banners/16676396/1681503943",
+       "profile_interstitial_type": "",
+       "statuses_count": 1520131,
+       "time_zone": "",
+       "translator_type": "none",
+       "url": "https://t.co/qbK5igI6xs",
+       "utc_offset": 0,
+       "want_retweets": false,
+       "withheld_description": "",
+       "withheld_scope": ""
+      },
+      "location": {
+       "location": "Centro de la Ciudad de México"
+      },
+      "media_permissions": {
+       "can_media_tag": true
+      },
+      "parody_commentary_fan_label": "None",
+      "privacy": {
+       "protected": false
+      },
+      "professional": {
+       "category": [
+        {
+         "icon_name": "IconBriefcaseStroke",
+         "id": 580,
+         "name": "Media & News Company"
+        }
+       ],
+       "professional_type": "Business",
+       "rest_id": "1491959300847292432"
+      },
+      "profile_bio": {
+       "description": "Sigue el canal de EL UNIVERSAL MX - Noticias en WhatsApp: https://t.co/X0tZQ46F4p"
+      },
+      "profile_description_language": "es",
+      "profile_image_shape": "Circle",
+      "relationship_perspectives": {
+       "blocked_by": false,
+       "blocking": false,
+       "followed_by": false,
+       "following": false,
+       "muting": false
+      },
+      "rest_id": "16676396",
+      "super_follow_eligible": false,
+      "super_followed_by": false,
+      "super_following": false,
+      "verification": {
+       "verified": false
+      }
+     }
+    },
+    {
+     "result": {
+      "__typename": "User",
+      "affiliates_highlighted_label": {},
+      "avatar": {
+       "image_url": "https://pbs.twimg.com/profile_images/1290059307195670529/BniAB8VL_normal.jpg"
+      },
+      "core": {
+       "created_at": "Fri Oct 10 00:09:06 +0000 2008",
+       "name": "El Universal",
+       "screen_name": "El_Universal_Mx"
+      },
+      "dm_permissions": {
+       "can_dm": false
+      },
+      "follow_request_sent": false,
+      "has_graduated_access": true,
+      "id": "VXNlcjoxNjY3NjM5Ng==",
+      "is_blue_verified": true,
+      "legacy": {
+       "default_profile": false,
+       "default_profile_image": false,
+       "description": "Sigue el canal de EL UNIVERSAL MX - Noticias en WhatsApp: https://t.co/X0tZQ46F4p",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "whatsapp.com/channel/0029Va…",
+           "expanded_url": "https://whatsapp.com/channel/0029Va4lfJc1CYoM1R8IT71e",
+           "indices": [
+            58,
+            81
+           ],
+           "url": "https://t.co/X0tZQ46F4p"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "eluniversal.com.mx",
+           "expanded_url": "http://www.eluniversal.com.mx",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/qbK5igI6xs"
+          }
+         ]
+        }
+       },
+       "fast_followers_count": 0,
+       "favourites_count": 27570,
+       "follow_request_sent": false,
+       "followers_count": 8110874,
+       "friends_count": 13737,
+       "has_custom_timelines": true,
+       "is_translator": false,
+       "listed_count": 24525,
+       "media_count": 348528,
+       "needs_phone_verification": false,
+       "normal_followers_count": 8110874,
+       "notifications": false,
+       "possibly_sensitive": false,
+       "profile_banner_url": "https://pbs.twimg.com/profile_banners/16676396/1681503943",
+       "profile_interstitial_type": "",
+       "statuses_count": 1520131,
+       "time_zone": "",
+       "translator_type": "none",
+       "url": "https://t.co/qbK5igI6xs",
+       "utc_offset": 0,
+       "want_retweets": false,
+       "withheld_description": "",
+       "withheld_scope": ""
+      },
+      "location": {
+       "location": "Centro de la Ciudad de México"
+      },
+      "media_permissions": {
+       "can_media_tag": true
+      },
+      "parody_commentary_fan_label": "None",
+      "privacy": {
+       "protected": false
+      },
+      "professional": {
+       "category": [
+        {
+         "icon_name": "IconBriefcaseStroke",
+         "id": 580,
+         "name": "Media & News Company"
+        }
+       ],
+       "professional_type": "Business",
+       "rest_id": "1491959300847292432"
+      },
+      "profile_bio": {
+       "description": "Sigue el canal de EL UNIVERSAL MX - Noticias en WhatsApp: https://t.co/X0tZQ46F4p"
+      },
+      "profile_description_language": "es",
+      "profile_image_shape": "Circle",
+      "relationship_perspectives": {
+       "blocked_by": false,
+       "blocking": false,
+       "followed_by": false,
+       "following": false,
+       "muting": false
+      },
+      "rest_id": "16676396",
+      "super_follow_eligible": false,
+      "super_followed_by": false,
+      "super_following": false,
+      "verification": {
+       "verified": false
+      }
+     }
+    }
+   ]
+  },
+  "place": {},
+  "entities": {
+   "hashtags": [
+    {
+     "indices": [
+      1726,
+      1730
+     ],
+     "text": "Z40"
+    },
+    {
+     "indices": [
+      1731,
+      1738
+     ],
+     "text": "Morena"
+    },
+    {
+     "indices": [
+      1739,
+      1753
+     ],
+     "text": "Narcopolítica"
+    },
+    {
+     "indices": [
+      1754,
+      1765
+     ],
+     "text": "Corrupción"
+    },
+    {
+     "indices": [
+      1766,
+      1773
+     ],
+     "text": "México"
+    },
+    {
+     "indices": [
+      1774,
+      1783
+     ],
+     "text": "Noticias"
+    },
+    {
+     "indices": [
+      1784,
+      1802
+     ],
+     "text": "AméricoVillarreal"
+    },
+    {
+     "indices": [
+      1803,
+      1806
+     ],
+     "text": "4T"
+    }
+   ],
+   "symbols": [],
+   "urls": [
+    {
+     "display_url": "eluniversal.com.mx/opinion/hector…",
+     "expanded_url": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/el-abogado-del-z-40-agita-las-aguas-de-la-narcopolitica/",
+     "indices": [
+      1809,
+      1832
+     ],
+     "url": "https://t.co/shsqBX0jGJ"
+    }
+   ],
+   "user_mentions": [
+    {
+     "id_str": "390356716",
+     "indices": [
+      105,
+      116
+     ],
+     "name": "Héctor de Mauleón",
+     "screen_name": "hdemauleon"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "quoted_tweet": null,
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ },
+ {
+  "type": "tweet",
+  "id": "1943771730452877346",
+  "url": "https://x.com/carpetapurpura/status/1943771730452877346",
+  "twitterUrl": "https://twitter.com/carpetapurpura/status/1943771730452877346",
+  "text": "¡¡¡ Ovidio ya cantó !!! AMLO si fue un #NarcoPresidente\n\nPor Jorge Ciervo\n\n- AMLO si recibió dinero del narco. Recibió 32 millones de dólares para sus campañas electorales en 2006, 2012 y 2018. Lo cual lo confirma como un #NarcoPresidente. Eso explica por qué sus “abrazos” a los narcos.\n\n- Andy si operó la red del huachicol.\n\n- Hay varios narcopolíticos o morenarcos involucrados, y pronto empezarán a detenerlos. A varios de ellos ya les cancelaron su visa americana.\n\n- Hay al menos cinco generales de alto nivel involucrados.\n\n- También financieros como Alfonso Romo que lavaban el dinero caliente o que hacían los pagos a compañías chinas para el tráfico del fentanilo. A Romo ya se le está integrando la carpeta de investigación y pronto será detenido.\n\n- Se va a caer la #NarcoEleccionJudicial que fue una farsa, un fraude de principio a fin.\n\n- Vienen detenciones, congelamiento de cuentas.\n\n- Morena no será declarado #NarcoPartidoTerrorista, pero varios de sus dirigentes y miembros serán exhibidos y detenidos.\n\n- El gobierno de Claudia Sheinbaum será declarado un “Narcoregimen” o un #NarcoGobierno. El gobierno de Trump la tiene sometida y le está haciendo cumplir todos sus caprichos. Es como su empleada...\n\nEs el principio del fin para este NarcoGobierno que han encabezado AMLO y ahora Claudia Sheinbaum y que llevó a cabo un “Golpe de Estado Aguado” en contra de México, en contra de la democracia, del Estado de Derecho y en contra de la vida de los mexicanos....\n\n---\n🇺🇸🇲🇽 | A las 12:30pm de este viernes Ovidio Guzmán se declaró culpable de 4 cargos graves de narcotráfico internacional y delincuencia organizada.\nAceptó ser líder del Cartel de Sinaloa y de operar una gran empresa criminal que ha traficado fentanilo y otras drogas a USA.\nVestido con un overol naranja, encadenado de los pies y con voz por momentos temblorosa Ovidio aceptó frente a la jueza Sharon Coleman su responsabilidad en delitos que ameritan cadena perpetua.\nAcepto además pagar 80 millones de dólares como parte del acuerdo.\nOvidio Guzmán reconoció que padece depresión y tomar medicamentos para ello. Sin embargo aseguró a pregunta expresa de la jueza Coleman que dicha medicación no ha afectado su juicio y que ha decidido libremente, previa asesoría de su abogado, declararse culpable.\n---\nMás de 300 morenarcos involucrados.... entre ellos gobernadores, militares, financieros, jueces, políticos, legisladores, etc.\n\nSimón Levy publicó la lista de varios de los involucrados que vienen en “paquetes”:\n\nPaquete 1:\n\n1. Andrés Manuel López Obrador\n2. Andrés Manuel López Beltrán\n3. Amílcar Olán Torres\n4. Daniel Asaf Manjarrez\n5. Rubén Rocha Moya\n6. Américo Villarreal Anaya\n7. Cuauhtémoc Blanco Bravo\n8. Felipe Calderón Hinojosa\n9. Ernesto Prieto Ortega\n10. Adán Augusto López Hernández\n\n“Paquete 2”\n\n11. Audomaro Martínez Zapata.\n12. Pedro Miguel Haces Barba.\n13. Gerardo Novelo Osuna\n14. Anuar González Hemadi\n15. Emilio Lozoya Austin\n\n“Paquete 3”\n\n16. Mario Delgado\n17. Margarita González Saravia Calderón\n18. Marina del Pilar Ávila Olmeda\n19. María Elena Hermelinda Lezama Espinosa\n\nhttps://t.co/U7jci0O4wn\n\nLa prueba contra AMLO:\n\nEsto informó Levy sobre las declaraciones de Ovidio:\n\nEl cantar y la ópera de Ovidio:\n\n“En 2006 se entregaron aproximadamente 2 millones de dólares, 10 millones de dólares en 2012, y 20 millones en 2018, a las campañas presidenciales de Andrés Manuel López Obrador a través de la asociación Honestidad Valiente AC”.\n\nLos recursos fueron canalizados a través de Alejandro Esquer, y canalizado a las operaciones de la asociación.\n\nLos recursos se mezclaban con fondos públicos provenientes de dependencias del Gobierno del Distrito Federal.\n\nSe utilizaban esquemas de “moches” y nóminas fantasma para camuflar el flujo financiero”.\n\n¿Sabías que?:\n\n• La asociación no estaba registrada como donataria autorizada.\n• No reportaba ingresos reales ni pagaba impuestos.\n• Continuó operando cuentas bancarias durante campañas, a pesar de que oficialmente estaban inactivas.\n\nhttps://t.co/FsaMFn0mcW\n\nMike Vigil, ex agente de la DEA, advierte que las declaraciones de Ovidio Guzmán y de su hermano, involucran a:\n- políticos que protegen al Cartel de Sinaloa\n- empresarios que lavan el dinero caliente\n- compañías chinas donde compran el fentanilo y la metanfetamina\n\nhttps://t.co/QLwtjFAxwK\n\nAsí que esto apenas es el principio del fin para el #NarcoGobierno encabezado por AMLO y Claudia y su #NarcoPartidoTerrorista",
+  "source": "",
+  "retweetCount": 2382,
+  "replyCount": 384,
+  "likeCount": 4261,
+  "quoteCount": 64,
+  "viewCount": 202855,
+  "createdAt": "Fri Jul 11 20:37:48 +0000 2025",
+  "lang": "es",
+  "bookmarkCount": 329,
+  "isReply": false,
+  "possiblySensitive": false,
+  "inReplyToId": null,
+  "conversationId": "1943771730452877346",
+  "displayTextRange": [
+   0,
+   279
+  ],
+  "inReplyToUserId": null,
+  "inReplyToUsername": null,
+  "author": {
+   "type": "user",
+   "userName": "carpetapurpura",
+   "url": "https://x.com/carpetapurpura",
+   "twitterUrl": "https://twitter.com/carpetapurpura",
+   "id": "75028814",
+   "name": "La Carpeta Púrpura",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "verifiedType": null,
+   "profilePicture": "https://pbs.twimg.com/profile_images/459212204139487233/0EK1G5oh_normal.png",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/75028814/1401859992",
+   "description": "Revista de análisis prospectivo económico y político sobre México",
+   "location": "Mexico",
+   "followers": 25234,
+   "following": 871,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": false,
+   "createdAt": "Thu Sep 17 14:46:58 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "lacarpetapurpura.com",
+       "expanded_url": "http://www.lacarpetapurpura.com",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/Sx5ESO2Onu"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 2723,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 2825,
+   "statusesCount": 9713,
+   "withheldInCountries": [],
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1948827000589983928"
+   ],
+   "profile_bio": {
+    "description": "Revista de análisis prospectivo económico y político sobre México",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "lacarpetapurpura.com",
+        "expanded_url": "http://www.lacarpetapurpura.com",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/Sx5ESO2Onu"
+       }
+      ]
+     }
+    }
+   },
+   "isAutomated": false,
+   "automatedBy": null
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "allow_download_status": {
+      "allow_download": true
+     },
+     "display_url": "pic.x.com/aotPHEpDtZ",
+     "expanded_url": "https://x.com/carpetapurpura/status/1943771730452877346/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": [
+        {
+         "h": 351,
+         "w": 351,
+         "x": 101,
+         "y": 905
+        }
+       ]
+      },
+      "medium": {
+       "faces": [
+        {
+         "h": 205,
+         "w": 205,
+         "x": 59,
+         "y": 530
+        }
+       ]
+      },
+      "orig": {
+       "faces": [
+        {
+         "h": 358,
+         "w": 358,
+         "x": 103,
+         "y": 923
+        }
+       ]
+      },
+      "small": {
+       "faces": [
+        {
+         "h": 116,
+         "w": 116,
+         "x": 33,
+         "y": 300
+        }
+       ]
+      }
+     },
+     "id_str": "1943756287558262784",
+     "indices": [
+      280,
+      303
+     ],
+     "media_key": "3_1943756287558262784",
+     "media_results": {
+      "result": {
+       "media_key": "3_1943756287558262784"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/GvmcC4nXoAAfLDe.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 1169,
+        "w": 2088,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1776,
+        "w": 1776,
+        "x": 312,
+        "y": 0
+       },
+       {
+        "h": 1776,
+        "w": 1558,
+        "x": 530,
+        "y": 0
+       },
+       {
+        "h": 1776,
+        "w": 888,
+        "x": 965,
+        "y": 0
+       },
+       {
+        "h": 1776,
+        "w": 2088,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1776,
+      "width": 2088
+     },
+     "sizes": {
+      "large": {
+       "h": 1742,
+       "resize": "fit",
+       "w": 2048
+      },
+      "medium": {
+       "h": 1021,
+       "resize": "fit",
+       "w": 1200
+      },
+      "small": {
+       "h": 578,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/aotPHEpDtZ"
+    }
+   ]
+  },
+  "card": null,
+  "place": {},
+  "entities": {
+   "hashtags": [
+    {
+     "indices": [
+      39,
+      55
+     ],
+     "text": "NarcoPresidente"
+    },
+    {
+     "indices": [
+      222,
+      238
+     ],
+     "text": "NarcoPresidente"
+    },
+    {
+     "indices": [
+      779,
+      801
+     ],
+     "text": "NarcoEleccionJudicial"
+    },
+    {
+     "indices": [
+      928,
+      951
+     ],
+     "text": "NarcoPartidoTerrorista"
+    },
+    {
+     "indices": [
+      1097,
+      1111
+     ],
+     "text": "NarcoGobierno"
+    },
+    {
+     "indices": [
+      4372,
+      4386
+     ],
+     "text": "NarcoGobierno"
+    },
+    {
+     "indices": [
+      4422,
+      4445
+     ],
+     "text": "NarcoPartidoTerrorista"
+    }
+   ],
+   "symbols": [],
+   "urls": [
+    {
+     "display_url": "x.com/SimonLevyMx/st…",
+     "expanded_url": "https://x.com/SimonLevyMx/status/1942991047623426235",
+     "indices": [
+      3088,
+      3111
+     ],
+     "url": "https://t.co/U7jci0O4wn"
+    },
+    {
+     "display_url": "x.com/SimonLevyMx/st…",
+     "expanded_url": "https://x.com/SimonLevyMx/status/1943107770108252541",
+     "indices": [
+      4003,
+      4026
+     ],
+     "url": "https://t.co/FsaMFn0mcW"
+    },
+    {
+     "display_url": "x.com/SimonLevyMx/st…",
+     "expanded_url": "https://x.com/SimonLevyMx/status/1943334034740064724",
+     "indices": [
+      4295,
+      4318
+     ],
+     "url": "https://t.co/QLwtjFAxwK"
+    }
+   ],
+   "user_mentions": []
+  },
+  "isRetweet": false,
+  "isQuote": true,
+  "quoted_tweet": {
+   "type": "tweet",
+   "id": "1943334034740064724",
+   "url": "https://x.com/SimonLevyMx/status/1943334034740064724",
+   "twitterUrl": "https://twitter.com/SimonLevyMx/status/1943334034740064724",
+   "text": "“Levy, está ya trastornado, es un loco que necesita toda la atención, mira que inventar nombres y listas es ya de atar”.\n1 dorito después: escucha a Mike Vigil ex agente de la DEA, declarando AYER MISMO 🫡 https://t.co/Re7L6XlGiR",
+   "source": "",
+   "retweetCount": 423,
+   "replyCount": 28,
+   "likeCount": 1506,
+   "quoteCount": 4,
+   "viewCount": 108189,
+   "createdAt": "Thu Jul 10 15:38:33 +0000 2025",
+   "lang": "es",
+   "bookmarkCount": 143,
+   "isReply": false,
+   "possiblySensitive": false,
+   "inReplyToId": null,
+   "conversationId": "1943334034740064724",
+   "displayTextRange": [
+    0,
+    204
+   ],
+   "inReplyToUserId": null,
+   "inReplyToUsername": null,
+   "author": {
+    "type": "user",
+    "userName": "SimonLevyMx",
+    "url": "https://x.com/SimonLevyMx",
+    "twitterUrl": "https://twitter.com/SimonLevyMx",
+    "id": "998380790",
+    "name": "Simón Levy",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "verifiedType": null,
+    "profilePicture": "https://pbs.twimg.com/profile_images/2079997151829204992/Jy-LrK_t_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/998380790/1796215782",
+    "description": "Proud to serve President Trump and MAGA.\nChairman of The Americas Council @TheAmericasCo 🪬",
+    "location": "",
+    "followers": 409827,
+    "following": 158,
+    "status": "",
+    "canDm": false,
+    "canMediaTag": false,
+    "createdAt": "Sun Dec 09 01:56:15 +0000 2012",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "mexico2030.com",
+        "expanded_url": "https://mexico2030.com/",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/ZANEovT0s0"
+       }
+      ]
+     }
+    },
+    "fastFollowersCount": 0,
+    "favouritesCount": 210466,
+    "hasCustomTimelines": true,
+    "isTranslator": false,
+    "mediaCount": 10410,
+    "statusesCount": 141610,
+    "withheldInCountries": [],
+    "affiliatesHighlightedLabel": {},
+    "possiblySensitive": false,
+    "pinnedTweetIds": [
+     "2130488037910163737"
+    ],
+    "profile_bio": {
+     "description": "Proud to serve President Trump and MAGA.\nChairman of The Americas Council @TheAmericasCo 🪬",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "mexico2030.com",
+         "expanded_url": "https://mexico2030.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ZANEovT0s0"
+        }
+       ]
+      }
+     }
+    },
+    "isAutomated": false,
+    "automatedBy": null
+   },
+   "extendedEntities": {
+    "media": [
+     {
+      "additional_media_info": {
+       "monetizable": false
+      },
+      "allow_download_status": {
+       "allow_download": true
+      },
+      "display_url": "pic.x.com/Re7L6XlGiR",
+      "expanded_url": "https://x.com/SimonLevyMx/status/1943334034740064724/video/1",
+      "ext_media_availability": {
+       "status": "Available"
+      },
+      "id_str": "1943333922823376898",
+      "indices": [
+       205,
+       228
+      ],
+      "media_key": "13_1943333922823376898",
+      "media_results": {
+       "result": {
+        "media_key": "13_1943333922823376898"
+       }
+      },
+      "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1943333922823376898/img/N7ZKg7mKe1HJG82O.jpg",
+      "original_info": {
+       "focus_rects": [],
+       "height": 400,
+       "width": 872
+      },
+      "sizes": {
+       "large": {
+        "h": 400,
+        "resize": "fit",
+        "w": 872
+       },
+       "medium": {
+        "h": 400,
+        "resize": "fit",
+        "w": 872
+       },
+       "small": {
+        "h": 312,
+        "resize": "fit",
+        "w": 680
+       },
+       "thumb": {
+        "h": 150,
+        "resize": "crop",
+        "w": 150
+       }
+      },
+      "type": "video",
+      "url": "https://t.co/Re7L6XlGiR",
+      "video_info": {
+       "aspect_ratio": [
+        109,
+        50
+       ],
+       "duration_millis": 109711,
+       "variants": [
+        {
+         "content_type": "application/x-mpegURL",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/pl/lwNCTcoVFMquX_dr.m3u8?tag=14"
+        },
+        {
+         "bitrate": 288000,
+         "content_type": "video/mp4",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/vid/avc1/588x270/sY4dyq5oTPkxYoPz.mp4?tag=14"
+        },
+        {
+         "bitrate": 832000,
+         "content_type": "video/mp4",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/vid/avc1/872x400/WpSiH9EZjqKEDgzg.mp4?tag=14"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "card": null,
+   "place": {},
+   "entities": {
+    "hashtags": [],
+    "media": [
+     {
+      "additional_media_info": {
+       "monetizable": false
+      },
+      "allow_download_status": {
+       "allow_download": true
+      },
+      "display_url": "pic.x.com/Re7L6XlGiR",
+      "expanded_url": "https://x.com/SimonLevyMx/status/1943334034740064724/video/1",
+      "ext_media_availability": {
+       "status": "Available"
+      },
+      "id_str": "1943333922823376898",
+      "indices": [
+       205,
+       228
+      ],
+      "media_key": "13_1943333922823376898",
+      "media_results": {
+       "result": {
+        "media_key": "13_1943333922823376898"
+       }
+      },
+      "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1943333922823376898/img/N7ZKg7mKe1HJG82O.jpg",
+      "original_info": {
+       "focus_rects": [],
+       "height": 400,
+       "width": 872
+      },
+      "sizes": {
+       "large": {
+        "h": 400,
+        "resize": "fit",
+        "w": 872
+       },
+       "medium": {
+        "h": 400,
+        "resize": "fit",
+        "w": 872
+       },
+       "small": {
+        "h": 312,
+        "resize": "fit",
+        "w": 680
+       },
+       "thumb": {
+        "h": 150,
+        "resize": "crop",
+        "w": 150
+       }
+      },
+      "type": "video",
+      "url": "https://t.co/Re7L6XlGiR",
+      "video_info": {
+       "aspect_ratio": [
+        109,
+        50
+       ],
+       "duration_millis": 109711,
+       "variants": [
+        {
+         "content_type": "application/x-mpegURL",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/pl/lwNCTcoVFMquX_dr.m3u8?tag=14"
+        },
+        {
+         "bitrate": 288000,
+         "content_type": "video/mp4",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/vid/avc1/588x270/sY4dyq5oTPkxYoPz.mp4?tag=14"
+        },
+        {
+         "bitrate": 832000,
+         "content_type": "video/mp4",
+         "url": "https://video.twimg.com/amplify_video/1943333922823376898/vid/avc1/872x400/WpSiH9EZjqKEDgzg.mp4?tag=14"
+        }
+       ]
+      }
+     }
+    ],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": []
+   },
+   "isRetweet": false,
+   "isQuote": true,
+   "quoted_tweet": {
+    "type": "tweet",
+    "id": "1942991047623426235",
+    "url": "",
+    "twitterUrl": "",
+    "text": "",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 0,
+    "createdAt": "",
+    "lang": "",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "possiblySensitive": false,
+    "inReplyToId": null,
+    "conversationId": "",
+    "displayTextRange": [],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {},
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   "retweeted_tweet": null,
+   "article": null
+  },
+  "retweeted_tweet": null,
+  "article": null,
+  "isPinned": false,
+  "isConversationControlled": false,
+  "searchTermIndex": 0
+ }
+]

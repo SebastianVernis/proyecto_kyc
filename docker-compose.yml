@@ -28,6 +28,15 @@ services:
       - NOMINATIM_PUBLIC_URL=https://nominatim.openstreetmap.org
     env_file:
       - backend/.env
+    # DNS explícito: el host resuelve por el DNS de Tailscale (100.100.100.100), que no
+    # existe dentro de la red del contenedor, así que Docker heredaba un resolutor
+    # inalcanzable y el backend no podía resolver NINGÚN nombre. Eso dejaba sin
+    # conexión todas las integraciones externas (CheckID, Tlaloc, Singula, Apify,
+    # Consulta Única) y sus comprobaciones de salud. Con resolutores públicos el
+    # contenedor resuelve por su cuenta.
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
     networks:
       - kyc-net
     healthcheck:
@@ -39,7 +48,9 @@ services:
     deploy:
       resources:
         limits:
-          memory: 4G
+          # 6G: con 4G el proceso era OOM-killed (4 OOM kills el 24-25/oct/2026,
+          # anon-rss 4.1GB). El límite real medido hoy es ~1.8GB en reposo.
+          memory: 6G
 
   # ═══ DB-Gateway (Fase 2) ═════════════════════════════════════════════════════
   gateway:

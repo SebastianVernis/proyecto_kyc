@@ -1,13 +1,14 @@
 {
-  "name": "kyc-worker",
+  "name": "argos-osint",
   "main": "src/index.ts",
-  "compatibility_date": "2024-11-01",
+  "compatibility_date": "2026-12-16",
   "assets": {
     "directory": "../frontend",
     "binding": "ASSETS"
   },
   "vars": {
-    "ENVIRONMENT": "staging"
+    "ENVIRONMENT": "production",
+    "API_ORIGIN": "https://kyc.argos-osint.online"
   },
   "kv_namespaces": [
     {
@@ -23,5 +24,10 @@
     }
   ],
   "services": [],
-  "routes": []
+  "routes": [
+    {
+      "pattern": "argos-osint.online",
+      "custom_domain": true
+    }
+  ]
 }

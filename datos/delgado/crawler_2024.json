@@ -1,0 +1,581 @@
+[
+ {
+  "url": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas",
+  "crawl": {
+   "loadedUrl": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/",
+   "loadedTime": "2026-12-12T02:42:44.143Z",
+   "referrerUrl": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 454374,
+   "contentType": "text/html"
+  },
+  "metadata": {
+   "canonicalUrl": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/",
+   "title": "A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas - Semanario ZETA",
+   "description": "La política hidalguense afirmó que Delgado estaba bajo investigación criminal por EU, tras ser asociado con Sergio Carmona Angulo, conocido como “El Rey del…",
+   "author": null,
+   "keywords": null,
+   "languageCode": "es",
+   "openGraph": [
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:locale",
+     "content": "es_MX"
+    },
+    {
+     "property": "og:site_name",
+     "content": "Semanario ZETA"
+    },
+    {
+     "property": "og:title",
+     "content": "A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas"
+    },
+    {
+     "property": "og:description",
+     "content": "La política hidalguense afirmó que Delgado estaba bajo investigación criminal por EU, tras ser asociado con Sergio Carmona Angulo, conocido como “El Rey del Huachicol”…"
+    },
+    {
+     "property": "og:url",
+     "content": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/"
+    },
+    {
+     "property": "og:image",
+     "content": "https://zetatijuana.com/wp-content/uploads/2024/05/mario-delgado-2.jpg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "856"
+    },
+    {
+     "property": "og:image:height",
+     "content": "573"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2024-05-22T22:47:29+00:00"
+    },
+    {
+     "property": "article:modified_time",
+     "content": "2024-05-22T22:47:56+00:00"
+    },
+    {
+     "property": "article:publisher",
+     "content": "https://www.facebook.com/zeta.tijuana"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "WebSite",
+       "@id": "https://zetatijuana.com/#/schema/WebSite",
+       "url": "https://zetatijuana.com/",
+       "name": "Semanario ZETA",
+       "description": "Noticias de Baja California y todo México",
+       "inLanguage": "es",
+       "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://zetatijuana.com/search/{search_term_string}/"
+        },
+        "query-input": "required name=search_term_string"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "@id": "https://zetatijuana.com/#/schema/Organization",
+        "name": "Semanario ZETA",
+        "url": "https://zetatijuana.com/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://zetatijuana.com/wp-content/uploads/2020/12/cropped-zeta40aniversariologo1b_01b.jpg",
+         "contentUrl": "https://zetatijuana.com/wp-content/uploads/2020/12/cropped-zeta40aniversariologo1b_01b.jpg",
+         "width": 430,
+         "height": 430
+        }
+       }
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/",
+       "url": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/",
+       "name": "A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas - Semanario ZETA",
+       "description": "La política hidalguense afirmó que Delgado estaba bajo investigación criminal por EU, tras ser asociado con Sergio Carmona Angulo, conocido como “El Rey del…",
+       "inLanguage": "es",
+       "isPartOf": {
+        "@id": "https://zetatijuana.com/#/schema/WebSite"
+       },
+       "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://zetatijuana.com/#/schema/BreadcrumbList",
+        "itemListElement": [
+         {
+          "@type": "ListItem",
+          "position": 1,
+          "item": "https://zetatijuana.com/",
+          "name": "Semanario ZETA"
+         },
+         {
+          "@type": "ListItem",
+          "position": 2,
+          "item": "https://zetatijuana.com/category/destacados/",
+          "name": "Categoría: Destacados"
+         },
+         {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas"
+         }
+        ]
+       },
+       "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://zetatijuana.com/2024/05/a-quien-acusan-en-eu-es-un-homonimo-senala-delgado-exige-a-xochitl-presentar-pruebas/"
+       },
+       "datePublished": "2024-05-22T22:47:29+00:00",
+       "dateModified": "2024-05-22T22:47:56+00:00",
+       "author": {
+        "@type": "Person",
+        "@id": "https://zetatijuana.com/#/schema/Person/c4d815c2205acf2abbe93249a4bb062a",
+        "name": "Carlos Álvarez Acevedo",
+        "description": "Reportero del semanario ZETA Tijuana y del peri&oacute;dico Noroeste de Culiac&aacute;n, desde febrero de 2016."
+       }
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "max-age=120, public",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a689609fdf712d4a-DFW",
+    "content-encoding": "zstd",
+    "content-type": "text/html",
+    "date": "Sat, 12 Dec 2026 02:42:43 GMT",
+    "expires": "Sat, 12 Dec 2026 02:44:43 GMT",
+    "last-modified": "Fri, 28 Aug 2026 20:32:26 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "pragma": "public",
+    "referrer-policy": "no-referrer-when-downgrade, strict-origin-when-cross-origin, no-referrer-when-downgrade",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FrlpUvNLS8PXfcxCaU8tRKjZbJ9y9PRSmrc1k5OhhiLD0YsFsclNakD1VbXzNEUmJ2UOJiCAluY1cUSvvkJwH%2BS6gigoYM6Dm49W9khpMcg3c6ygG5Ybfb53dX3E593zSvg%3D\"}]}",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=2,cfOrigin;dur=74",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas\nmayo 22, 2024\nFoto: Cuenta en X de Mario Delgado\nMario Martín Delgado Carrillo, presidente del Comité Ejecutivo Nacional (CEN) de Morena, afirmó, el 22 de mayo de 2024, que el documento que comenzó a circular, un día antes, a través de la aplicación de mensajería instantánea WhatsApp, en la que se pretendía vincularlo con una acusación realizada por la Fiscalía Federal del Distrito Sur de Nueva York, por tráfico de fentanilo, en realidad mencionaba a un homónimo que no era él.\nEn un video publicado en su cuenta de la red social X, el dirigente nacional de Morena reiteró que seguía esperando que Xóchitl Gálvez Ruiz -candidata a la Presidencia de la República de los partidos Revolucionario Institucional (PRI), Acción Nacional (PAN) y de la Revolución Democrática (PRD), que integran la coalición “Fuerza y Corazón por México”-, presentara las pruebas de la acusación que hizo en su contra, durante el tercer debate presidencial, organizado por el Instituto Nacional Electoral (INE).\nEl 21 de mayo de 2024, la política hidalguense dijo que ya había presentado una denuncia en contra de Delgado Carrillo, dirigente nacional de Morena, por el supuesto tráfico de combustible o “huachicol”, proveniente de Estados Unidos y aseguró que el mismo Sistema de Administración Tributaria (SAT) demostraría el supuesto quebranto de al menos 700 mil millones de pesos al erario público.\nEn el video, Delgado Carrilo insistió en que los señalamientos de la senadora con licencia, hechos en su contra, durante el tercer debate presidencial, eran falsos. El 19 de mayo de 2024, la política hidalguense afirmó que el dirigente nacional de Morena estaba bajo investigación criminal por agencias de seguridad estadounidenses, tras ser asociado con Sergio Carmona Angulo, conocido como “El Rey del Huachicol”, para introducir gasolina de Estados Unidos a México, sin pagar impuestos.\n“Cuando uno lee el documento, resulta que es la detención de un Mario Delgado, de un Daniel Cuevas y un Edward Rodríguez. Se trata de tres narcomenudistas de Nueva York que trafican con fentanilo, fueron detenidos en noviembre del 2019, se inició una investigación y fueron condenados en junio del 2021 y permanecen ahí detenidos”, detalló Delgado Carrillo, en el video.\n“Para que vean el tamaño de las mentiras del cinismo que son capaces los de la derecha de difundir y difamar a las personas. Sigo esperando de la candidata del PRIAN las pruebas de las acusaciones que hizo en mi contra”, insistió el dirigente nacional de Morena.\n“El domingo pasado, frente a todo el país, la candidata del #PRIAN hizo falsas acusaciones en mi contra, sin ninguna prueba. Ayer utilizaron un documento con un homónimo para “sustentar” su calumnia. ¡Con esa facilidad mienten! Sigo esperando las pruebas de la candidata del #PRIAN. Cada vez se hunden más en sus mentiras”, escribió Delgado Carrillo, en la publicación en X, adjunta al video.\nEl 20 de mayo de 2024, durante un mitin en la capital mexiquense, Toluca de Lerdo, la senadora con licencia afirmó que se mantenía en lo que reveló durante el tercer debate presidencial, de que el dirigente nacional de Morena era supuestamente investigado por autoridades estadounidenses.\n“Le digo a Mario Delgado, es obvio, que él va a negar lo que está pasando. Pero cuando ellos llegan, entran por la aduana Reynosa, miles, millones de barriles de gasolina sin pagar impuestos. [según] datos del SAT. Y que salga a desmentirme el SAT, 150 millones de barriles entraron. ¿Saben cuánto dinero es eso? 700 mil millones de pesos que se han robado del erario público”, protestó Gálvez Ruiz.\n“Por eso no hay dinero para la salud, por eso cerraron las estancias infantiles. Desaparecieron las estancias de tiempo completo, las escuelas de tiempo completo. Por eso han recortado dinero a los municipios. Vamos a llegar a poner orden. Qué casualidad, que esta alianza con el ‘rey del huachicol’, al que tiempo después mataron en Nuevo León [el 22 de noviembre de 2021, en una barbería de San Pedro Garza García], el hermano se fue huyendo a los Estados Unidos como testigo protegido”, indicó la candidata presidencial de oposición.\n“Siendo presidenta, voy a investigar ese desfalco millonario que ha habido en la Aduana de Reynosa [Tamaulipas] y que ha llevado a financiar campañas a Morena, se les acabó la fiesta ¡Vamos a castigar a los corruptos!”, enfatizó la política hidalguense.\n“La revelación que les quiero hacer esta noche es muy grave. Mario Delgado está bajo investigación criminal por agencias de seguridad de Estados Unidos”, señaló Gálvez Ruiz, durante su intervención en el bloque Inseguridad y crimen organizado, del tercer debate presidencial.\n“El negocio consistía en meter gasolina de Estados Unidos a México sin pagar impuestos; para el nombraron a Julio Carmona, hermano de Sergio Carmona, administrador de la Aduana de Reynosa. Este negocio provocó un quebranto de 700 mil millones de pesos de impuestos al SAT, entraron 150 millones de barriles de gasolina y diésel ilegal. Carmona se volvió el financiador de campañas de Morena, hasta su muerte en 2021”, señaló Gálvez Ruiz.\nEl 20 de mayo de 2024, el presidente Andrés Manuel López Obrador consideró que el dirigente nacional de Morena debía resolver las acusaciones lanzadas en su contra por la política hidalguense. Sin embargo, calificó como una posible “calumnia” la denuncia realizada por la candidata del PAN, PRI y PRD.\n“Pues que lo resuelva él, pero es lo mismo, la calumnia cuando no mancha tizna, pero es algo que ya no funciona. Por ejemplo, Televisa está en una campaña en contra de quien fue nuestra Secretaria de Energía [Norma Rocío Nahle García], pero no presentan ni una prueba y todo es falso y los medios están en eso, no todos, afortunadamente”, reclamó el mandatario nacional.\n“Todo es mentira, todo es falso. Yo reto a la candidata del PRIAN a que presente pruebas, primero, del negocio multimillonario que ella dice, en el que yo estoy involucrado en huachicol. Y segundo, a que las autoridades de los Estados Unidos me están investigando por esa razón”, indicó Delgado Carrillo, el mismo día.\n“¿Qué voy a hacer ante la calumnia de Xóchitl Gálvez? Dejarla que se hunda con sus propias mentiras. La acusación que ella ha hecho y el involucramiento de las autoridades de los Estados Unidos que menciona, pues ella tendría que probarlo, si no, es una mentirosa, y eso ya está probado con sus dichos anteriores. No tengo ninguna investigación y ella debería probarlo”, respondió el dirigente nacional de Morena.\n“Dice que es un negocio de huachicol, que provocó una pérdida al SAT de 700 mil millones de pesos. Estaba sacando los datos, los ingresos por aduanas en 2021 fueron de 1.1 billones de pesos, es decir, no tiene idea de lo que está hablando. 700 mil millones de pesos equivaldrían a poco menos del 70 por ciento de los ingresos totales de las aduanas. Imagínense una evasión de este tamaño”, detalló Delgado Carrillo.\nEl dirigente nacional de Morena afirmó que quien supuestamente estaba detrás de esta acusación era Francisco Javier García Cabeza de Vaca -gobernador de Tamaulipas, del 1 de octubre de 2016 al 30 de septiembre de 2022-, quien, según él, estaba muy enojado porque se quedó sin su curul plurinominal, luego de que el Tribunal Electoral del Poder Judicial de la Federación (TEPJF) lo bajó por ser un delincuente prófugo.\n“El personaje con el que me acusan de estar relacionado murió en el 21. Ahora dicen que todavía tengo barcos esperando traer el huachicol a México. Lo que sí sabemos es que la persona asesinada tuvo contratos en el Gobierno de Cabeza de Vaca, y eso sí es público, y esas son pruebas. Entonces, es una calumnia más”, explicó Delgado Carrillo.\n“Acabo de estar en Los Ángeles [California, el 21 de octubre de 2023], en un evento con la doctora [Claudia] Sheinbaum [Pardo]- estuvimos con los paisanos, tuvimos una reunión con la Cámara de Comercio, una cámara de empresarios de Los Ángeles”, recordó el dirigente nacional de Morena, quien dijo que de haber estado acusado de algo en Estados Unidos, no hubiera podido acudir a dichos eventos.\nFoto: Cuenta en X de Mario Delgado \nCarlos Álvarez Acevedo\nReportero del semanario ZETA Tijuana y del periódico Noroeste de Culiacán, desde febrero de 2016.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# A quien acusan en EU es un homónimo, señala Delgado; exige a Xóchitl presentar pruebas\n\nmayo 22, 2024\n\n![](https://zetatijuana.com/wp-content/uploads/2024/05/mario-delgado-2.jpg \"mario delgado 2\")\n\nFoto: Cuenta en X de Mario Delgado\n\nMario Martín Delgado Carrillo, presidente del Comité Ejecutivo Nacional (CEN) de Morena, afirmó, el 22 de mayo de 2024, que el documento que comenzó a circular, un día antes, a través de la aplicación de mensajería instantánea WhatsApp, en la que se pretendía vincularlo con una acusación realizada por la Fiscalía Federal del Distrito Sur de Nueva York, por tráfico de fentanilo, en realidad mencionaba a un homónimo que no era él.\n\nEn un video publicado en su cuenta de la red social X, el dirigente nacional de Morena reiteró que seguía esperando que Xóchitl Gálvez Ruiz -candidata a la Presidencia de la República de los partidos Revolucionario Institucional (PRI), Acción Nacional (PAN) y de la Revolución Democrática (PRD), que integran la coalición “Fuerza y Corazón por México”-, presentara las pruebas de la acusación que hizo en su contra, durante el tercer debate presidencial, organizado por el Instituto Nacional Electoral (INE).\n\n[![Anuncio](https://zetatijuana.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-22-at-17.32.38.jpeg)](https://www.whatsapp.com/channel/0029Va4jPWt0wajyM8nu0i22)\n\nEl 21 de mayo de 2024, la política hidalguense dijo que ya había presentado una denuncia en contra de Delgado Carrillo, dirigente nacional de Morena, por el supuesto tráfico de combustible o “huachicol”, proveniente de Estados Unidos y aseguró que el mismo Sistema de Administración Tributaria (SAT) demostraría el supuesto quebranto de al menos 700 mil millones de pesos al erario público.\n\nEn el video, Delgado Carrilo insistió en que los señalamientos de la senadora con licencia, hechos en su contra, durante el tercer debate presidencial, eran falsos. El 19 de mayo de 2024, la política hidalguense afirmó que el dirigente nacional de Morena estaba bajo investigación criminal por agencias de seguridad estadounidenses, tras ser asociado con Sergio Carmona Angulo, conocido como “El Rey del Huachicol”, para introducir gasolina de Estados Unidos a México, sin pagar impuestos.\n\n[![Anuncio](https://zetatijuana.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-22-at-17.32.38.jpeg)](https://whatsapp.com/channel/0029Va4jPWt0wajyM8nu0i22)\n\n“Cuando uno lee el documento, resulta que es la detención de un Mario Delgado, de un Daniel Cuevas y un Edward Rodríguez. Se trata de tres narcomenudistas de Nueva York que trafican con fentanilo, fueron detenidos en noviembre del 2019, se inició una investigación y fueron condenados en junio del 2021 y permanecen ahí detenidos”, detalló Delgado Carrillo, en el video.\n\n“Para que vean el tamaño de las mentiras del cinismo que son capaces los de la derecha de difundir y difamar a las personas. Sigo esperando de la candidata del PRIAN las pruebas de las acusaciones que hizo en mi contra”, insistió el dirigente nacional de Morena.\n\n“El domingo pasado, frente a todo el país, la candidata del #PRIAN hizo falsas acusaciones en mi contra, sin ninguna prueba. Ayer utilizaron un documento con un homónimo para “sustentar” su calumnia. ¡Con esa facilidad mienten! Sigo esperando las pruebas de la candidata del #PRIAN. Cada vez se hunden más en sus mentiras”, escribió Delgado Carrillo, en la publicación en X, adjunta al video.\n\nEl 20 de mayo de 2024, durante un mitin en la capital mexiquense, Toluca de Lerdo, la senadora con licencia afirmó que se mantenía en lo que reveló durante el tercer debate presidencial, de que el dirigente nacional de Morena era supuestamente investigado por autoridades estadounidenses.\n\n“Le digo a Mario Delgado, es obvio, que él va a negar lo que está pasando. Pero cuando ellos llegan, entran por la aduana Reynosa, miles, millones de barriles de gasolina sin pagar impuestos. \\[según\\] datos del SAT. Y que salga a desmentirme el SAT, 150 millones de barriles entraron. ¿Saben cuánto dinero es eso? 700 mil millones de pesos que se han robado del erario público”, protestó Gálvez Ruiz.\n\n“Por eso no hay dinero para la salud, por eso cerraron las estancias infantiles. Desaparecieron las estancias de tiempo completo, las escuelas de tiempo completo. Por eso han recortado dinero a los municipios. Vamos a llegar a poner orden. Qué casualidad, que esta alianza con el ‘rey del huachicol’, al que tiempo después mataron en Nuevo León \\[el 22 de noviembre de 2021, en una barbería de San Pedro Garza García\\], el hermano se fue huyendo a los Estados Unidos como testigo protegido”, indicó la candidata presidencial de oposición.\n\n“Siendo presidenta, voy a investigar ese desfalco millonario que ha habido en la Aduana de Reynosa \\[Tamaulipas\\] y que ha llevado a financiar campañas a Morena, se les acabó la fiesta ¡Vamos a castigar a los corruptos!”, enfatizó la política hidalguense.\n\n“La revelación que les quiero hacer esta noche es muy grave. Mario Delgado está bajo investigación criminal por agencias de seguridad de Estados Unidos”, señaló Gálvez Ruiz, durante su intervención en el bloque Inseguridad y crimen organizado, del tercer debate presidencial.\n\n“El negocio consistía en meter gasolina de Estados Unidos a México sin pagar impuestos; para el nombraron a Julio Carmona, hermano de Sergio Carmona, administrador de la Aduana de Reynosa. Este negocio provocó un quebranto de 700 mil millones de pesos de impuestos al SAT, entraron 150 millones de barriles de gasolina y diésel ilegal. Carmona se volvió el financiador de campañas de Morena, hasta su muerte en 2021”, señaló Gálvez Ruiz.\n\nEl 20 de mayo de 2024, el presidente Andrés Manuel López Obrador consideró que el dirigente nacional de Morena debía resolver las acusaciones lanzadas en su contra por la política hidalguense. Sin embargo, calificó como una posible “calumnia” la denuncia realizada por la candidata del PAN, PRI y PRD.\n\n“Pues que lo resuelva él, pero es lo mismo, la calumnia cuando no mancha tizna, pero es algo que ya no funciona. Por ejemplo, Televisa está en una campaña en contra de quien fue nuestra Secretaria de Energía \\[Norma Rocío Nahle García\\], pero no presentan ni una prueba y todo es falso y los medios están en eso, no todos, afortunadamente”, reclamó el mandatario nacional.\n\n“Todo es mentira, todo es falso. Yo reto a la candidata del PRIAN a que presente pruebas, primero, del negocio multimillonario que ella dice, en el que yo estoy involucrado en huachicol. Y segundo, a que las autoridades de los Estados Unidos me están investigando por esa razón”, indicó Delgado Carrillo, el mismo día.\n\n“¿Qué voy a hacer ante la calumnia de Xóchitl Gálvez? Dejarla que se hunda con sus propias mentiras. La acusación que ella ha hecho y el involucramiento de las autoridades de los Estados Unidos que menciona, pues ella tendría que probarlo, si no, es una mentirosa, y eso ya está probado con sus dichos anteriores. No tengo ninguna investigación y ella debería probarlo”, respondió el dirigente nacional de Morena.\n\n“Dice que es un negocio de huachicol, que provocó una pérdida al SAT de 700 mil millones de pesos. Estaba sacando los datos, los ingresos por aduanas en 2021 fueron de 1.1 billones de pesos, es decir, no tiene idea de lo que está hablando. 700 mil millones de pesos equivaldrían a poco menos del 70 por ciento de los ingresos totales de las aduanas. Imagínense una evasión de este tamaño”, detalló Delgado Carrillo.\n\nEl dirigente nacional de Morena afirmó que quien supuestamente estaba detrás de esta acusación era Francisco Javier García Cabeza de Vaca -gobernador de Tamaulipas, del 1 de octubre de 2016 al 30 de septiembre de 2022-, quien, según él, estaba muy enojado porque se quedó sin su curul plurinominal, luego de que el Tribunal Electoral del Poder Judicial de la Federación (TEPJF) lo bajó por ser un delincuente prófugo.\n\n“El personaje con el que me acusan de estar relacionado murió en el 21. Ahora dicen que todavía tengo barcos esperando traer el huachicol a México. Lo que sí sabemos es que la persona asesinada tuvo contratos en el Gobierno de Cabeza de Vaca, y eso sí es público, y esas son pruebas. Entonces, es una calumnia más”, explicó Delgado Carrillo.\n\n“Acabo de estar en Los Ángeles \\[California, el 21 de octubre de 2023\\], en un evento con la doctora \\[Claudia\\] Sheinbaum \\[Pardo\\]- estuvimos con los paisanos, tuvimos una reunión con la Cámara de Comercio, una cámara de empresarios de Los Ángeles”, recordó el dirigente nacional de Morena, quien dijo que de haber estado acusado de algo en Estados Unidos, no hubiera podido acudir a dichos eventos.\n\n![](https://zetatijuana.com/wp-content/uploads/2024/05/mario-delgado-2.jpg)\n\nFoto: Cuenta en X de Mario Delgado\n\n[![Carlos Álvarez Acevedo](https://secure.gravatar.com/avatar/ef04a11aa0e6048f9130eacdb94c573ecd0b67bf8d1c25570c3747bb11ef6799?s=120&d=identicon&r=g)](https://zetatijuana.com/author/carlos/ \"Carlos Álvarez Acevedo\")\n\n[Carlos Álvarez Acevedo](https://zetatijuana.com/author/carlos/)\n\nReportero del semanario ZETA Tijuana y del periódico Noroeste de Culiacán, desde febrero de 2016.",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/",
+  "crawl": {
+   "loadedUrl": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/",
+   "loadedTime": "2026-12-12T02:42:44.388Z",
+   "referrerUrl": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 412674,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/",
+   "title": "Delgado, a su suerte – El Financiero",
+   "description": "Las reiteradas acusaciones de Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, fue motivo de discusión en Palacio Nacional.",
+   "author": null,
+   "keywords": "Mario Delgado,Mario Delgado noticias,Mario Delgado Morena,Mario Delgado y AMLO,Mario Delgado y Xóchitl Gálvez,Mario Delgado y rey del Huachicol,Mario Delgado y Sergio Carmona,¿De qué acusó Xóchitl Gálvez a Mario Delgado?,Sergio Carmona rey del huachicol,Sergio Carmona Morena,Alejandro Gertz Moreno y AMLO,AMLO Morena,Gabriela Jiménez Morena,Morena crimen organizado,Mario Delgado crimen organizado,Mario Delgado investigado en EU,AMLO crimen organizado,AMLO corrupción,Claudia Sheinbaum y Mario Delgado,Morena narcotráfico,VPF",
+   "languageCode": "es",
+   "openGraph": [
+    {
+     "property": "og:description",
+     "content": "Las reiteradas acusaciones de Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, fue motivo de discusión en Palacio Nacional."
+    },
+    {
+     "property": "og:title",
+     "content": "Delgado, a su suerte"
+    },
+    {
+     "property": "og:image",
+     "content": "https://www.elfinanciero.com.mx/resizer/v2/7Q7JIVOG6BFI5CZJ5CMCY4TH4U.jpg?smart=true&auth=d49ecf7a425bf88e156291ff7c613f85fa05c100dcc3e0fe94e77dce83f98b43&width=1200&height=630"
+    },
+    {
+     "property": "og:image:alt",
+     "content": "Las sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena. [Fotografía. Graciela López Herrera/Cuartoscuro]"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:site_name",
+     "content": "El Financiero"
+    },
+    {
+     "property": "og:url",
+     "content": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@type": "OpinionNewsArticle",
+     "@context": "https://schema.org",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/2024/05/27/delgado-a-su-suerte/"
+     },
+     "headline": "Delgado, a su suerte",
+     "description": "Las reiteradas acusaciones de Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, fue motivo de discusión en Palacio Nacional.",
+     "image": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "url": "https://www.elfinanciero.com.mx/resizer/v2/7Q7JIVOG6BFI5CZJ5CMCY4TH4U.jpg?smart=true&auth=d49ecf7a425bf88e156291ff7c613f85fa05c100dcc3e0fe94e77dce83f98b43&width=1440&height=810",
+      "height": 810,
+      "width": 1440,
+      "name": "Las sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena. [Fotografía. Graciela López Herrera/Cuartoscuro]",
+      "author": []
+     },
+     "thumbnailUrl": "https://www.elfinanciero.com.mx/resizer/v2/7Q7JIVOG6BFI5CZJ5CMCY4TH4U.jpg?smart=true&auth=d49ecf7a425bf88e156291ff7c613f85fa05c100dcc3e0fe94e77dce83f98b43&width=1440&height=810",
+     "datePublished": "2024-05-27T15:09:01.079Z",
+     "dateModified": "2024-05-27T15:09:01.079Z",
+     "keywords": [
+      "Mario Delgado",
+      "Mario Delgado noticias",
+      "Mario Delgado Morena",
+      "Mario Delgado y AMLO",
+      "Mario Delgado y Xóchitl Gálvez",
+      "Mario Delgado y rey del Huachicol",
+      "Mario Delgado y Sergio Carmona",
+      "¿De qué acusó Xóchitl Gálvez a Mario Delgado?",
+      "Sergio Carmona rey del huachicol",
+      "Sergio Carmona Morena",
+      "Alejandro Gertz Moreno y AMLO",
+      "AMLO Morena",
+      "Gabriela Jiménez Morena",
+      "Morena crimen organizado",
+      "Mario Delgado crimen organizado",
+      "Mario Delgado investigado en EU",
+      "AMLO crimen organizado",
+      "AMLO corrupción",
+      "Claudia Sheinbaum y Mario Delgado",
+      "Morena narcotráfico",
+      "VPF"
+     ],
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Raymundo Riva Palacio",
+       "url": "https://www.elfinanciero.com.mx/opinion/raymundo-riva-palacio/"
+      }
+     ],
+     "publisher": {
+      "@type": "NewsMediaOrganization",
+      "name": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://www.elfinanciero.com.mx/resources/images/elfinanciero/ef-logo.png",
+       "width": 272,
+       "height": 100
+      },
+      "sameAs": [
+       "https://www.facebook.com/ElFinancieroMx/",
+       "https://twitter.com/ElFinanciero_Mx",
+       "https://www.youtube.com/user/FinancieroMexico"
+      ]
+     },
+     "articleSection": "Estrictamente Personal",
+     "video": {},
+     "about": {}
+    }
+   ],
+   "headers": {
+    "cache-control": "private, max-age=60",
+    "content-encoding": "gzip",
+    "content-security-policy": "upgrade-insecure-requests",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:42:44 GMT",
+    "etag": "W/\"6376d-t4ADvUEQdaxBds9z2+hBiwU8vBU\"",
+    "expires": "Sat, 12 Dec 2026 02:43:44 GMT",
+    "last-modified": "Sat, 12 Dec 2026 02:42:44 GMT",
+    "link": "<https://www.elfinanciero.com.mx/pf/resources/fonts/Geomanist/Geomanist-Light.woff?d=376>;rel=\"preload\";as=\"font\";type=\"font/woff\";crossorigin,<https://www.elfinanciero.com.mx/pf/resources/fonts/Geomanist/Geomanist-Bold.woff?d=376>;rel=\"preload\";as=\"font\";type=\"font/woff\";crossorigin,<https://www.elfinanciero.com.mx/pf/resources/fonts/Geomanist/Geomanist.woff?d=376>;rel=\"preload\";as=\"font\";type=\"font/woff\";crossorigin,<https://www.elfinanciero.com.mx/pf/resources/fonts/Geomanist/Geomanist-Medium.woff?d=376>;rel=\"preload\";as=\"font\";type=\"font/woff\";crossorigin, <https://t.babelmedia.global>;rel=\"preconnect\",<https://www.googletagmanager.com>;rel=\"preconnect\",<https://www.queryly.com>;rel=\"preconnect\",<https://c.amazon-adsystem.com>;rel=\"preconnect\",<https://cdn.taboola.com>;rel=\"preconnect\",<https://sdk.mrf.io>;rel=\"preconnect\"",
+    "server": "openresty",
+    "server-timing": "cdn-cache; desc=REVALIDATE, edge; dur=227, origin; dur=323, ak_p; desc=\"1797043363568_388667086_306861310_54901_27060_20_107_15\";dur=1",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Accept-Encoding",
+    "x-akamai-transformed": "9 67376 0 pmb=mRUM,2",
+    "x-arc-cache-tag": "fusion-elfinanciero-index-engine-8,fusion-did-elfinanciero-index-engine-376,fusion-pt-elfinanciero-index-engine-template,fusion-ptid-elfinanciero-index-engine-tjbHMGePPk3R5uHis,fusion-template-id-elfinanciero-index-tjbHMGePPk3R5uHis,fusion-cid-elfinanciero-index-5YDSFHRV6BFR7MEH3EAZWTPPKI,url-elfinanciero-index-c6781283,url-elfinanciero-elfinanciero-index-c6781283,f200cf528baba58173056fad925c9964,f8f576d727cc4de7053fdf75cff376e0,ac93838d806b7fbe5ee04a601a868cc0,101a8665b035ee01c561ad28c9a57543,f0f029c5468a0b49ff3dc3cf08a83aa0",
+    "x-arc-edgecontroller": "1.8.7",
+    "x-arc-pb-edge": "0",
+    "x-arc-pb-mx-id": "00000000",
+    "x-arc-pb-request-id": "211425ab-b05d-4e6a-9350-140251c5fde2",
+    "x-arc-request-id": "0.ce962a17.1797043363.124a54fe",
+    "x-arc-ttl": "-1",
+    "set-cookie": "AKA_A2=A; expires=Sat, 12-Dec-2026 03:42:44 GMT; path=/; domain=elfinanciero.com.mx; secure; HttpOnly"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Delgado, a su suerte – El Financiero\nLas reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el presidente Andrés Manuel López Obrador está nervioso y, junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.\nLos andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban el Rey del Huachicol, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año: Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al Presidente los hallazgos que se estaban haciendo sobre Delgado, no sólo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas penetraron los equipos de las tres principales candidaturas.\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre éstas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\nLos señalamientos de Gálvez llevaron al Presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas, Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso, a finales de diciembre pasado, a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que –con el aval del Presidente– le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\nTodas las informaciones que fueron trascendiendo de la probable relación criminal de Delgado con Carmona fueron minimizadas por el Presidente, quien sólo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos es lo fundamental a seis días de las elecciones.\nPero en el mediano y largo plazo, el control de daños comenzó.\nLa decisión fue que el Presidente no hablara del tema ante el temor de que, si hay pruebas que involucren a Delgado con el crimen organizado, fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Delgado, a su suerte – El Financiero\n\nLas reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el presidente Andrés Manuel López Obrador está nervioso y, junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.\n\nLos andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban el _Rey del Huachicol_, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año: Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\n\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al Presidente los hallazgos que se estaban haciendo sobre Delgado, no sólo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\n\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas penetraron los equipos de las tres principales candidaturas.\n\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre éstas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\n\nLos señalamientos de Gálvez llevaron al Presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas, Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\n\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso, a finales de diciembre pasado, a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\n\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que –con el aval del Presidente– le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\n\nTodas las informaciones que fueron trascendiendo de la probable relación criminal de Delgado con Carmona fueron minimizadas por el Presidente, quien sólo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos es lo fundamental a seis días de las elecciones.\n\nPero en el mediano y largo plazo, el control de daños comenzó.\n\nLa decisión fue que el Presidente no hablara del tema ante el temor de que, si hay pruebas que involucren a Delgado con el crimen organizado, fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+  "crawl": {
+   "loadedUrl": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+   "loadedTime": "2026-12-12T02:42:51.568Z",
+   "referrerUrl": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 201819,
+   "contentType": "text/html"
+  },
+  "metadata": {
+   "canonicalUrl": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+   "title": "Delgado, a su suerte",
+   "description": "ESTRICTAMENTE PERSONAL",
+   "author": null,
+   "keywords": "Estrictamente personal, Mario Delgado, Morena, DEA,Xóchitl GálvezAndrés Manuel López ObradorClaudia Sheinbaum",
+   "languageCode": "es-MX",
+   "openGraph": [
+    {
+     "property": "og:title",
+     "content": "Delgado, a su suerte"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:url",
+     "content": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html"
+    },
+    {
+     "property": "og:description",
+     "content": "ESTRICTAMENTE PERSONAL"
+    },
+    {
+     "property": "og:locale",
+     "content": "es_LA"
+    },
+    {
+     "property": "og:site_name",
+     "content": "DEBATE"
+    },
+    {
+     "property": "og:image",
+     "content": "https://www.debate.com.mx/__export/1716799616316/sites/debate/img/2024/05/27/mario_delgado.jpg_242310155.jpg"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "http://schema.org",
+     "@type": "NewsArticle",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html"
+     },
+     "headline": "Delgado, a su suerte",
+     "alternativeHeadline": "Delgado, a su suerte",
+     "image": [
+      "https://www.debate.com.mx/__export/1716799616316/sites/debate/img/2024/05/27/mario_delgado.jpg_554688468.jpg",
+      "https://www.debate.com.mx/__export/1716799616316/sites/debate/img/2024/05/27/mario_delgado.jpg_1902800913.jpg",
+      "https://www.debate.com.mx/__export/1716799616316/sites/debate/img/2024/05/27/mario_delgado.jpg_423682103.jpg"
+     ],
+     "datePublished": "2024-05-27T01:47:00-0700",
+     "dateModified": "2024-05-27T01:47:01-0700",
+     "dateCreated": "2024-05-27T01:47:00-0700",
+     "author": {
+      "@type": "Person",
+      "name": "RaymundoRiva Palacio"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "name": "DEBATE",
+      "url": "https://www.debate.com.mx",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://www.debate.com.mx/arte/el-debate/fullamp/logo_amp.png",
+       "width": "600",
+       "height": "60"
+      }
+     },
+     "articleSection": "Opinión",
+     "wordCount": 1010,
+     "url": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+     "articleBody": "Las reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el presidente Andrés Manuel López Obrador está nervioso y junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.Los andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban “el rey del huachicol”, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.En varias ocasiones el fiscal Alejandro Gertz Manero le comentó al presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.Las sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas.Código Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.Los señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.Oficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.Código Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.Todas las informaciones que fueron trascendiendo de la relación de la probable relación criminal de Delgado con Carmona fueron minimizadas por el presidente, quien solo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos, es lo fundamental a seis días de las elecciones.Pero en el mediano y largo plazo, el control de daños comenzó.La decisión fue que el presidente no hablara del tema ante el temor de que si hay pruebas que involucren a Delgado con el crimen organizado, que fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.rrivapalacio2024@gmail.comX: @rivapaMás del mismo autor:",
+     "description": "ESTRICTAMENTE PERSONAL",
+     "keywords": "Estrictamente personal, Mario Delgado, Morena, DEA,Xóchitl GálvezAndrés Manuel López ObradorClaudia Sheinbaum"
+    }
+   ],
+   "headers": {
+    "connection": "keep-alive",
+    "content-type": "text/html",
+    "date": "Sat, 12 Dec 2026 02:42:51 GMT",
+    "keep-alive": "timeout=5",
+    "transfer-encoding": "chunked",
+    "x-apify-unblocker-final-url": "https://www.debate.com.mx/opinion/Delgado-a-su-suerte-20240527-0003.html",
+    "x-apify-unblocker-route": "CALLISTO"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Delgado, a su suerte\nLas reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el presidente Andrés Manuel López Obrador está nervioso y junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.\nLos andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban “el rey del huachicol”, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas.\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\nLos señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\nTodas las informaciones que fueron trascendiendo de la relación de la probable relación criminal de Delgado con Carmona fueron minimizadas por el presidente, quien solo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos, es lo fundamental a seis días de las elecciones.\nPero en el mediano y largo plazo, el control de daños comenzó.\nLa decisión fue que el presidente no hablara del tema ante el temor de que si hay pruebas que involucren a Delgado con el crimen organizado, que fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.\nrrivapalacio2024@gmail.com\nX: @rivapa\nMás del mismo autor:\nPersecución a crítica y críticos\nIncompetencia peligrosa\nClaudia en Tercer Grado",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Delgado, a su suerte\n\nLas reiteradas **acusaciones** de la **candidata** de la **oposición** **Xóchitl Gálvez** contra el **presidente** de **Morena**, **Mario Delgado**, sobre su presunto **involucramiento** en el negocio del **robo de combustible** y **daños al erario**, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. **Gálvez** no ha aportado pruebas que sostengan su dicho, pero el **presidente Andrés Manuel López Obrador** está **nervioso** y junto con su equipo más cercano de colaboradores, decidió que **Delgado se defienda él mismo**. Ante la **posibilidad** de que surja la **documentación que lo vincula al crimen organizado**, el repliegue táctico presidencial equivale a un **abandono político**.\n\nLos andares de **Delgado** por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus **vinculaciones** con **personajes relacionados con el crimen organizado**, particularmente con **Sergio Carmona**, un **empresario tamaulipeco financiero de Morena** a quien llamaban “el **rey del huachicol**”, que fue **asesinado en Monterrey** en noviembre de **2021**. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las **relaciones entre ellos dos** y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\n\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\n\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas.\n\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\n\nLos señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\n\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\n\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\n\nTodas las informaciones que fueron trascendiendo de la relación de la probable relación criminal de Delgado con Carmona fueron minimizadas por el presidente, quien solo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos, es lo fundamental a seis días de las elecciones.\n\nPero en el mediano y largo plazo, el control de daños comenzó.\n\nLa decisión fue que el presidente no hablara del tema ante el temor de que si hay pruebas que involucren a Delgado con el crimen organizado, que fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.\n\nrrivapalacio2024@gmail.com\n\nX: @rivapa\n\nMás del mismo autor:\n\n*   [Persecución a crítica y críticos](https://www.debate.com.mx/opinion/Persecucion-a-critica-y-criticos-20240524-0008.html)\n*   [Incompetencia peligrosa](https://www.debate.com.mx/opinion/Incompetencia-peligrosa-20240523-0006.html)\n*   [Claudia en Tercer Grado](https://www.debate.com.mx/opinion/Claudia-en-Tercer-Grado-20240522-0008.html)",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+  "crawl": {
+   "loadedUrl": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+   "loadedTime": "2026-12-12T02:43:23.300Z",
+   "referrerUrl": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 176365,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+   "title": "Delgado, a su suerte | ABC Noticias",
+   "description": "Tras la acusación hecha por  Xóchitl Gálvez en contra de Mario Delgado, han puesto nervioso a Andrés Manuel López Obrado, pero ¿a qué se debe este nerviosismo?",
+   "author": null,
+   "keywords": null,
+   "languageCode": "es-MX",
+   "openGraph": [
+    {
+     "property": "og:title",
+     "content": "Delgado, a su suerte"
+    },
+    {
+     "property": "og:description",
+     "content": "Tras la acusación hecha por  Xóchitl Gálvez en contra de Mario Delgado, han puesto nervioso a Andrés Manuel López Obrado, pero ¿a qué se debe este nerviosismo?"
+    },
+    {
+     "property": "og:url",
+     "content": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html"
+    },
+    {
+     "property": "og:image",
+     "content": "https://img.abcnoticias.mx/WOsDuNaTzVKNYLyHEghFKPYQ_M7z7QHcChoAZ98Fc2Y/rs:fill:1200:630:0/g:fp:0.5:0.5/f:jpg/aHR0cHM6Ly9hc3NldHMuYWJjbm90aWNpYXMubXgvZm90b2dyYWZpYXMvMjAyNC81LzE1LzI0Nzg0OS5wbmc"
+    },
+    {
+     "property": "og:image:type",
+     "content": "image/jpeg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "1200"
+    },
+    {
+     "property": "og:image:height",
+     "content": "630"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2024-05-26T18:00:00-06:00"
+    },
+    {
+     "property": "article:section",
+     "content": "Opinión"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "NewsArticle",
+     "headline": "Delgado, a su suerte",
+     "description": "Tras la acusación hecha por  Xóchitl Gálvez en contra de Mario Delgado, han puesto nervioso a Andrés Manuel López Obrado, pero ¿a qué se debe este nerviosismo?",
+     "image": "https://assets.abcnoticias.mx/fotografias/2024/5/15/247849.png",
+     "datePublished": "2024-05-26T18:00:00-06:00",
+     "dateModified": "2024-05-26T18:00:00-06:00",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Raymundo Riva Palacio",
+       "url": "https://abcnoticias.mx/autor/raymundo-riva-palacio.html"
+      }
+     ],
+     "publisher": {
+      "@type": "Organization",
+      "name": "ABC Noticias",
+      "url": "https://abcnoticias.mx"
+     },
+     "articleSection": "Opinión",
+     "keywords": "",
+     "articleBody": "Las reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el Presidente Andrés Manuel López Obrador está nervioso y junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político. Los andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban “el rey del huachicol”, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas. En varias ocasiones el fiscal Alejandro Gertz Manero le comentó al Presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos. Las sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas. Código Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena. Los señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos. Oficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero. Código Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del Presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron ",
+     "inLanguage": "es",
+     "url": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html"
+     }
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://abcnoticias.mx"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Opinión",
+       "item": "https://abcnoticias.mx/opinion"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Delgado, a su suerte",
+       "item": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html"
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "connection": "keep-alive",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:43:23 GMT",
+    "keep-alive": "timeout=5",
+    "transfer-encoding": "chunked",
+    "x-apify-unblocker-final-url": "https://abcnoticias.mx/opinion/2024/5/27/delgado-su-suerte-214339.html",
+    "x-apify-unblocker-route": "CALLISTO"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Delgado, a su suerte | ABC Noticias\nTras la acusación hecha por Xóchitl Gálvez en contra de Mario Delgado, han puesto nervioso a Andrés Manuel López Obrado, pero ¿a qué se debe este nerviosismo?\nLas reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el Presidente Andrés Manuel López Obrador está nervioso y junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.\nLos andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban “el rey del huachicol”, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al Presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas.\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\nTe puede interesar:Morena en el estira y afloja de sus aspirantes a la gubernatura de NL\nLos señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del Presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\nTodas las informaciones que fueron trascendiendo de la relación de la probable relación criminal de Delgado con Carmona fueron minimizadas por el Presidente, quien solo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos, es lo fundamental a seis días de las elecciones.\nPero en el mediano y largo plazo, el control de daños comenzó. La decisión fue que el Presidente no hablara del tema ante el temor de que si hay pruebas que involucren a Delgado con el crimen organizado, que fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.\nrrivapalacio2024@gmail.com\nX: @rivapa",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Delgado, a su suerte | ABC Noticias\n\nTras la acusación hecha por Xóchitl Gálvez en contra de Mario Delgado, han puesto nervioso a Andrés Manuel López Obrado, pero ¿a qué se debe este nerviosismo?\n\nLas reiteradas acusaciones de la candidata de la oposición Xóchitl Gálvez contra el presidente de Morena, Mario Delgado, sobre su presunto involucramiento en el negocio del robo de combustible y daños al erario, fue motivo de preocupación y discusión toda la semana pasada en Palacio Nacional. Gálvez no ha aportado pruebas que sostengan su dicho, pero el Presidente Andrés Manuel López Obrador está nervioso y junto con su equipo más cercano de colaboradores, decidió que Delgado se defienda él mismo. Ante la posibilidad de que surja la documentación que lo vincula al crimen organizado, el repliegue táctico presidencial equivale a un abandono político.\n\nLos andares de Delgado por caminos oscuros no son nuevos. Desde hace más de un año la Fiscalía General ha estado documentando sus vinculaciones con personajes relacionados con el crimen organizado, particularmente con Sergio Carmona, un empresario tamaulipeco financiero de Morena a quien llamaban “el rey del huachicol”, que fue asesinado en Monterrey en noviembre de 2021. Los servicios de inteligencia mexicanos tienen una investigación amplia sobre las relaciones entre ellos dos y cómo el dinero de Carmona fue utilizado en cuando menos ocho de las elecciones para gobernador ese mismo año, Baja California, Michoacán, Nayarit, Nuevo León, Sinaloa, Tamaulipas, Tlaxcala y Zacatecas.\n\nEn varias ocasiones el fiscal Alejandro Gertz Manero le comentó al Presidente los hallazgos que se estaban haciendo sobre Delgado, no solo de sus relaciones peligrosas sino también del uso de recursos de procedencia desconocida, pero los ignoró. Gertz Manero informó a fines del año pasado a López Obrador sobre una propiedad que había adquirido el líder de Morena en Valle de Bravo, cuya remodelación se estimaba en 50 millones de pesos, y este año agregó la compra de otras dos casas en la Ciudad de México, cuyo valor no corresponde a sus ingresos públicos.\n\nLas sospechas sobre Delgado se convirtieron en líneas de investigación tras el asesinato de Carmona, y se volvieron prioritarias para varias áreas del gobierno federal en vísperas del proceso para seleccionar la candidatura presidencial de Morena, que arrojaron vínculos que alarmaron por la relación del empresario asesinado con varios cárteles de la droga y su cercanía con importantes figuras de Morena en Tamaulipas. También, porque políticos ligados a los principales cárteles de las drogas, penetraron los equipos de las tres principales candidaturas.\n\nCódigo Magenta, el sitio que dirige Ramón Alberto Garza, tuvo acceso a los archivos de los teléfonos celulares de Carmona, que incluyen comunicaciones y conversaciones, videos e imágenes de políticos muy cercanos a Delgado con el empresario. Entre estas figura Gabriela Jiménez, miembro del Consejo Nacional de Morena y aspirante a una diputación por Azcapotzalco, a quien Delgado colocó en el cuarto de guerra de la candidata presidencial Claudia Sheinbaum, y Erasmo González Robledo, presidente de la Comisión de Presupuesto de la Cámara de Diputados, que en los informes de inteligencia figura como la presunta bisagra del dinero procedente de la delincuencia organizada generado por Carmona, y el financiamiento a Morena.\n\n[\n\n![Morena en el estira y afloja de sus aspirantes a la gubernatura de NL](https://img.abcnoticias.mx/x1-rTd4hlf31a1v1S51feezAUx8rGWAQr93mwuHnjkc/rs:fill:440:330:0/g:fp:0.5:0.5/aHR0cHM6Ly9hc3NldHMuYWJjbm90aWNpYXMubXgvZm90b2dyYWZpYXMvMjAyNi84LzIwLzM1ODgwNC5wbmc)\n\nTe puede interesar:Morena en el estira y afloja de sus aspirantes a la gubernatura de NL\n\n\n\n](https://abcnoticias.mx/opinion/2026/8/21/morena-en-el-estira-afloja-de-sus-aspirantes-la-gubernatura-de-nl-287540.html)\n\nLos señalamientos de Gálvez llevaron al presidente a pedirle a Gertz Manero que consulte oficialmente al Departamento de Justicia de Estados Unidos si existe una investigación formal contra Delgado en ese país. Información extraoficial sobre esta investigación se la proporcionó el fiscal a López Obrador el año pasado. Delgado buscó varias veces a Gertz Manero para pedirle su intervención ante Estados Unidos, pero por la forma como ha seguido actuando el fiscal, no parece haberle ayudado en nada. Delgado, dijeron funcionarios, ha buscado desde el año pasado abogados ante la eventualidad de una acusación, mientras que hay recomendaciones para que ni él ni el gobernador de Tamaulipas Américo Villarreal, ni su hijo Américo Villarreal Santiago, candidato plurinominal al Senado, viajen a Estados Unidos.\n\nOficialmente, como sucede normalmente cuando hay casos abiertos, las autoridades estadounidenses no han confirmado ni negado que exista una investigación que involucre a Delgado. Pero un reportero de Código Magenta tuvo acceso a finales de diciembre pasado a un fragmento del expediente de la DEA que forma parte de la acusación contra Carmona en la Corte del Distrito Oeste de Texas por lavado de dinero.\n\nCódigo Magenta vio un memorando de la reunión que tuvo el hermano del empresario Julio Carmona con la DEA semana y media después de su asesinato, para convertirse en testigo protegido. Carmona había sido director del puerto de Altamira, nombrado por el entonces director de Aduanas en el gobierno de López Obrador, Ricardo Peralta, y despedidos ambos por presuntos actos de corrupción. Peralta fue rescatado por la exsecretaria de Gobernación, Olga Sánchez Cordero, que -con el aval del Presidente- le autorizó hablar con cárteles de la droga para reducir la violencia, hasta que lo despidieron y se incorporó al equipo del excandidato Adán Augusto López. Julio Carmona no es el único testigo protegido que está aportando información sobre las redes de vínculos criminales y políticos de Carmona, sino también está el hijo de un general.\n\nTodas las informaciones que fueron trascendiendo de la relación de la probable relación criminal de Delgado con Carmona fueron minimizadas por el Presidente, quien solo hasta ahora, tras la denuncia de Gálvez, reaccionó. Sheinbaum tampoco actuó y Delgado se mantiene como el coordinador de su campaña y de todas las campañas de Morena en el país, y Gabriela Jiménez permanece en la sala de control y decisión de la candidata. El costo-beneficio en términos de ética política no es una variable que tomen en cuenta quienes están en el poder. Que no se interrumpa la operación política y la aplicación de los recursos, es lo fundamental a seis días de las elecciones.\n\nPero en el mediano y largo plazo, el control de daños comenzó. La decisión fue que el Presidente no hablara del tema ante el temor de que si hay pruebas que involucren a Delgado con el crimen organizado, que fuera él quien pagara el costo. El problema es que no pararía con él, pues la información hasta ahora es que dinero del narco presumiblemente ha sido factor estratégico en las victorias electorales de Morena.\n\n_rrivapalacio2024@gmail.com_\n\n_X: @rivapa_",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ }
+]

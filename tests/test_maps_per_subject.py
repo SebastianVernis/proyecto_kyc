@@ -283,6 +283,13 @@ class TestGenerateSubjectHtmlWithExtraMaps(unittest.TestCase):
 class TestGeocodeAddressLocalFirst(unittest.TestCase):
     """geocode_address debe intentar LOCAL primero, fallback al público."""
 
+    def setUp(self):
+        # geocode_address cachea los aciertos (una dirección repetida en un dossier
+        # no debe gastar otra petición): cada prueba parte de la caché vacía, o de lo
+        # contrario la segunda no llega a llamar a urlopen.
+        from report_generator import limpiar_cache_geocode
+        limpiar_cache_geocode()
+
     def _make_response(self, body_list):
         """Crea un objeto tipo HTTPResponse con .read() funcional.
 
@@ -593,9 +600,11 @@ class TestCFEFallbackHTMLRendering(unittest.TestCase):
                                      extra_maps=maps)
         # NO debe mencionar "Integración pasada" (porque count=0)
         self.assertNotIn("Integración pasada", html)
-        # Pero sí debe mencionar que no se pudo geocodificar
+        # Pero sí debe avisar de que el domicilio no se pudo ubicar, y decirlo como
+        # límite de la consulta (con su anexo), no como hallazgo sobre el sujeto.
         self.assertIn("alert-warn", html)
-        self.assertIn("Sin ubicación verificable", html)
+        self.assertIn("Domicilio no ubicable en el mapa", html)
+        self.assertIn("04d", html)
 
 
 class TestSearchCFEByDomicilioFunction(unittest.TestCase):

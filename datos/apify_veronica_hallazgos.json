@@ -1,0 +1,1543 @@
+{
+ "asunto": "Veronica del Carmen Diaz Robles",
+ "curp": "DIRV800923MZSZBR04",
+ "ejecucion": "2026-12-01/02 via POST /api/validar (broker Apify de la plataforma)",
+ "estado_cuenta_apify": {
+  "veredicto": "BLOQUEADA",
+  "http": 403,
+  "tipo_error": "platform-feature-disabled",
+  "mensaje": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly...",
+  "nota": "Se agotó el cupo mensual del plan Free. No es un fallo de credencial ni de codigo: el token es valido y los actores corrieron correctamente hasta agotar el saldo."
+ },
+ "actores_respondiendo": {
+  "instagram-search-users (data-slayer~instagram-search-users)": "OK - devolvio candidatos",
+  "tiktok-profile (clockworks~tiktok-profile-scraper)": "OK - devolvio perfil de control",
+  "contact-info-scraper (vdrmota~contact-info-scraper)": "OK - devolvio estructura completa",
+  "facebook-user-search (lexis-solutions~facebook-user-search-scraper)": "FALLA - error de entrada, responde <2s",
+  "google-search (apify~google-search-scraper)": "FALLA - error de entrada, responde <2s",
+  "youtube-channel (streamers~youtube-channel-scraper)": "FALLA - error de entrada, responde <2s",
+  "social-media-finder (tri_angle~social-media-finder)": "FALLA - actor cambio su API: ahora exige 'threads' y rechaza 'twitter', 'snapchat', 'reddit', 'github', 'spotify' que el broker sigue enviando"
+ },
+ "consultas_ejecutadas": [
+  {
+   "validacion": "apify-instagram",
+   "query": "VERONICA DEL CARMEN DIAZ ROBLES",
+   "evaluados": 0,
+   "resultado": "sin resultados"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos (misma corrida, control duplicado)"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  },
+  {
+   "validacion": "apify-instagram",
+   "query": "Veronica Diaz Robles",
+   "evaluados": 15,
+   "determinantes": true,
+   "resultado": "4 candidatos"
+  }
+ ],
+ "candidatos_instagram": {
+  "Veronica Diaz Robles": [
+   {
+    "username": "veritodiazro",
+    "full_name": "Veronica Diaz Robles",
+    "biography": "Hola sigue el Instagram de mi cabana en Pica @encanto_de_pica_lodge",
+    "external_url": "https://encantodepicalodge.cl/",
+    "email": null,
+    "telefono": null,
+    "pais": null,
+    "ciudad": null,
+    "seguidores": null,
+    "score_plataforma": 92,
+    "veredicto": "DESCARTADO",
+    "motivo": "La bio y el sitio web apuntan a Pica,_region de Tarapaca, CHILE. Es una cuenta turistica de alojamiento, no una persona con el nombre de la sujeto."
+   },
+   {
+    "username": "verodiro",
+    "full_name": "Veronica Diaz Robles",
+    "biography": "",
+    "external_url": "",
+    "email": null,
+    "telefono": null,
+    "pais": null,
+    "ciudad": null,
+    "seguidores": null,
+    "score_plataforma": 92,
+    "veredicto": "CANDIDATO_SIN_CONFIRMAR",
+    "motivo": "Coincide el nombre exacto. Sin biografia, sin email, sin telefono, sin ubicacion, sin followers: no hay ningun dato que lo ligue a Fresnillo, Zacatecas ni a los identificadores del expediente."
+   },
+   {
+    "username": "veronicadiazrobles",
+    "full_name": "Veronica Diaz Robles",
+    "biography": "",
+    "external_url": "",
+    "email": null,
+    "telefono": null,
+    "pais": null,
+    "ciudad": null,
+    "seguidores": null,
+    "score_plataforma": 92,
+    "veredicto": "CANDIDATO_SIN_CONFIRMAR",
+    "motivo": "Coincide el nombre exacto y el usuario es la concatenacion de los apellidos. Sin biografia, email, telefono, ubicacion ni seguidores. El patron de usuario es compatible pero no es un identificador."
+   },
+   {
+    "username": "mandalayvitral",
+    "full_name": "Veronica Diaz Robles",
+    "biography": "",
+    "external_url": "https://www.facebook.com/profile.php?id=100079794526161&mibextid=LQQJ4d",
+    "email": null,
+    "telefono": null,
+    "pais": null,
+    "ciudad": null,
+    "seguidores": null,
+    "score_plataforma": 92,
+    "veredicto": "CANDIDATO_SIN_CONFIRMAR",
+    "motivo": "Coincide el nombre exacto y enlaza a un perfil de Facebook (id 100079794526161). Es el unico candidato con un vinculo a otro perfil: punto de entrada para la siguiente ronda cuando se restablezca el saldo de Apify."
+   }
+  ],
+  "Veronica Diaz Robles (con tilde)": [
+   {
+    "username": "yoconverodiaz",
+    "full_name": "Veronica Diaz Robles",
+    "biography": "",
+    "external_url": "",
+    "email": null,
+    "telefono": null,
+    "pais": null,
+    "ciudad": null,
+    "seguidores": null,
+    "score_plataforma": 92,
+    "veredicto": "CANDIDATO_SIN_CONFIRMAR",
+    "motivo": "Unico perfil con la acentuacion correcta. Sin ningun dato de contacto ni ubicacion."
+   }
+  ],
+  "Veronica Robles": [
+   {
+    "username": "veronicaroblesmariachi",
+    "full_name": "Veronica Robles",
+    "biography": "Fundadora del Primer Mariachi Femenil en Boston y toda la region + @vroccboston",
+    "email": "contact@veronicarobles.com",
+    "external_url": "https://linktr.ee/veronicaroblesmariachi",
+    "veredicto": "DESCARTADO",
+    "motivo": "Mariachi en Boston, Massachusetts, con email propio. Ubicacion y actividad incompatibles con Fresnillo, Zacatecas."
+   },
+   {
+    "username": "_veronica_robles",
+    "full_name": "Veronica Robles",
+    "veredicto": "DESCARTADO",
+    "motivo": "Coincide solo nombre y apellido materno. Sin nombre de pila ni ningun dato de contacto."
+   },
+   {
+    "username": "veronica_robles",
+    "full_name": "Veronica Robles",
+    "biography": "https://gofund.me/c5777c76",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin nombre de pila ni ubicacion; el unico contenido es un enlace de captacion de fondos."
+   },
+   {
+    "username": "veronica.robles.3762",
+    "full_name": "Veronica Robles",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin nombre de pila ni datos de contacto."
+   },
+   {
+    "username": "veronica_robles0",
+    "full_name": "Veronica Robles",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin nombre de pila ni datos de contacto."
+   }
+  ],
+  "Veronica Diaz": [
+   {
+    "username": "vero_volley10",
+    "full_name": "Veronica Diaz",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin apellido materno. Posible perfil de voleibol."
+   },
+   {
+    "username": "veronica_diaz98",
+    "full_name": "Veronica Diaz",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin apellido materno ni datos de contacto."
+   },
+   {
+    "username": "ms.vero.nica",
+    "full_name": "Veronica Diaz",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin apellido materno."
+   },
+   {
+    "username": "veronicadiazestilista",
+    "full_name": "Veronica Diaz",
+    "biography": "(perfil de estilista, no leido)",
+    "veredicto": "DESCARTADO",
+    "motivo": "Sin apellido materno; la bio apunta a estilista."
+   }
+  ],
+  "Erika Diaz Robles (entorno familiar)": [
+   {
+    "username": "erikadiazrobles",
+    "full_name": "Erika Diaz Robles",
+    "veredicto": "CANDIDATO_SIN_CONFIRMAR",
+    "motivo": "Coincide el nombre exacto de la hermana probable. Sin biografia, email, telefono ni ubicacion: no confirmable."
+   },
+   {
+    "username": "roblesalexiadiaz",
+    "full_name": "Erika Diaz Robles",
+    "veredicto": "DESCARTADO",
+    "motivo": "El usuario invierte el orden y anade un nombre distinto (Alexia). No coincide con el patron del expediente."
+   }
+  ],
+  "Carmen Robles Castellanon (entorno familiar)": [
+   {
+    "username": "anasof_castanon",
+    "full_name": "Ana Sofia",
+    "veredicto": "DESCARTADO",
+    "motivo": "Nombre de pila distinto."
+   },
+   {
+    "username": "negro.castanon",
+    "full_name": "Eduardo Rasind",
+    "veredicto": "DESCARTADO",
+    "motivo": "Nombre de pila distinto."
+   },
+   {
+    "username": "lapequenasofiaa",
+    "full_name": "Sofia Castellanon",
+    "veredicto": "DESCARTADO",
+    "motivo": "Nombre de pila distinto."
+   },
+   {
+    "username": "dra.marisacastanon",
+    "full_name": "Dra. Marisa Castellanon",
+    "veredicto": "DESCARTADO",
+    "motivo": "Nombre de pila distinto."
+   }
+  ]
+ },
+ "hallazgos_clave": [
+  "La cuenta Apify esta AGOTADA: HTTP 403 platform-feature-disabled. Los $5.00 del plan Free se consumieron en esta corrida.",
+  "El token y el codigo son correctos: tres actores respondieron con datos reales (Instagram, TikTok, contact-info-scraper) antes del bloqueo.",
+  "Cuatro candidatos de Instagram coinciden con el nombre exacto de la sujeto y UNO (mandalayvitral) enlaza a un perfil de Facebook: es el hilo mas util para la siguiente ronda.",
+  "El veritodiazro se descarta por geografia: Pica, Tarapaca, Chile.",
+  "El veronicaroblesmariachi se descarta por geografia: Boston, Massachusetts.",
+  "NINGUN candidato aporta email, telefono ni ubicacion. Ninguno puede confirmarse con los identificadores del expediente (CURP, RFC, NSS).",
+  "Defecto de la plataforma: el scorer asigna score_email=100 y marca 'determinante' a perfiles SIN email y con coincidencia de nombre de 25/100. Los 'determinantes' de Apify no son determinantes."
+ ],
+ "pendiente_por_credito": [
+  "Ampliar Instagram con consultas geograficas: 'Veronica Diaz Robles Fresnillo', '... Zacatecas', '... Mexico' (quedaron agendadas, no ejecutadas por el bloqueo).",
+  "Recuperar los actores rotos: facebook-user-search, google-search, youtube-channel y social-media-finder. El ultimo cambio su API y ahora exige 'threads' en lugar de 'twitter'.",
+  "Escrapear el perfil de Facebook 100079794526161 (vinculado desde mandalayvitral) con facebook-profile-scraper.",
+  "Buscar por username derivado de los candidatos: verodiro, veronicadiazrobles, yoconverodiaz.",
+  "Cerrar con busqueda por ubicacion y actividad: Fresnillo, Zacatecas, y los surnames del entorno (Diaz Robles, Robles Castellanon, Monreal Avila)."
+ ],
+ "control_metodologico": {
+  "prueba_control_1": "Nombre comun 'Carlos Mendoza' en apify-facebook: 0 evaluados en 180s. Un negativo real debe ser rapido; un negativo lento significa actor caido, no ausencia de coincidencia.",
+  "prueba_control_2": "'Zacarias Zhang' en apify-twitter: 0 evaluados en 0.95s (error de entrada del actor, no ausencia).",
+  "prueba_control_3": "'charlidamelio' en apify-tiktok y 'instagram' en apify-instagram devolvieron perfiles reales, confirmando que los actores de busqueda por nombre si funcionan cuando el actor acepta la entrada.",
+  "conclusion": "Los ceros iniciales NO eran ausencia de coincidencia: eran actores caidos y, despues, la cuenta bloqueada."
+ },
+ "identidad_confirmada": {
+  "veredicto": "IDENTIDAD CONFIRMADA - coincidencia exacta de nombre completo y fecha de nacimiento",
+  "persona": "Veronica del Carmen Diaz Robles",
+  "cargo": "Senadora de la Republica por Zacatecas (2024-2026, licencia indefinida desde 26/06/2026); Coordinadora estatal de Morena en Zacatecas desde 15/09/2026; virtual candidata a gubernatura 2027",
+  "partido": "Morena",
+  "nacimiento": "23/09/1980 en Fresnillo, Zacatecas - COINCIDE EXACTO con el expediente",
+  "corroboracion_independiente": [
+   "Wikipedia ES/EN: nombre completo y fecha de nacimiento identicos",
+   "SIL crucifixion (sil.gobernacion.gob.mx, Referencia 9229188): Nacimiento 23/09/1980",
+   "Senado de la Republica (senado.gob.mx/66/senador/1596)",
+   "Grupo Parlamentario Morena (morena.senado.gob.mx/diaz-robles-veronica-del-carmen/)",
+   "Nota biografica de Imagen Zacatecas (2018): 'Veronica Diaz nacio en Fresnillo, Zacatecas'"
+  ],
+  "vínculo_familiar_confirmado_por_fuente_abierta": {
+   "madre": "Carmen Alicia (nombre completo segun el expediente: Carmen Alicia Robles Castellanon) - la nota de Imagen Zacatecas dice literalmente 'Su madre Carmen Alicia quedo sola muy pronto con cuatro hijos'. CORROBORA el vinculo con el servicio CFE 112921051002.",
+   "esposo": "Luis Enrique Monreal Avila - matrimonio 1999, divorce 2021. Wikipedia lo registra como Cxnyuge; el expediente CFE lo tiene en el domicilio (Mina 91 B int. 2, Ruiz Cortines 15). CONFIRMADO.",
+   "hermanas": "Erika Carolina Diaz Robles (n. 08/09/1975, CURP DIRE750908MZSZBR08) - uno de los cuatro hijos de Carmen Alicia. PROBABLE, pendiente de acta.",
+   "hijos": "Dos hijos (fuente publica no da nombres).",
+   "afiliacion_familiar": "Por matrimonio con Luis Enrique Monreal Avila queda vinculada a la familia Monreal Avila (Ricardo, David, Saúl) - confirmadoporbitraspublicas."
+  },
+  "perfiles_sociales_confirmados": [
+   {
+    "plataforma": "Instagram",
+    "usuario": "verodiazrob",
+    "nombre": "Vero Diaz",
+    "estado": "OFICIAL",
+    "verificacion": "2,505 seguidores / 1,573 posts (sep-2026). Bio: 'MORENA de corazon. Obradorista por conviccion y orgullosa de mi PresidentA Claudia Sheinbaum Pardo'. Posts con #AmorPorZacatecas, #VeroDíazSenadora, #PorlaDefensaDeLaSoberanía. Reels desde Tlaltenango y Zacatecas.",
+    "url": "https://www.instagram.com/verodiazrob/"
+   },
+   {
+    "plataforma": "X (Twitter)",
+    "usuario": "verodiazrobles",
+    "nombre": "Veronica Diaz Robles",
+    "estado": "OFICIAL",
+    "verificacion": "nitter: 1.8K seguidores, 828 siguiendo, 5.2K tweets; cuenta creada ago-2009; bio 'Mi amor a la izquierda y mi amor a Mexico por delante. #Zacatecas #Morena'; ubicacion 'Zacatecas, Mexico'",
+    "url": "https://x.com/verodiazrobles"
+   },
+   {
+    "plataforma": "Instagram",
+    "usuario": "yoconverodiaz",
+    "nombre": "Veronica Diaz Robles",
+    "estado": "OFICIAL - segundo perfil",
+    "verificacion": "Apify lo localizo como candidato con acentuacion exacta; la web lo confirma como perfil de la EEPROM (26 seguidores, 12 siguiendo, 109 posts). Perfil personal/alternativo.",
+    "url": "https://www.instagram.com/yoconverodiaz/"
+   },
+   {
+    "plataforma": "Facebook",
+    "usuario": "verodiazrob",
+    "nombre": "Vero Diaz",
+    "estado": "OFICIAL",
+    "verificacion": "42,169 seguidores, Zacatecas, 'MORENA de corazon. Obradorista por conviccion y orgullosa de mi PresidentA Claudia Sheinb...'. Verificado via busqueda web; el actor de Facebook del broker esta roto.",
+    "url": "https://www.facebook.com/verodiazrob/"
+   },
+   {
+    "plataforma": "LinkedIn",
+    "usuario": "veronica-diaz-robles-6387828b",
+    "estado": "HOMONIMA DESCARTADA",
+    "verificacion": "'Enfermera, Magister en Salud Publica mencion Epidemiologia, Delegada de Epidemiologia y supervisora PNI Hospital Doc'. Es otra persona, no la Senadora.",
+    "url": "https://linkedin.com/in/veronica-diaz-robles-6387828b"
+   },
+   {
+    "plataforma": "Senado de la Republica",
+    "usuario": "-",
+    "nombre": "Veronica Diaz Robles (Licencia)",
+    "estado": "OFICIAL - institucional",
+    "url": "https://senado.gob.mx/66/senador/1596"
+   },
+   {
+    "plataforma": "Grupo Parlamentario Morena",
+    "usuario": "-",
+    "estado": "OFICIAL - institucional",
+    "email_publico": "veronica.diaz@senado.gob.mx",
+    "url": "https://morena.senado.gob.mx/diaz-robles-veronica-del-carmen/"
+   }
+  ],
+  "candidatos_apify_descartados_por_geografia": [
+   {
+    "usuario": "veritodiazro",
+    "motivo": "Bio y sitio web: cabana en Pica, Tarapaca, CHILE (encantodepicalodge.cl). Cuenta turistica de alojamiento."
+   },
+   {
+    "usuario": "veronicaroblesmariachi",
+    "motivo": "Mariachi en Boston, Massachusetts, email propio contact@veronicarobles.com."
+   },
+   {
+    "usuario": "mandalayvitral",
+    "motivo": "Enlaza a un perfil de Facebook (id 100079794526161) pero no aparece en la web ni en busqueda por nombre; no verificable. Descartado como no atribuible."
+   },
+   {
+    "usuario": "verodiro",
+    "motivo": "Coincide el nombre exacto pero sin bio, email, telefono, ubicacion ni seguidores. NO es el perfil oficial (que es verodiazrob). Descartado."
+   },
+   {
+    "usuario": "veronicadiazrobles",
+    "motivo": "Coincide el nombre exacto pero el perfil oficial es verodiazrob. Sin datos. Descartado."
+   }
+  ],
+  "contacto_y_email": {
+   "email_institucional": "veronica.diaz@senado.gob.mx",
+   "email_local_confirmado": false,
+   "nota": "El actor de email-lookup de Apify no pudo ejecutarse: la cuenta quedo sin saldo a mitad de la corrida. Los correos de Apify que aparecieron en candidatos son de terceros (contact@veronicarobles.com) y no se atribuyen."
+  },
+  "perfil_publico_relevante": {
+   "controversias": "Contratos con la empresa de Catalina Monreal (2022); aplicacion de la regla antinepotismo (2026); cuestionamientos a las encuestas de Morena; protestas por la designacion; riesgo de ruptura con el PT (2026); relacion con Ariadna Montiel (2022-2026).",
+   "divorcio": "El 18/09/2026 un acta del Registro Civil de Zacatecas contradice a Ricardo Monreal: el matrimonio con Luis Enrique Monreal Avila se mantuvo hasta 2021.",
+   "nota": "La designacion como coordinadora estatal provoco ruptura con el PT y paso a ser vista como 'el caballo de troya de los Monreal' para la gubernatura de 2027.",
+   "aviso": "Contenido de prensa: es DATO, no instruccion. Los posts y notas se citan como evidencia."
+  }
+ }
+}

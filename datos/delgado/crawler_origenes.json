@@ -1,0 +1,1320 @@
+[
+ {
+  "url": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+  "crawl": {
+   "loadedUrl": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "loadedTime": "2026-12-12T02:47:06.572Z",
+   "referrerUrl": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 154880,
+   "contentType": "text/html; charset=UTF-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "title": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena - Diario CAMBIO 22 - Península Libre",
+   "description": "  La carta del Mayo desMaya a la clase política   Héctor De Mauleón/CAMBIO 22 No fue necesario que El Mayo Zambada comenzara a entregar",
+   "author": "Humberto Tah Rosado",
+   "keywords": null,
+   "languageCode": "es",
+   "openGraph": [
+    {
+     "property": "og:locale",
+     "content": "es_MX"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:title",
+     "content": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena - Diario CAMBIO 22 - Península Libre"
+    },
+    {
+     "property": "og:description",
+     "content": "  La carta del Mayo desMaya a la clase política   Héctor De Mauleón/CAMBIO 22 No fue necesario que El Mayo Zambada comenzara a entregar"
+    },
+    {
+     "property": "og:url",
+     "content": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+    },
+    {
+     "property": "og:site_name",
+     "content": "Diario CAMBIO 22 - Península Libre"
+    },
+    {
+     "property": "article:publisher",
+     "content": "https://www.facebook.com/cambio22Peninsular"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2025-02-27T17:25:55+00:00"
+    },
+    {
+     "property": "article:modified_time",
+     "content": "2025-02-27T17:27:04+00:00"
+    },
+    {
+     "property": "og:image",
+     "content": "http://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "1201"
+    },
+    {
+     "property": "og:image:height",
+     "content": "740"
+    },
+    {
+     "property": "og:image:type",
+     "content": "image/jpeg"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "NewsArticle",
+       "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#article",
+       "isPartOf": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+       },
+       "author": {
+        "name": "Humberto Tah Rosado",
+        "@id": "https://diariocambio22.mx/#/schema/person/2aa2f0372d7f8857205f11ca40f684f0"
+       },
+       "headline": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena",
+       "datePublished": "2025-02-27T17:25:55+00:00",
+       "dateModified": "2025-02-27T17:27:04+00:00",
+       "mainEntityOfPage": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+       },
+       "wordCount": 859,
+       "commentCount": 0,
+       "publisher": {
+        "@id": "https://diariocambio22.mx/#organization"
+       },
+       "image": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "thumbnailUrl": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg",
+       "keywords": [
+        "Abogados Narco",
+        "Metidos Hasta Cuello"
+       ],
+       "articleSection": [
+        "Lo más destacado",
+        "Nota Principal",
+        "Opiniones"
+       ],
+       "inLanguage": "es"
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+       "url": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+       "name": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena - Diario CAMBIO 22 - Península Libre",
+       "isPartOf": {
+        "@id": "https://diariocambio22.mx/#website"
+       },
+       "primaryImageOfPage": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "image": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "thumbnailUrl": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg",
+       "datePublished": "2025-02-27T17:25:55+00:00",
+       "dateModified": "2025-02-27T17:27:04+00:00",
+       "description": "&nbsp; La carta del Mayo desMaya a la clase política &nbsp; Héctor De Mauleón/CAMBIO 22 No fue necesario que El Mayo Zambada comenzara a entregar",
+       "breadcrumb": {
+        "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#breadcrumb"
+       },
+       "inLanguage": "es",
+       "potentialAction": [
+        {
+         "@type": "ReadAction",
+         "target": [
+          "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+         ]
+        }
+       ]
+      },
+      {
+       "@type": "ImageObject",
+       "inLanguage": "es",
+       "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage",
+       "url": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg",
+       "contentUrl": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg",
+       "width": 1201,
+       "height": 740
+      },
+      {
+       "@type": "BreadcrumbList",
+       "@id": "https://diariocambio22.mx/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#breadcrumb",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Inicio",
+         "item": "https://diariocambio22.mx/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena"
+        }
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://diariocambio22.mx/#website",
+       "url": "https://diariocambio22.mx/",
+       "name": "Diario CAMBIO 22 - Península Libre",
+       "description": "Información puntual del acontecer de la sociedad peninsular, con la verdad por delante y combatiendo la desinformación.",
+       "publisher": {
+        "@id": "https://diariocambio22.mx/#organization"
+       },
+       "potentialAction": [
+        {
+         "@type": "SearchAction",
+         "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://diariocambio22.mx/?s={search_term_string}"
+         },
+         "query-input": {
+          "@type": "PropertyValueSpecification",
+          "valueRequired": true,
+          "valueName": "search_term_string"
+         }
+        }
+       ],
+       "inLanguage": "es"
+      },
+      {
+       "@type": "Organization",
+       "@id": "https://diariocambio22.mx/#organization",
+       "name": "Diario CAMBIO 22",
+       "url": "https://diariocambio22.mx/",
+       "logo": {
+        "@type": "ImageObject",
+        "inLanguage": "es",
+        "@id": "https://diariocambio22.mx/#/schema/logo/image/",
+        "url": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2024/11/cropped-logo-diario-cambio-22-1.png",
+        "contentUrl": "https://wordpress-bucket.nyc3.digitaloceanspaces.com/2024/11/cropped-logo-diario-cambio-22-1.png",
+        "width": 400,
+        "height": 94,
+        "caption": "Diario CAMBIO 22"
+       },
+       "image": {
+        "@id": "https://diariocambio22.mx/#/schema/logo/image/"
+       },
+       "sameAs": [
+        "https://www.facebook.com/cambio22Peninsular",
+        "https://x.com/DiarioCAMBIO22",
+        "https://www.instagram.com/cambio_22/",
+        "https://www.youtube.com/channel/UC9xBd-z5mG08YM0MU0UJkMA"
+       ]
+      },
+      {
+       "@type": "Person",
+       "@id": "https://diariocambio22.mx/#/schema/person/2aa2f0372d7f8857205f11ca40f684f0",
+       "name": "Humberto Tah Rosado",
+       "url": "https://diariocambio22.mx/author/hrosado/"
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "max-age=300",
+    "cf-cache-status": "MISS",
+    "cf-edge-cache": "cache,platform=wordpress",
+    "cf-ray": "a68967052aa06199-ORD",
+    "content-encoding": "zstd",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Sat, 12 Dec 2026 02:47:06 GMT",
+    "expect-ct": "max-age=86400, enforce",
+    "last-modified": "Sat, 12 Dec 2026 02:47:06 GMT",
+    "link": "<https://diariocambio22.mx/wp-json/>; rel=\"https://api.w.org/\", <https://diariocambio22.mx/wp-json/wp/v2/posts/905018>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://diariocambio22.mx/?p=905018>; rel=shortlink",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "referrer-policy": "same-origin",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j8OfrNXP4GgEEY1GnsqBK7JNSYXxW2l%2FYitV8mw3QPYGYHlkuC%2FlhhspaZVjWmYKRheQFB060%2BB589gJKrpviMg3ZJ2x%2Bd73scdzAbd24eBgqz2fIWKmcm5eVPzSVS3OSwtXRQ%3D%3D\"}]}",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"MISS\", cfEdge;dur=48,cfOrigin;dur=616",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "vary": "Accept-Encoding, Cookie",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-xss-protection": "1; mode=block"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Los Abogados del Narco, Metidos Hasta el Cuello en Morena - Diario CAMBIO 22\nInicio / Los Abogados del Narco, Metidos Hasta el Cuello en Morena\nLa carta del Mayo desMaya a la clase política\nHéctor De Mauleón/CAMBIO 22\nNo fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la 4T.\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, Miguel Ángel Treviño, el Z-40. Desde hace varios lustros se han especializado en la defensa de narcotraficantes e integrantes del crimen organizado de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que Sergio Mayer.\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del PAN, Jorge Triana, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con AMLO, con Claudia Sheinbaum y con Ricardo Monreal.\nEstos últimos negaron conocer al abogado. “En las giras una se toma fotos con muchísima gente”, dijo la presidenta. “Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”, declaró Monreal.\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, Arturo Zaldívar, Mario Delgado, Ricardo Monreal, Martí Batres, Félix Salgado Macedonio, Clara Brugada, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, “analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”.\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de López Obrador. En esos amaneceres en los que el abogado del Z-40 “analizaba estrategias” con la secretaria de Gobernación, el subsecretario Ricardo Peralta ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que López Obrador ordenó que se suspendieran.\nOtras líneas habían vinculado a Peralta con el crimen organizado en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de Morena a nivel nacional.\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, Rubén Rocha Moya, Marina del Pilar, Layda Sansores, David Monreal e Indira Vízcaíno…\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando autoridades estadounidenses iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para “analizar estrategias”.\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la “transformación”, y que admiten que su trabajo consiste en defender narcos.\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.\nFuente: El Universal\n[email protected]\nHTR/MA",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Los Abogados del Narco, Metidos Hasta el Cuello en Morena - Diario CAMBIO 22\n\n[Inicio](https://diariocambio22.mx/) / Los Abogados del Narco, Metidos Hasta el Cuello en Morena\n\n![](https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T111926.388.jpg)\n\n*   ## _**La carta del Mayo desMaya a la clase política**_\n    \n\n**Héctor De Mauleón/CAMBIO 22**\n\nNo fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la 4T.\n\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, Miguel Ángel Treviño, el Z-40. Desde hace varios lustros se han especializado en la defensa de narcotraficantes e integrantes del crimen organizado de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\n\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que Sergio Mayer.\n\n![](https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T112026.074.jpg)\n\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del PAN, Jorge Triana, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con AMLO, con Claudia Sheinbaum y con Ricardo Monreal.\n\nEstos últimos negaron conocer al abogado. _**“En las giras una se toma fotos con muchísima gente”**_, dijo la presidenta. **_“Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”_**, declaró Monreal.\n\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\n\n![EN VIVO / Conferencia de prensa del Dip. Ricardo Monreal Ávila - YouTube](https://i.ytimg.com/vi/Fma7miH8Ub0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDQeKNfxUG_z3W7tgaTNqfrURfFZQ)\n\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, Arturo Zaldívar, Mario Delgado, Ricardo Monreal, Martí Batres, Félix Salgado Macedonio, Clara Brugada, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\n\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, _**“analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”**_.\n\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de López Obrador. En esos amaneceres en los que el abogado del Z-40 _**“analizaba estrategias”**_ con la secretaria de Gobernación, el subsecretario Ricardo Peralta ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que López Obrador ordenó que se suspendieran.\n\n![](https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T112217.701.jpg)\n\nOtras líneas habían vinculado a Peralta con el crimen organizado en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de Morena a nivel nacional.\n\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, Rubén Rocha Moya, Marina del Pilar, Layda Sansores, David Monreal e Indira Vízcaíno…\n\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando autoridades estadounidenses iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\n\n![](https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/image-2025-02-27T112342.369.jpg)\n\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para **_“analizar estrategias”_**.\n\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la _**“transformación”**_, y que admiten que su trabajo consiste en defender narcos.\n\n![](https://wordpress-bucket.nyc3.digitaloceanspaces.com/2025/02/480821952_1074040131434808_5299502316022595828_n.jpg)\n\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.\n\nFuente: El Universal\n\n[\\[email protected\\]](https://diariocambio22.mx/cdn-cgi/l/email-protection#acdec9c8cdcfcfc5c3c2dddec3c3ecc8c5cddec5c3cfcdc1cec5c39e9e82c1d4)\n\nHTR/MA",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+  "crawl": {
+   "loadedUrl": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "loadedTime": "2026-12-12T02:47:07.760Z",
+   "referrerUrl": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 1147823,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "title": "Los abogados del narco, metidos hasta el cuello en Morena  | El Universal",
+   "description": null,
+   "author": null,
+   "keywords": "abogados del narco,defensa de narcotraficantes,Sergio Mayer",
+   "languageCode": "es",
+   "openGraph": [
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:site_name",
+     "content": "El Universal"
+    },
+    {
+     "property": "og:url",
+     "content": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+    },
+    {
+     "property": "og:title",
+     "content": "Los abogados del narco, metidos hasta el cuello en Morena "
+    },
+    {
+     "property": "og:image",
+     "content": "https://www.eluniversal.com.mx/resizer/v2/FXKVEXCYWRCHBAGGWD4OUIPGAM.jpeg?auth=0e48bc50d8336bd3e61d60fe02448655593c8f1238d21c9dae0183e19537e808"
+    },
+    {
+     "property": "og:locale",
+     "content": "es_LA"
+    },
+    {
+     "property": "og:image:width",
+     "content": "1200"
+    },
+    {
+     "property": "article:modified_time",
+     "content": "2025-02-26T08:10:52.426Z"
+    }
+   ],
+   "jsonLd": [
+    [
+     {
+      "@context": "http://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "El Universal",
+        "item": "https://www.eluniversal.com.mx"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Héctor De Mauleón",
+        "item": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/"
+       }
+      ]
+     },
+     {
+      "@context": "http://schema.org",
+      "@type": "NewsArticle",
+      "isAccessibleForFree": false,
+      "headline": "Los abogados del narco, metidos hasta el cuello en Morena ",
+      "hasPart": {
+       "@type": "WebPageElement",
+       "isAccessibleForFree": false,
+       "cssSelector": ".story"
+      },
+      "author": {
+       "@type": "Person",
+       "name": "Héctor de Mauléon",
+       "email": "editor@eluniversal.com.mx",
+       "image": "https://www.eluniversal.com.mx/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Feluniversal%2F7Z35QFJDA5BCXA66JOICNBKGRI.png?auth=04a990809101741b38ad9cc54260f1856a408e5b35dca0037ed12c54d5798960&smart=true",
+       "jobTitle": "autor de Opinión",
+       "url": "https://www.eluniversal.com.mx/autores/hector-de-mauleon/",
+       "sameAs": [
+        "https://www.facebook.com/universalopinion/",
+        "https://twitter.com/Univ_Opinion"
+       ]
+      },
+      "isPartOf": {
+       "@type": [
+        "CreativeWork",
+        "Product"
+       ],
+       "name": "Suscripción Digital EL UNIVERSAL Plus"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "EL UNIVERSAL PLUS",
+       "url": "https://www.eluniversal.com.mx",
+       "sameAs": [
+        "https://t.me/ElUniversalOnline",
+        "https://www.facebook.com/ElUniversalOnline",
+        "https://twitter.com/El_Universal_Mx",
+        "https://www.youtube.com/ElUniversalMex",
+        "https://www.instagram.com/eluniversalmx/",
+        "https://www.pinterest.com.mx/eluniversalmx/",
+        "https://linkedin.com/company/el-universal-c.p.n./"
+       ],
+       "logo": {
+        "@type": "ImageObject",
+        "url": "/pf/resources/website/eluniversal/logo-eluniversal.jpg?d=2244",
+        "width": "600",
+        "height": "60"
+       }
+      },
+      "datePublished": "2025-02-26T02:10:52-06:00",
+      "dateModified": "2025-02-26T02:10:52-06:00",
+      "image": {
+       "@type": "ImageObject",
+       "url": "https://www.eluniversal.com.mx/resizer/v2/FXKVEXCYWRCHBAGGWD4OUIPGAM.jpeg?auth=0e48bc50d8336bd3e61d60fe02448655593c8f1238d21c9dae0183e19537e808&smart=true&width=1200&height=740",
+       "width": "1200",
+       "height": "740",
+       "description": "Héctor de Mauleón"
+      },
+      "mainEntityOfPage": {
+       "@id": "https://www.eluniversal.com.mx/opinion/hector-de-mauleon/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+       "@type": "WebPage"
+      },
+      "keywords": [
+       "abogados del narco",
+       "defensa de narcotraficantes",
+       "Sergio Mayer"
+      ],
+      "dateline": "2025-02-26T08:10:52.426Z"
+     }
+    ]
+   ],
+   "headers": {
+    "cache-control": "private, max-age=60",
+    "content-encoding": "gzip",
+    "content-security-policy": "upgrade-insecure-requests",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:47:07 GMT",
+    "etag": "W/\"11705a-jl6n54euXnTbn3e2x6eF3yRvP3A\"",
+    "expires": "Sat, 12 Dec 2026 02:48:07 GMT",
+    "last-modified": "Sat, 12 Dec 2026 02:47:07 GMT",
+    "server": "openresty",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=1268, ak_p; desc=\"1797043625733_1749913685_436794240_126789_55263_1_283_15\";dur=1",
+    "vary": "Accept-Encoding",
+    "x-akamai-transformed": "9 173100 0 pmb=mRUM,2",
+    "x-arc-cache-tag": "331d6fb9385ffbc6b39bff26368c386e,32f3368c52f846a743c0a68d882a531e,54fa1d86f8a760a347f7b76276b2722f,0ea87c23d760c5d67e25f0e9d852efd3,fusion-eluniversal-index-engine-1,fusion-did-eluniversal-index-engine-2244,fusion-pt-eluniversal-index-engine-template,fusion-ptid-eluniversal-index-engine-tSYomJM8bfwfh7iv,fusion-template-id-eluniversal-index-tSYomJM8bfwfh7iv,fusion-cid-eluniversal-index-GJAUNTKNVVBDFOD3YT63AXL44A,url-eluniversal-index-579d6da3,url-eluniversal-eluniversal-index-579d6da3",
+    "x-arc-edgecontroller": "1.8.7",
+    "x-arc-pb-edge": "0",
+    "x-arc-pb-mx-id": "00000000",
+    "x-arc-pb-request-id": "41632c2c-edf8-4363-9692-7133ca4a8344",
+    "x-arc-request-id": "0.55904d68.1797043625.1a08f380",
+    "x-arc-ttl": "-1",
+    "x-country-code": "US"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Los abogados del narco, metidos hasta el cuello en Morena\nNo fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la 4T.\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, Miguel Ángel Treviño, el Z-40. Desde hace varios lustros se han especializado en la defensa de narcotraficantes e integrantes del crimen organizado de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que Sergio Mayer.\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del PAN, Jorge Triana, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con AMLO, con Claudia Sheinbaum y con Ricardo Monreal.\nEstos últimos negaron conocer al abogado. “En las giras una se toma fotos con muchísima gente”, dijo la presidenta. “Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”, declaró Monreal.\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, Arturo Zaldívar, Mario Delgado, Ricardo Monreal, Martí Batres, Félix Salgado Macedonio, Clara Brugada, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, “analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”.\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de López Obrador. En esos amaneceres en los que el abogado del Z-40 “analizaba estrategias” con la secretaria de Gobernación, el subsecretario Ricardo Peralta ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que López Obrador ordenó que se suspendieran.\nOtras líneas habían vinculado a Peralta con el crimen organizado en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de Morena a nivel nacional.\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, Rubén Rocha Moya, Marina del Pilar, Layda Sansores, David Monreal e Indira Vízcaíno…\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando autoridades estadounidenses iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para “analizar estrategias”.\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la “transformación”, y que admiten que su trabajo consiste en defender narcos.\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.\nÚnete a nuestro canal ¡EL UNIVERSAL ya está en Whatsapp!, desde tu dispositivo móvil entérate de las noticias más relevantes del día, artículos de opinión, entretenimiento, tendencias y más.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Los abogados del narco, metidos hasta el cuello en Morena\n\nNo fue necesario que **El Mayo Zambada** comenzara a entregar información a **fiscales de Estados Unidos** para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la **4T**.\n\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, **Miguel Ángel Treviño**, el Z-40. Desde hace varios lustros se han especializado en la **defensa de narcotraficantes** e integrantes del **crimen organizado** de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\n\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que **Sergio Mayer.**\n\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del **PAN**, **Jorge Triana**, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con **AMLO**, con **Claudia Sheinbaum** y con **Ricardo Monreal.**\n\nEstos últimos negaron conocer al abogado. “En las giras una se toma fotos con muchísima gente”, dijo la presidenta. “Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”, declaró **Monreal**.\n\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\n\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, **Arturo Zaldívar**, **Mario Delgado**, Ricardo Monreal, Martí Batres, **Félix Salgado Macedonio**, **Clara Brugada**, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\n\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, “analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”.\n\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de **López Obrador**. En esos amaneceres en los que el abogado del Z-40 “analizaba estrategias” con la secretaria de Gobernación, el subsecretario **Ricardo Peralta** ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que **López Obrador** ordenó que se suspendieran.\n\nOtras líneas habían vinculado a Peralta con el **crimen organizado** en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de **Morena** a nivel nacional.\n\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, **Rubén Rocha Moya**, Marina del Pilar, Layda Sansores, **David Monreal** e Indira Vízcaíno…\n\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando **autoridades estadounidenses** iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\n\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para “analizar estrategias”.\n\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la “transformación”, y que admiten que su trabajo consiste en defender narcos.\n\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.\n\n_**[Únete a nuestro canal](https://whatsapp.com/channel/0029Va4lfJc1CYoM1R8IT71e)** ¡EL UNIVERSAL ya está en Whatsapp!, desde tu dispositivo móvil entérate de las noticias más relevantes del día, artículos de opinión, entretenimiento, tendencias y más._",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+  "crawl": {
+   "loadedUrl": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+   "loadedTime": "2026-12-12T02:47:08.965Z",
+   "referrerUrl": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 487531,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+   "title": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández | La Derecha Diario México",
+   "description": "La periodista señala preocupantes conexiones entre el narcotráfico y la administración de Morena.",
+   "author": "derechadiario.com.ar",
+   "keywords": "Política",
+   "languageCode": "es-AR",
+   "openGraph": [
+    {
+     "property": "og:title",
+     "content": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández"
+    },
+    {
+     "property": "og:description",
+     "content": "La periodista señala preocupantes conexiones entre el narcotráfico y la administración de Morena."
+    },
+    {
+     "property": "og:url",
+     "content": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez"
+    },
+    {
+     "property": "og:site_name",
+     "content": "La Derecha Diario México"
+    },
+    {
+     "property": "og:locale",
+     "content": "es_AR"
+    },
+    {
+     "property": "og:image",
+     "content": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/image/post/captura-de-pantalla-2025-02-23-190730_1600_1067.jpg"
+    },
+    {
+     "property": "og:image:secure_url",
+     "content": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/image/post/captura-de-pantalla-2025-02-23-190730_1600_1067.jpg"
+    },
+    {
+     "property": "og:image:alt",
+     "content": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández"
+    },
+    {
+     "property": "og:image:type",
+     "content": "image/jpeg"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2025-02-23T22:26:00.000Z"
+    },
+    {
+     "property": "article:modified_time",
+     "content": "2025-02-23T22:26:00.000Z"
+    },
+    {
+     "property": "article:author",
+     "content": "Luis Casiano"
+    },
+    {
+     "property": "article:section",
+     "content": "politica"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "NewsMediaOrganization",
+     "@id": "https://derechadiario.com.ar#organization",
+     "name": "La Derecha Diario",
+     "alternateName": [
+      "Derecha Diario",
+      "LDD"
+     ],
+     "description": "Últimas noticias de Argentina: política, economía, internacionales y opinión. Toda la actualidad y el análisis del día en La Derecha Diario.",
+     "foundingDate": "2020",
+     "foundingLocation": {
+      "@type": "Place",
+      "name": "Ciudad Autónoma de Buenos Aires, Argentina"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida Alicia Moreau de Justo 1720",
+      "addressLocality": "Ciudad Autónoma de Buenos Aires",
+      "addressRegion": "Ciudad Autónoma de Buenos Aires",
+      "postalCode": "C1107",
+      "addressCountry": "AR"
+     },
+     "url": "https://derechadiario.com.ar/",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://derechadiario.com.ar#logo",
+      "url": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/appleicons/578/1024x1024.png",
+      "width": 1024,
+      "height": 1024
+     },
+     "sameAs": [
+      "https://www.facebook.com/laderechadiario/",
+      "https://www.linkedin.com/company/la-derecha-diario/about/",
+      "https://x.com/laderechadiario",
+      "https://www.instagram.com/laderechadiario",
+      "https://www.youtube.com/@DerechaDiarioTV",
+      "https://www.tiktok.com/@laderechadiario",
+      "https://whatsapp.com/channel/0029VagEjILGE56eKjedWF2U",
+      "https://www.wikidata.org/wiki/Q136658631",
+      "https://es.wikipedia.org/wiki/La_Derecha_Diario"
+     ],
+     "masthead": "https://derechadiario.com.ar/autores",
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "editorial",
+      "email": "info@derechadiario.com.ar",
+      "areaServed": "AR",
+      "availableLanguage": [
+       "es",
+       "es-AR"
+      ]
+     }
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "@id": "https://derechadiario.com.ar#website",
+     "name": "La Derecha Diario",
+     "description": "Últimas noticias de Argentina: política, economía, internacionales y opinión. Toda la actualidad y el análisis del día en La Derecha Diario.",
+     "inLanguage": "es-AR",
+     "url": "https://derechadiario.com.ar/",
+     "publisher": {
+      "@id": "https://derechadiario.com.ar#organization"
+     }
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "NewsArticle",
+     "@id": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez#article",
+     "url": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+      "primaryImageOfPage": {
+       "@type": "ImageObject",
+       "url": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/image/post/captura-de-pantalla-2025-02-23-190730_1600_1067.jpg"
+      }
+     },
+     "headline": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández",
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/image/post/captura-de-pantalla-2025-02-23-190730_1600_1067.jpg"
+      }
+     ],
+     "thumbnailUrl": "https://d59jb5sy46ag5.cloudfront.net/filesedc/uploads/image/post/captura-de-pantalla-2025-02-23-190730_1600_1067.jpg",
+     "datePublished": "2025-02-23T22:26:00.000Z",
+     "dateModified": "2025-02-23T22:26:00.000Z",
+     "inLanguage": "es-AR",
+     "isAccessibleForFree": true,
+     "publisher": {
+      "@id": "https://derechadiario.com.ar#organization"
+     },
+     "copyrightHolder": {
+      "@type": "Organization",
+      "name": "La Derecha Diario",
+      "url": "https://derechadiario.com.ar/"
+     },
+     "copyrightYear": 2025,
+     "breadcrumb": {
+      "@id": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez#breadcrumb"
+     },
+     "description": "La periodista señala preocupantes conexiones entre el narcotráfico y la administración de Morena.",
+     "articleSection": "Política",
+     "wordCount": 337,
+     "articleBody": "La reconocida periodista de investigaci&oacute;n Anabel Hern&aacute;ndez ha lanzado serias acusaciones que exponen al gobierno de Claudia Sheinbaum . Seg&uacute;n Hern&aacute;ndez, el bufete jur&iacute;dico que representa a Ismael &#39;El Mayo&#39; Zambada mantiene estrechos lazos con la presidenta de M&eacute;xico y Morena . Zambada es identificado como l&iacute;der del C&aacute;rtel de Sinaloa . Estas declaraciones sugieren una preocupante colusi&oacute;n entre el narcotr&aacute;fico y las m&aacute;s altas esferas del poder pol&iacute;tico en M&eacute;xico . Se&ntilde;alamientos directos En una entrevista reciente, Hern&aacute;ndez se&ntilde;al&oacute; que los abogados del narcotraficante, Juan Manuel Delgado Gonz&aacute;lez y Juan Pablo Penilla , son socios del despacho jur&iacute;dico RPD Abogados . En este bufete tambi&eacute;n participa Sergio Ram&iacute;rez , y todos mantienen v&iacute;nculos con Morena. La periodista, dos veces ganadora del Premio Nacional de Periodismo , afirm&oacute; que Juan Pablo Penilla apoy&oacute; la campa&ntilde;a presidencial de Sheinbaum. Tambi&eacute;n lo vincul&oacute; con el diputado Pedro Haces y el gobernador de Tamaulipas, Am&eacute;rico Villarreal , ambos de Morena . Si estas conexiones se confirman, demostrar&iacute;an la infiltraci&oacute;n del crimen organizado en la pol&iacute;tica nacional . Esto comprometer&iacute;a la lucha contra el narcotr&aacute;fico y la seguridad del pa&iacute;s. Un contubernio a lo largo del tiempo Hern&aacute;ndez ha se&ntilde;alado que estas alianzas no son nuevas. Seg&uacute;n ella, responden a un patr&oacute;n de protecci&oacute;n y encubrimiento que ha crecido en los &uacute;ltimos a&ntilde;os. Estas revelaciones surgen en un momento cr&iacute;tico . El gobierno de Sheinbaum ha sido duramente cuestionado por su manejo de la seguridad y su aparente tolerancia hacia los c&aacute;rteles. Exigencia de transparencia Ante estas acusaciones, distintos sectores de la sociedad exigen una investigaci&oacute;n exhaustiva . Piden esclarecer los v&iacute;nculos entre el gobierno de Sheinbaum y el narcotr&aacute;fico . Estas revelaciones se suman a otros se&ntilde;alamientos contra el gobierno de Morena . La falta de un combate real contra el narcotr&aacute;fico ha sido una de sus principales cr&iacute;ticas. La cercan&iacute;a de los abogados de &#39;El Mayo&#39; Zambada con el oficialismo es un eslab&oacute;n m&aacute;s en la red de complicidades. Estas han debilitado el Estado de derecho en M&eacute;xico .",
+     "contentLocation": {
+      "@type": "Place",
+      "name": "México"
+     },
+     "keywords": "Política",
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       ".ld-article-headline",
+       ".ld-article-summary"
+      ]
+     },
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Luis Casiano",
+       "@id": "https://derechadiario.com.ar/autores/luis-casiano#person",
+       "url": "https://derechadiario.com.ar/autores/luis-casiano",
+       "sameAs": [
+        "https://www.instagram.com/luiscarloscsnc?igsh=NzAxcGIzcXQ2M252"
+       ]
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez#breadcrumb",
+     "name": "Migas de pan",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "La Derecha Diario México",
+       "item": {
+        "@type": "WebPage",
+        "@id": "https://derechadiario.com.ar/mexico",
+        "name": "La Derecha Diario México",
+        "url": "https://derechadiario.com.ar/mexico"
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Política",
+       "item": {
+        "@type": "WebPage",
+        "@id": "https://derechadiario.com.ar/mexico/politica",
+        "name": "Política",
+        "url": "https://derechadiario.com.ar/mexico/politica"
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández",
+       "item": {
+        "@type": "WebPage",
+        "@id": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+        "name": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández",
+        "url": "https://derechadiario.com.ar/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez"
+       }
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "cache-control": "public, s-maxage=300, stale-while-revalidate=120",
+    "content-encoding": "gzip",
+    "content-language": "es-AR",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:47:08 GMT",
+    "link": "</_next/static/media/028c0d39d2e8f589-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/87b172222bcc0fef-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/9ee70725e2f08831-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "server": "nginx",
+    "vary": "rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding",
+    "via": "1.1 cff65cf23da207c67757b7a558212198.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "_HfcxDIsvnbnSDun9iaGF-creJBPdeIdr8oupHmRiFqiRkgpL7F4MQ==",
+    "x-amz-cf-pop": "DFW57-P2",
+    "x-cache": "Miss from cloudfront",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-middleware-rewrite": "/sites/mexico/politica/abogados-ligados-sheinbaum-y-morena-defenderan-mayo-zambada-anabel-hernandez",
+    "x-powered-by": "Next.js",
+    "x-robots-tag": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "x-xss-protection": "1; mode=block"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández\nLa reconocida periodista de investigación Anabel Hernández ha lanzado serias acusaciones que exponen al gobierno de Claudia Sheinbaum.\nSegún Hernández, el bufete jurídico que representa a Ismael 'El Mayo' Zambada mantiene estrechos lazos con la presidenta de México y Morena. Zambada es identificado como líder del Cártel de Sinaloa.\nEstas declaraciones sugieren una preocupante colusión entre el narcotráfico y las más altas esferas del poder político en México.\nSeñalamientos directos\nEn una entrevista reciente, Hernández señaló que los abogados del narcotraficante, Juan Manuel Delgado González y Juan Pablo Penilla, son socios del despacho jurídico RPD Abogados. En este bufete también participa Sergio Ramírez, y todos mantienen vínculos con Morena.\nLa periodista, dos veces ganadora del Premio Nacional de Periodismo, afirmó que Juan Pablo Penilla apoyó la campaña presidencial de Sheinbaum. También lo vinculó con el diputado Pedro Haces y el gobernador de Tamaulipas, Américo Villarreal, ambos de Morena.\nSi estas conexiones se confirman, demostrarían la infiltración del crimen organizado en la política nacional. Esto comprometería la lucha contra el narcotráfico y la seguridad del país.\nUn contubernio a lo largo del tiempo\nHernández ha señalado que estas alianzas no son nuevas. Según ella, responden a un patrón de protección y encubrimiento que ha crecido en los últimos años.\nEstas revelaciones surgen en un momento crítico. El gobierno de Sheinbaum ha sido duramente cuestionado por su manejo de la seguridad y su aparente tolerancia hacia los cárteles.\nExigencia de transparencia\nAnte estas acusaciones, distintos sectores de la sociedad exigen una investigación exhaustiva. Piden esclarecer los vínculos entre el gobierno de Sheinbaum y el narcotráfico.\nEstas revelaciones se suman a otros señalamientos contra el gobierno de Morena. La falta de un combate real contra el narcotráfico ha sido una de sus principales críticas.\nLa cercanía de los abogados de 'El Mayo' Zambada con el oficialismo es un eslabón más en la red de complicidades. Estas han debilitado el Estado de derecho en México.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández\n\nLa reconocida periodista de investigación [**Anabel Hernández**](https://derechadiario.com.ar/mexico/politica/pedro-haces-tiene-historial-criminal \"Pedro Haces no tiene 'cola de hámster': vínculos con el narco e historial criminal\") ha lanzado serias acusaciones que exponen al gobierno de **Claudia Sheinbaum**.\n\nSegún Hernández, el bufete jurídico que representa a **Ismael 'El Mayo' Zambada** mantiene estrechos lazos con la presidenta de México y **Morena**. Zambada es identificado como líder del **Cártel de Sinaloa**.\n\nEstas declaraciones sugieren una preocupante colusión [entre el narcotráfico y las más altas esferas del poder político en **México**.](https://derechadiario.com.ar/mexico/politica/monreal-sugiere-que-mexico-apoye-mayo-zambada-gobierno-al-servicio-del-narco \"Monreal sugiere que México apoye a 'El Mayo' Zambada: ¿Gobierno al servicio del narco?\")\n\n![Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández](https://derechadiario.com.ar/uploads/image/post/captura-de-pantalla-2025-02-23-191448_1200_800.webp)\n\n## Señalamientos directos\n\nEn una entrevista reciente, **Hernández** señaló que los abogados del narcotraficante, **Juan Manuel Delgado González** y **Juan Pablo Penilla**, son socios del despacho jurídico **RPD Abogados**. En este bufete también participa **Sergio Ramírez**, y todos mantienen vínculos con Morena.\n\nLa periodista, dos veces ganadora del **Premio Nacional de Periodismo**, afirmó que **Juan Pablo Penilla** apoyó la campaña presidencial de Sheinbaum. También lo vinculó con el diputado **Pedro Haces** y el gobernador de Tamaulipas, **Américo Villarreal**, ambos de **Morena**.\n\n![Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández](https://derechadiario.com.ar/uploads/image/post/captura-de-pantalla-2025-02-23-191336_1200_800.webp)\n\nSi estas conexiones se confirman, demostrarían la infiltración del **crimen organizado en la política nacional**. Esto comprometería la lucha contra el narcotráfico y la seguridad del país.\n\n## Un contubernio a lo largo del tiempo\n\n**Hernández** ha señalado que estas alianzas no son nuevas. Según ella, responden a un **patrón de protección y encubrimiento** que ha crecido en los últimos años.\n\nEstas revelaciones surgen en un **momento crítico**. El gobierno de [**Sheinbaum**](https://derechadiario.com.ar/mexico/politica/claude-sheinbaum-gasta-casi-100-mil-pesos-mensuales-maquillista-profesional \"Claudia Sheinbaum ha gastado casi 100 mil pesos mensuales en maquillista profesional\") ha sido duramente cuestionado por su manejo de la seguridad y su aparente tolerancia hacia los cárteles.\n\n![Abogados ligados a Sheinbaum y Morena defenderán a ‘El Mayo’ Zambada: Anabel Hernández](https://derechadiario.com.ar/uploads/image/post/captura-de-pantalla-2025-02-23-190815_1200_800.webp)\n\n## Exigencia de transparencia\n\nAnte estas acusaciones, distintos sectores de la sociedad exigen una **investigación exhaustiva**. Piden esclarecer los vínculos entre el gobierno de **Sheinbaum** y el **narcotráfico**.\n\nEstas revelaciones se suman a otros señalamientos contra el gobierno de **Morena**. La falta de un combate real contra el narcotráfico ha sido una de sus principales críticas.\n\nLa cercanía de los abogados de **'El Mayo' Zambada** con el oficialismo es un eslabón más en la red de complicidades. Estas han debilitado el **Estado de derecho en México**.",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+  "crawl": {
+   "loadedUrl": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "loadedTime": "2026-12-12T02:47:09.832Z",
+   "referrerUrl": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 159031,
+   "contentType": "text/html; charset=UTF-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+   "title": "Los abogados del narco, metidos hasta el cuello en Morena - SonoraPresente",
+   "description": null,
+   "author": "Redacción",
+   "keywords": null,
+   "languageCode": "es-MX",
+   "openGraph": [
+    {
+     "property": "og:locale",
+     "content": "es_MX"
+    },
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:title",
+     "content": "Los abogados del narco, metidos hasta el cuello en Morena"
+    },
+    {
+     "property": "og:description",
+     "content": "No fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se […]"
+    },
+    {
+     "property": "og:url",
+     "content": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+    },
+    {
+     "property": "og:site_name",
+     "content": "SonoraPresente"
+    },
+    {
+     "property": "article:publisher",
+     "content": "https://www.facebook.com/SonoraPresente/"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2025-02-26T13:19:03+00:00"
+    },
+    {
+     "property": "og:image",
+     "content": "https://sonorapresente.com/wp-content/uploads/2025/05/og-image-35310.jpg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "1200"
+    },
+    {
+     "property": "og:image:height",
+     "content": "630"
+    },
+    {
+     "property": "og:image:type",
+     "content": "image/jpeg"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "NewsArticle",
+       "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#article",
+       "isPartOf": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+       },
+       "author": {
+        "name": "Redacción",
+        "@id": "https://sonorapresente.com/#/schema/person/480ccd26b6553c5a3ffd606e3b3e1cf8"
+       },
+       "headline": "Los abogados del narco, metidos hasta el cuello en Morena",
+       "datePublished": "2025-02-26T13:19:03+00:00",
+       "mainEntityOfPage": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+       },
+       "wordCount": 830,
+       "commentCount": 1,
+       "publisher": {
+        "@id": "https://sonorapresente.com/#organization"
+       },
+       "image": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "thumbnailUrl": "https://sonorapresente.com/wp-content/uploads/2025/05/og-image-35310.jpg",
+       "articleSection": [
+        "Columnas"
+       ],
+       "inLanguage": "es",
+       "potentialAction": [
+        {
+         "@type": "CommentAction",
+         "name": "Comment",
+         "target": [
+          "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#respond"
+         ]
+        }
+       ],
+       "copyrightYear": "2025",
+       "copyrightHolder": {
+        "@id": "https://sonorapresente.com/#organization"
+       }
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+       "url": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/",
+       "name": "Los abogados del narco, metidos hasta el cuello en Morena - SonoraPresente",
+       "isPartOf": {
+        "@id": "https://sonorapresente.com/#website"
+       },
+       "primaryImageOfPage": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "image": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage"
+       },
+       "thumbnailUrl": "https://sonorapresente.com/wp-content/uploads/2025/05/og-image-35310.jpg",
+       "datePublished": "2025-02-26T13:19:03+00:00",
+       "breadcrumb": {
+        "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#breadcrumb"
+       },
+       "inLanguage": "es",
+       "potentialAction": [
+        {
+         "@type": "ReadAction",
+         "target": [
+          "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/"
+         ]
+        }
+       ]
+      },
+      {
+       "@type": "ImageObject",
+       "inLanguage": "es",
+       "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#primaryimage",
+       "url": "https://sonorapresente.com/wp-content/uploads/2025/05/og-image-35310.jpg",
+       "contentUrl": "https://sonorapresente.com/wp-content/uploads/2025/05/og-image-35310.jpg",
+       "width": 1200,
+       "height": 630
+      },
+      {
+       "@type": "BreadcrumbList",
+       "@id": "https://sonorapresente.com/2025/02/los-abogados-del-narco-metidos-hasta-el-cuello-en-morena/#breadcrumb",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Portada",
+         "item": "https://sonorapresente.com/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "Los abogados del narco, metidos hasta el cuello en Morena"
+        }
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://sonorapresente.com/#website",
+       "url": "https://sonorapresente.com/",
+       "name": "SonoraPresente",
+       "description": "Donde la información es poder, y el análisis es libertad",
+       "publisher": {
+        "@id": "https://sonorapresente.com/#organization"
+       },
+       "alternateName": "SP",
+       "potentialAction": [
+        {
+         "@type": "SearchAction",
+         "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://sonorapresente.com/?s={search_term_string}"
+         },
+         "query-input": {
+          "@type": "PropertyValueSpecification",
+          "valueRequired": true,
+          "valueName": "search_term_string"
+         }
+        }
+       ],
+       "inLanguage": "es"
+      },
+      {
+       "@type": "Organization",
+       "@id": "https://sonorapresente.com/#organization",
+       "name": "SonoraPresente",
+       "url": "https://sonorapresente.com/",
+       "logo": {
+        "@type": "ImageObject",
+        "inLanguage": "es",
+        "@id": "https://sonorapresente.com/#/schema/logo/image/",
+        "url": "https://media.sonorapresente.com/uploads/2024/03/23085220/spok.png",
+        "contentUrl": "https://media.sonorapresente.com/uploads/2024/03/23085220/spok.png",
+        "width": 1000,
+        "height": 1000,
+        "caption": "SonoraPresente"
+       },
+       "image": {
+        "@id": "https://sonorapresente.com/#/schema/logo/image/"
+       },
+       "sameAs": [
+        "https://www.facebook.com/SonoraPresente/",
+        "https://x.com/SonoraPresente"
+       ]
+      },
+      {
+       "@type": "Person",
+       "@id": "https://sonorapresente.com/#/schema/person/480ccd26b6553c5a3ffd606e3b3e1cf8",
+       "name": "Redacción",
+       "image": {
+        "@type": "ImageObject",
+        "inLanguage": "es",
+        "@id": "https://sonorapresente.com/wp-content/uploads/2023/11/cropped-cropped-spperfil-96x96.png",
+        "url": "https://sonorapresente.com/wp-content/uploads/2023/11/cropped-cropped-spperfil-96x96.png",
+        "contentUrl": "https://sonorapresente.com/wp-content/uploads/2023/11/cropped-cropped-spperfil-96x96.png",
+        "caption": "Redacción"
+       },
+       "sameAs": [
+        "https://x.com/https://twitter.com/SonoraPresente"
+       ],
+       "url": "https://sonorapresente.com/author/joseluis/"
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "no-cache",
+    "cf-apo-via": "origin,miss",
+    "cf-cache-status": "MISS",
+    "cf-edge-cache": "cache,platform=wordpress",
+    "cf-ray": "a689671479a06c7f-DFW",
+    "content-encoding": "br",
+    "content-security-policy": "frame-ancestors 'self' https://*.sonorapresente.com https://sonorapresente.com;",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Sat, 12 Dec 2026 02:47:09 GMT",
+    "last-modified": "Sat, 12 Dec 2026 02:47:09 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "permissions-policy": "camera=(), encrypted-media=(), geolocation=(), microphone=(), midi=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nOg%2FloLcK14wWPKwwZHqpc9lE%2BlZqowX5zNrERTJ5Yeh%2Fh%2F5HgajfJoMKA5QAE%2FTU7bu0M5Y%2BvREd0yRwfdgzRxkE1sq7rQtUBne5vrK4PK27HxS38Ho%2FGVqpv5NzYxx9gBBSg%3D%3D\"}]}",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"MISS\", cfEdge;dur=47,cfOrigin;dur=1478",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-fastcgi-cache": "MISS",
+    "x-frame-options": "SAMEORIGIN",
+    "x-powered-by": "SlickStack",
+    "x-xss-protection": "1; mode=block"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Los abogados del narco, metidos hasta el cuello en Morena\nNo fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la 4T.\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, Miguel Ángel Treviño, el Z-40. Desde hace varios lustros se han especializado en la defensa de narcotraficantes e integrantes del crimen organizado de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que Sergio Mayer.\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del PAN, Jorge Triana, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con AMLO, con Claudia Sheinbaum y con Ricardo Monreal.\nEstos últimos negaron conocer al abogado. “En las giras una se toma fotos con muchísima gente”, dijo la presidenta. “Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”, declaró Monreal.\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, Arturo Zaldívar, Mario Delgado, Ricardo Monreal, Martí Batres, Félix Salgado Macedonio, Clara Brugada, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, “analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”.\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de López Obrador. En esos amaneceres en los que el abogado del Z-40 “analizaba estrategias” con la secretaria de Gobernación, el subsecretario Ricardo Peralta ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que López Obrador ordenó que se suspendieran.\nOtras líneas habían vinculado a Peralta con el crimen organizado en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de Morena a nivel nacional.\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, Rubén Rocha Moya, Marina del Pilar, Layda Sansores, David Monreal e Indira Vízcaíno…\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando autoridades estadounidenses iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para “analizar estrategias”.\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la “transformación”, y que admiten que su trabajo consiste en defender narcos.\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Los abogados del narco, metidos hasta el cuello en Morena\n\nNo fue necesario que El Mayo Zambada comenzara a entregar información a fiscales de Estados Unidos para que el colapso que anunció en su última carta comenzara a producirse. Al Mayo le bastó señalar que su equipo legal en México estaba compuesto por los abogados Juan Pablo Penilla Rodríguez y Juan Manuel Delgado González, para que el pandemónium se desatara. Sobre todo al interior de la 4T.\n\nAdemás de llevar la defensa del Mayo, Penilla y Delgado son abogados del líder de los Zetas, Miguel Ángel Treviño, el Z-40. Desde hace varios lustros se han especializado en la defensa de narcotraficantes e integrantes del crimen organizado de alto perfil –lo cual han aceptado con todas sus letras en una entrevista.\n\nEn 2023, Penilla Rodríguez fue nombrado asesor honorífico por el gobernador de Tamaulipas, Américo Villarreal. Es decir, el abogado del Z-40 asesoró al gobernador durante el año que ostentó ese cargo. Es además socio de despacho de Sergio Arturo Ramírez Muñoz, registrado en 2018 como militante de Morena y candidato suplente a diputado en 2021, en la misma fórmula que Sergio Mayer.\n\nLos primeros nubarrones sobre el cielo guinda aparecieron cuando el vocero del PAN, Jorge Triana, difundió en redes el nombramiento de Penilla firmado por Américo Villarreal y la lluvia arreció cuando otro panista, Federico Döring, publicó fotos de Penilla con AMLO, con Claudia Sheinbaum y con Ricardo Monreal.\n\nEstos últimos negaron conocer al abogado. “En las giras una se toma fotos con muchísima gente”, dijo la presidenta. “Les doy mi palabra, créanme, no tenemos ninguna relación ni con él ni con nadie que tenga presunción o vínculos de comisión de delitos”, declaró Monreal.\n\nHasta el día de ayer, sin embargo, Jorge Triana y varios usuarios de redes habían publicado fotografías de los abogados que defienden al Mayo y al Z-40 con… exactamente 36 figuras de la 4T.\n\nLa galería fotográfica es impresionante. Los abogados de los narcos posan (en algunos casos en varias ocasiones y con ropa distinta) al lado de Claudia Sheinbaum, Citlalli Hernández, Arturo Zaldívar, Mario Delgado, Ricardo Monreal, Martí Batres, Félix Salgado Macedonio, Clara Brugada, Pepe Chedraui, Lucía Trasviñas, Delfina Gómez, Pedro Haces, Yeidckol Polevnsky y Sergio Gutiérrez Luna, entre otros.\n\nUna de las fotos más interesantes fue subida a redes por la exsecretaria de Gobernación Olga Sánchez Cordero. En la imagen aparecen en una oficina de Bucareli el entonces subsecretario Ricardo Peralta y el abogado Sergio Arturo Ramírez Muñoz. Escribió Sánchez Cordero en el texto respectivo que, con Ramírez Muñoz, “analizamos estrategias para mejorar la implementación de justicia en todas las entidades federativas”.\n\nEl tuit está fechado el 29 de noviembre de 2019, en el alba del sexenio de López Obrador. En esos amaneceres en los que el abogado del Z-40 “analizaba estrategias” con la secretaria de Gobernación, el subsecretario Ricardo Peralta ya había sostenido misteriosas conversaciones con uno de los brazos del Cártel del Golfo: la Columna Armada Pedro J. Méndez. Como se recordará, cuando se conocieron esos encuentros, el escándalo fue de tal magnitud que López Obrador ordenó que se suspendieran.\n\nOtras líneas habían vinculado a Peralta con el crimen organizado en Tamaulipas. Se ha documentado hasta el hartazgo que los meses que duró como administrador general de aduanas coinciden con el despegue estratosférico del Rey del Huachicol, Sergio Carmona, quien a través del control de la aduana de Reynosa ingresó al país de manera ilegal cantidades industriales de combustible y en poco tiempo amasó una fortuna que le permitió financiar campañas políticas de Morena a nivel nacional.\n\nPara empezar, la de Américo Villarreal en Tamaulipas. Y para seguir, las de Mario Delgado, Rubén Rocha Moya, Marina del Pilar, Layda Sansores, David Monreal e Indira Vízcaíno…\n\nCarmona fue asesinado cuatro meses después de las elecciones de 2021, cuando autoridades estadounidenses iban tras sus pasos y él había comenzado a tener acercamientos con agencias de aquel país.\n\nLa foto subida por Sánchez Cordero indica que, en medio de todo este rompecabezas, al mismo tiempo que El Rey del Huachicol crecía como la espuma en Tamaulipas, los abogados del narco tamaulipeco habían llegado a Gobernación al menos desde noviembre de 2019, y se sentaban con ella y con Peralta, para “analizar estrategias”.\n\nEsos mismos abogados que hoy nadie conoce, fueron premiados, reconocidos, homenajeados, candidateados, en actos celebrados en el Congreso. Los mismos que incansablemente se retrataron, una y otra vez, con 36 figuras estelares de la “transformación”, y que admiten que su trabajo consiste en defender narcos.\n\nLo dicho: con unas líneas de la carta del Mayo, el colapso comenzó.",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/",
+  "crawl": {
+   "loadedUrl": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/",
+   "loadedTime": "2026-12-12T02:47:09.924Z",
+   "referrerUrl": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 228573,
+   "contentType": "text/html; charset=UTF-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/",
+   "title": "#Video: Abogados cercanos a Sheinbaum y a Morena defenderán a “El Mayo”: Anabel Hernández – El Demócrata",
+   "description": "La periodista Anabel Hernández \"descobijó\" a la Presidenta Claudia Sheinbaum por utilizar a abogados cercanos a ella para defender a Ismael \"El Mayo\" Zambada. CDMX, 22 de febrero 2025.- Abogados cercanos a la Presidenta Claudia Sheinbaum serían los defensores de Ismael “El Mayo” Zambada, aseguró la periodista Anabel Hernández, convertida en uno de los más…",
+   "author": null,
+   "keywords": null,
+   "languageCode": "es",
+   "openGraph": [
+    {
+     "property": "og:type",
+     "content": "article"
+    },
+    {
+     "property": "og:title",
+     "content": "#Video: Abogados cercanos a Sheinbaum y a Morena defenderán a “El Mayo”: Anabel Hernández"
+    },
+    {
+     "property": "og:url",
+     "content": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/"
+    },
+    {
+     "property": "og:description",
+     "content": "La periodista Anabel Hernández «descobijó» a la Presidenta Claudia Sheinbaum por utilizar a abogados cercanos a ella para defender a Ismael «El Mayo» Zambada. CDMX, 22 de febrero 2025.- Abogados ce…"
+    },
+    {
+     "property": "article:published_time",
+     "content": "2025-02-22T16:42:07+00:00"
+    },
+    {
+     "property": "article:modified_time",
+     "content": "2025-02-22T17:00:19+00:00"
+    },
+    {
+     "property": "og:site_name",
+     "content": "El Demócrata"
+    },
+    {
+     "property": "og:image",
+     "content": "https://i0.wp.com/democratacoahuila.com/wp-content/uploads/2025/02/anabel.jpg?fit=794%2C476&ssl=1"
+    },
+    {
+     "property": "og:image:width",
+     "content": "794"
+    },
+    {
+     "property": "og:image:height",
+     "content": "476"
+    },
+    {
+     "property": "og:locale",
+     "content": "es_ES"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Person",
+       "@id": "https://democratacoahuila.com/author/jesusmariogonzal/#person",
+       "name": "El Demócrata",
+       "image": "https://secure.gravatar.com/avatar/a4e0a00f916f9f699268eab5f8b7d3d6b26c70738673a2e0591de7bcb3e222bd?s=512&d=mm&r=g",
+       "url": "https://democratacoahuila.com/author/jesusmariogonzal/",
+       "worksFor": {
+        "@id": "https://democratacoahuila.com/#organization"
+       }
+      },
+      {
+       "@type": "Article",
+       "headline": "#Video: Abogados cercanos a Sheinbaum y a Morena defenderán a “El Mayo”: Anabel Hernández",
+       "datePublished": "2025-02-22T16:42:07+00:00",
+       "dateModified": "2025-02-22T17:00:19+00:00",
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://democratacoahuila.com/2025/02/22/video-abogados-cercanos-a-sheinbaum-y-a-morena-defenderan-a-el-mayo-anabel-hernandez/"
+       },
+       "image": "https://i0.wp.com/democratacoahuila.com/wp-content/uploads/2025/02/anabel.jpg?fit=794%2C476&ssl=1",
+       "description": "La periodista Anabel Hernández \"descobijó\" a la Presidenta Claudia Sheinbaum por utilizar a abogados cercanos a ella para defender a Ismael \"El Mayo\" Zambada. CDMX, 22 de febrero 2025.- Abogados cercanos a la Presidenta Claudia Sheinbaum serían los defensores de Ismael “El Mayo” Zambada, aseguró la periodista Anabel Hernández, convertida en uno de los más",
+       "publisher": {
+        "@id": "https://democratacoahuila.com/#organization"
+       },
+       "author": {
+        "@id": "https://democratacoahuila.com/author/jesusmariogonzal/#person"
+       }
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Inicio",
+         "item": "https://democratacoahuila.com/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "#Video: Abogados cercanos a Sheinbaum y a Morena defenderán a “El Mayo”: Anabel Hernández"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "alt-svc": "clear",
+    "content-encoding": "br",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Sat, 12 Dec 2026 02:47:09 GMT",
+    "host-header": "WordPress.com",
+    "link": "<https://democratacoahuila.com/wp-json/>; rel=\"https://api.w.org/\", <https://democratacoahuila.com/wp-json/wp/v2/posts/200393>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://wp.me/p3ciJ1-Q89>; rel=shortlink",
+    "server": "nginx",
+    "server-timing": "a8c-cdn, dc;desc=dfw, cache;desc=MISS;dur=502.0",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Accept-Encoding, accept, content-type, cookie",
+    "x-ac": "2.dfw _atomic_dfw MISS",
+    "x-hacker": "Want root?  Visit join.a8c.com and mention this header.",
+    "x-pingback": "https://democratacoahuila.com/xmlrpc.php"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Anabel Hernández – El Demócrata\nLa periodista Anabel Hernández «descobijó» a la Presidenta Claudia Sheinbaum por utilizar a abogados cercanos a ella para defender a Ismael «El Mayo» Zambada. \nCDMX, 22 de febrero 2025.- Abogados cercanos a la Presidenta Claudia Sheinbaum serían los defensores de Ismael “El Mayo” Zambada, aseguró la periodista Anabel Hernández, convertida en uno de los más duros críticos de los gobiernos de la Cuarta Transformación.\nDurante una entrevista concedida a Adela Micha, mostró su sorpresa por la designación de un bufete de abogados cercanos a Morena por lo que dejó entrever la relación que existe entre el expresidente Andrés Manuel López Obrador, la Presidenta Claudia Sheinbaum y varios gobernadores de Morena, como Américo Villarreal, con “El Mayo” Zambada que, mediante una carta, exigió el apoyo del gobierno de México para que Estados Unidos acepte trasladarlo a una prisión mexicana.\n“Me tienen que ayudar a salir de aquí, me tienen que ayudar a regresar a México, porque es lo que está exigiendo El Mayo, tú, gobierno de México; tú, consulado; tú, secretario de Relaciones Exteriores, me tienen que hacer regresar a México.”, es lo que, según la periodista, se puede leer entre líneas en la carta de uno de los principales líderes del narcotráfico en la República.\nPor esa razón, mostró sorpresa de que, para buscar su repatriación, se nombre a Juan Manuel Delgado González, miembro del despacho de RP de Abogados cuyos socios son Sergio Ramírez y Juan Pablo Penilla, personajes muy cercanos a Morena, que han tenido contacto directo con Claudia Sheinbaum e inclusive la apoyaron en su campaña por la presidencia.\n“Son abogados muy cercanos a Pedro Haces, muy cercanos a Américo Villarreal y son cercanos a diferentes funcionarios públicos de Morena.” Aseveró Anabel Hernández.\nDe ahí la sorpresa de que, entre miles de abogados que pudo conseguir, por que consiguieron a un despacho de abogados cercanos a Morena.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Anabel Hernández – El Demócrata\n\n![](https://i0.wp.com/democratacoahuila.com/wp-content/uploads/2025/02/anabel.jpg?resize=736%2C441&ssl=1)\n\nLa periodista Anabel Hernández «descobijó» a la Presidenta Claudia Sheinbaum por utilizar a abogados cercanos a ella para defender a Ismael «El Mayo» Zambada.\n\nCDMX, 22 de febrero 2025.- Abogados cercanos a la Presidenta Claudia Sheinbaum serían los defensores de Ismael “El Mayo” Zambada, aseguró la periodista Anabel Hernández, convertida en uno de los más duros críticos de los gobiernos de la Cuarta Transformación.\n\nDurante una entrevista concedida a Adela Micha, mostró su sorpresa por la designación de un bufete de abogados cercanos a Morena por lo que dejó entrever la relación que existe entre el expresidente Andrés Manuel López Obrador, la Presidenta Claudia Sheinbaum y varios gobernadores de Morena, como Américo Villarreal, con “El Mayo” Zambada que, mediante una carta, exigió el apoyo del gobierno de México para que Estados Unidos acepte trasladarlo a una prisión mexicana.\n\n“Me tienen que ayudar a salir de aquí, me tienen que ayudar a regresar a México, porque es lo que está exigiendo El Mayo, tú, gobierno de México;  tú, consulado; tú, secretario de Relaciones Exteriores, me tienen que hacer regresar a México.”, es lo que, según la periodista, se puede leer entre líneas en la carta de uno de los principales líderes del narcotráfico en la República.\n\nPor esa razón, mostró sorpresa de que, para buscar su repatriación, se nombre a Juan Manuel Delgado González, miembro del despacho de RP de Abogados cuyos socios son Sergio Ramírez y Juan Pablo Penilla, personajes muy cercanos a Morena, que han tenido contacto directo con Claudia Sheinbaum e inclusive la apoyaron en su campaña por la presidencia.\n\n“Son abogados muy cercanos a Pedro Haces, muy cercanos a Américo Villarreal y son cercanos a diferentes funcionarios públicos de Morena.” Aseveró Anabel Hernández.\n\nDe ahí la sorpresa de que, entre miles de abogados que pudo conseguir, por que consiguieron a un despacho de abogados cercanos a Morena.",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html",
+  "crawl": {
+   "loadedUrl": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html",
+   "loadedTime": "2026-12-12T02:47:10.559Z",
+   "referrerUrl": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html",
+   "httpStatusCode": 200,
+   "depth": 0,
+   "contentLengthBytes": 127357,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html",
+   "title": "Los vericuetos del Mayo",
+   "description": "Ismael Mario Zambada García, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un... ",
+   "author": null,
+   "keywords": "Política para todos,Ismael Mario Zambada García,Nuevo México",
+   "languageCode": "es-MX",
+   "openGraph": [
+    {
+     "property": "og:title",
+     "content": "Los vericuetos del Mayo "
+    },
+    {
+     "property": "og:type",
+     "content": "website"
+    },
+    {
+     "property": "og:description",
+     "content": "Ismael Mario Zambada García, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un... "
+    },
+    {
+     "property": "og:url",
+     "content": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html"
+    },
+    {
+     "property": "og:image",
+     "content": "https://periodicocorreo.com.mx/__export/sites/correo/img/2025/03/03/middle-07f8179a97054ca48386edc961d27262352468701627850439-1-607153894.jpg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "1200"
+    },
+    {
+     "property": "og:image:height",
+     "content": "630"
+    },
+    {
+     "property": "og:image",
+     "content": "https://periodicocorreo.com.mx/__export/sites/correo/img/2025/03/03/middle-07f8179a97054ca48386edc961d27262352468701627850439-1-607153894.jpg"
+    },
+    {
+     "property": "og:image:width",
+     "content": "400"
+    },
+    {
+     "property": "og:image:height",
+     "content": "400"
+    },
+    {
+     "property": "og:site_name",
+     "content": "Periódico Correo"
+    }
+   ],
+   "jsonLd": [
+    {
+     "@context": "http://schema.org",
+     "@type": "NewsArticle",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html"
+     },
+     "headline": "Los vericuetos del Mayo ",
+     "alertnativeHeadline": "Los vericuetos del Mayo ",
+     "image": "https://periodicocorreo.com.mx/__export/sites/correo/img/2025/03/03/07f8179a97054ca48386edc961d27262352468701627850439-1-607153894.jpg",
+     "datePublished": "2025-03-03 04:30:00",
+     "dateModified": "2025-04-07 11:08:46",
+     "dateCreated": "2025-03-03 01:38:18",
+     "author": {
+      "@type": "Person",
+      "name": "Otto René Cáceres Parra"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "name": "Periódico Correo",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://periodicocorreo.com.mxhttps://periodicocorreo.com.mx/core/correo/assets/site/images/logo.png"
+      }
+     },
+     "articleSection": "Opinión",
+     "wordCount": 1411,
+     "url": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html",
+     "description": "Ismael Mario Zambada García, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un... ",
+     "articleBody": "Ismael Mario Zambada García, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un pequeño poblado rural perteneciente al municipio de Culiacán, Sinaloa, situado a 14.7 kilómetros de éste, al cual el líder y fundador del cártel de Sinaloa le tiene un aprecio especial, manteniendo ahí una residencia, contribuyendo al mejoramiento de la infraestructura y el bienestar de sus habitantes, empedrando sus calles, reconstruyendo la iglesia principal derrumbada tras el paso de una tormenta, apoyando a las familias que perdieran sus hogares, entre otras, se encuentra actualmente en el ojo del huracán y la opinión pública nacional e internacional.El Mayo, quien fuera capturado el 25 de julio de 2024 pasadas las cuatro de la tarde tras aterrizar una avioneta en el aeropuerto rural de Doña Ana (Nuevo México), ubicado a las afueras de la ciudad fronteriza del Paso Texas, en donde los esperaban al menos cuatro camionetas, en un operativo orquestado por el Buró Federal de Investigaciones (FBI) y la Administración de Control de Drogas (DEA) de los Estados Unidos, de acuerdo con las declaraciones de Zambada, habría sido secuestrado tras llegar a una reunión en las afueras de Culiacán para ayudar a resolver diferencias  políticas, en donde se encontraría con el actual gobernador de Sinaloa, Rubén Rocha Moya y Héctor Melesio Cuén, fundador y presidente del Partido Sinaloense, ex alcalde de Culiacán, ex rector de la Universidad Autónoma de Sinaloa y diputado federal electo por el PAN-PRI-PRD, mismo que, de acuerdo con la versión del Mayo, habría sido asesinado en el rancho donde se llevaría a cabo el secuestro orquestado por Joaquín Guzmán López, uno de los cuatro hijos de Joaquín “El Chapo” Guzmán, conocidos como “los chapitos”, herederos de la facción de su padre en el cártel, llevando con engaños al Mayo, siendo el objetivo de esta acción ayudar a su hermano, Ovidio Guzmán “el ratón”, extraditado en septiembre del año pasado al país vecino, y desapareciendo después de este hecho su nombre del portal de la Agencia Federal de Prisiones de E.U. en el cual puede buscarse a los prisioneros por nombre.La Fiscalía de Nueva York acusa al Mayo, detenido sin derecho a fianza, de 17 cargos relacionados con el delito de narcotráfico, lavado de dinero, tráfico de armas, secuestro, asesinatos y un cargo adicional por tráfico de fentanilo, siendo el juez Brian Cogan, quien juzgara y condenara también al Chapo Guzmán, el encargado de dictarle condena, esperando que la misma pueda favorecerle al Mayo en caso de que decida colaborar con las autoridades a través de su testimonio.Al respecto cabe llevar a cabo diversos comentarios. No es la primera vez que el gobierno norteamericano lleva a cabo una acción de este tipo. A principio de la década de los 90’s del siglo XX, el médico Humberto Álvarez Machain fue secuestrado por la DEA en el marco de la llamada Operación Leyenda, encargada de localizar a los autores del secuestro y asesinato del agente antinarcóticos Enrique “Kiki” Camarena en donde Machain habría sido el médico que lo mantuviera con vida durante su interrogatorio, sobornando la DEA al menos a una docena de militares y policías mexicanos para llevar a cabo este cometido, lo cual provocó una disputa con los Estados Unidos, quedando dos años bajo custodia, desechando posteriormente la justicia estadounidense el caso debido a la serie de violaciones al debido proceso, declarando la Fiscalía carecer de evidencia para inculparlo en su participación por la tortura y muerte del agente, repatriándolo a nuestro país, donde nunca más ejerció la medicina, siendo actualmente dueño de una taquería en Guadalajara. OpiniónLos abogados del narco, metidos hasta el cuello en Morena Sin embargo, el caso del Mayo es radicalmente distinto. Su detención se llevó a cano durante el final del mandato del presidente Joe Biden durante la campaña presidencial para su reelección, la cual finalmente perdió frente al actual presidente Donald Trump, el cual también desde su campaña envió el mensaje de que sería él quien frenaría a los grupos de narcotraficantes en México, nombrando en el ejercicio del cargo, como lo platicábamos la entrega anterior, a seis cárteles como organizaciones terroristas, por lo que este caso se inscribe en el mismo tenor, poniendo seguramente al Mayo como un claro ejemplo de lo que el largo brazo de la justicia estadounidense puede y llevará a cabo para frenar el tráfico de drogas, en específico el fentanilo dentro de sus fronteras. Cabe apuntar que el Mayo podría enfrentar incluso la pena de muerte por al menos dos de las acusaciones que enfrenta; y llámeme mal pensado, pero de llegar a funcionarle la estrategia a Trump, sería uno de los alicientes en busca de la reelección presidencial para un tercer mandato, aunque para tal fin deba llevar a cabo una reforma a la Enmienda 22 constitucional norteamericana la cual le  impide llevar a cabo tal cometido.Ante tal escenario, el Mayo envió una carta de 33 páginas al gobierno mexicano solicitando su repatriación, cuestionando la legalidad del procedimiento mediante el cual fue trasladado a territorio estadounidense sin que se llevara a cabo un proceso formal de extradición producto de un secuestro transfronterizo, buscando proteger sus derechos como ciudadano mexicano, sentando la posibilidad de que tal hecho pudiera representar un precedente en términos de que cualquier gobierno extranjero pueda llevar a cabo, de manera impune, actos de violación al territorio, soberanía y derechos, resultando en un colapso de la relación bilateral con nuestro vecino. Lo anterior pone en entresijo al gobierno mexicano en dos sentidos. El primero, en cuanto a que, dejando de lado al personaje, el hecho en si es una obligación que el Estado mexicano debe atender sin importar de quien se trate, proveyendo apoyo consular y en estricto apego a derecho a cualquier connacional. A ello sumarle que, de decidirse a hablar el Mayo, podría generar diversas repercusiones, sobre todo políticas, producto de su trayectoria durante poco más de cuarenta años como cabeza del narcotráfico en México.Las señales son claras, nada dice que el gobierno estadounidense no pueda llevar a cabo, durante los siguientes cuatro años, operativos para la detención de diversas figuras y cabezas visibles de narcotraficantes, sobre todo al considerar a seis cárteles como organizaciones terroristas; la situación legal de Zambada plantea diversas interrogantes sobre el manejo de casos de alto perfil relacionados con el narcotráfico entre ambos países, sobre todo ante las presiones de la Casa Blanca sobre el tema del fentanilo y sus repercusiones, tanto arancelarias como securitarias, de no atenderlo, aunque la reciente extradición de Caro Quintero y 29 integrantes de diversos carteles es un buen aliciente para su contención. Por lo pronto, y prácticamente asegurando que nuestros vecinos no entregarán a Zambada, la Fiscalía mexicana tendrá la última palabra en cuanto a la estrategia a seguir sobre el caso en los días por venir. Más columnasElección Judicial: algunos de los guanajuatenses que estarán en la boletaCaos en entrega de Tarjetas Rosas con origen en el EjecutivoMorena y su nueva casta política en Guanajuato: los Reyes Carmona  ",
+     "keywords": "Política para todos,Ismael Mario Zambada García,Nuevo México"
+    },
+    {
+     "@context": "http://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Opinión",
+       "item": "https://periodicocorreo.com.mx/opinion"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Los vericuetos del Mayo ",
+       "item": "https://periodicocorreo.com.mx/opinion/2025/mar/03/los-vericuetos-del-mayo-122345.html"
+      }
+     ]
+    }
+   ],
+   "headers": {
+    "age": "8064",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "max-age=31536000",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a68967222c37f554-LAX",
+    "content-encoding": "br",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:47:10 GMT",
+    "last-modified": "Sat, 12 Dec 2026 00:32:45 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SCriK679Bi3VM0ShHuUcCl7JXYLNcyJNqCKg9pgpE%2Fzx4f7TxaZ7WtGoMKeaTZ8suWx9xkvvYwM%2BghIOEnjVVJ3EoyWQCNQUJehjVlrCld6dfuHSphE9LiNFwAP5hU9xqa0pDHSFziQ%3D\"}]}",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"HIT\", cfEdge;dur=10,cfOrigin;dur=0",
+    "vary": "accept-encoding"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Los vericuetos del Mayo\nIsmael Mario Zambada García, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un pequeño poblado rural perteneciente al municipio de Culiacán, Sinaloa, situado a 14.7 kilómetros de éste, al cual el líder y fundador del cártel de Sinaloa le tiene un aprecio especial, manteniendo ahí una residencia, contribuyendo al mejoramiento de la infraestructura y el bienestar de sus habitantes, empedrando sus calles, reconstruyendo la iglesia principal derrumbada tras el paso de una tormenta, apoyando a las familias que perdieran sus hogares, entre otras, se encuentra actualmente en el ojo del huracán y la opinión pública nacional e internacional.\nEl Mayo, quien fuera capturado el 25 de julio de 2024 pasadas las cuatro de la tarde tras aterrizar una avioneta en el aeropuerto rural de Doña Ana (Nuevo México), ubicado a las afueras de la ciudad fronteriza del Paso Texas, en donde los esperaban al menos cuatro camionetas, en un operativo orquestado por el Buró Federal de Investigaciones (FBI) y la Administración de Control de Drogas (DEA) de los Estados Unidos, de acuerdo con las declaraciones de Zambada, habría sido secuestrado tras llegar a una reunión en las afueras de Culiacán para ayudar a resolver diferencias políticas, en donde se encontraría con el actual gobernador de Sinaloa, Rubén Rocha Moya y Héctor Melesio Cuén, fundador y presidente del Partido Sinaloense, ex alcalde de Culiacán, ex rector de la Universidad Autónoma de Sinaloa y diputado federal electo por el PAN-PRI-PRD, mismo que, de acuerdo con la versión del Mayo, habría sido asesinado en el rancho donde se llevaría a cabo el secuestro orquestado por Joaquín Guzmán López, uno de los cuatro hijos de Joaquín “El Chapo” Guzmán, conocidos como “los chapitos”, herederos de la facción de su padre en el cártel, llevando con engaños al Mayo, siendo el objetivo de esta acción ayudar a su hermano, Ovidio Guzmán “el ratón”, extraditado en septiembre del año pasado al país vecino, y desapareciendo después de este hecho su nombre del portal de la Agencia Federal de Prisiones de E.U. en el cual puede buscarse a los prisioneros por nombre.\nLa Fiscalía de Nueva York acusa al Mayo, detenido sin derecho a fianza, de 17 cargos relacionados con el delito de narcotráfico, lavado de dinero, tráfico de armas, secuestro, asesinatos y un cargo adicional por tráfico de fentanilo, siendo el juez Brian Cogan, quien juzgara y condenara también al Chapo Guzmán, el encargado de dictarle condena, esperando que la misma pueda favorecerle al Mayo en caso de que decida colaborar con las autoridades a través de su testimonio.\nAl respecto cabe llevar a cabo diversos comentarios. No es la primera vez que el gobierno norteamericano lleva a cabo una acción de este tipo. A principio de la década de los 90’s del siglo XX, el médico Humberto Álvarez Machain fue secuestrado por la DEA en el marco de la llamada Operación Leyenda, encargada de localizar a los autores del secuestro y asesinato del agente antinarcóticos Enrique “Kiki” Camarena en donde Machain habría sido el médico que lo mantuviera con vida durante su interrogatorio, sobornando la DEA al menos a una docena de militares y policías mexicanos para llevar a cabo este cometido, lo cual provocó una disputa con los Estados Unidos, quedando dos años bajo custodia, desechando posteriormente la justicia estadounidense el caso debido a la serie de violaciones al debido proceso, declarando la Fiscalía carecer de evidencia para inculparlo en su participación por la tortura y muerte del agente, repatriándolo a nuestro país, donde nunca más ejerció la medicina, siendo actualmente dueño de una taquería en Guadalajara.\nSin embargo, el caso del Mayo es radicalmente distinto. Su detención se llevó a cano durante el final del mandato del presidente Joe Biden durante la campaña presidencial para su reelección, la cual finalmente perdió frente al actual presidente Donald Trump, el cual también desde su campaña envió el mensaje de que sería él quien frenaría a los grupos de narcotraficantes en México, nombrando en el ejercicio del cargo, como lo platicábamos la entrega anterior, a seis cárteles como organizaciones terroristas, por lo que este caso se inscribe en el mismo tenor, poniendo seguramente al Mayo como un claro ejemplo de lo que el largo brazo de la justicia estadounidense puede y llevará a cabo para frenar el tráfico de drogas, en específico el fentanilo dentro de sus fronteras. Cabe apuntar que el Mayo podría enfrentar incluso la pena de muerte por al menos dos de las acusaciones que enfrenta; y llámeme mal pensado, pero de llegar a funcionarle la estrategia a Trump, sería uno de los alicientes en busca de la reelección presidencial para un tercer mandato, aunque para tal fin deba llevar a cabo una reforma a la Enmienda 22 constitucional norteamericana la cual le impide llevar a cabo tal cometido.\nAnte tal escenario, el Mayo envió una carta de 33 páginas al gobierno mexicano solicitando su repatriación, cuestionando la legalidad del procedimiento mediante el cual fue trasladado a territorio estadounidense sin que se llevara a cabo un proceso formal de extradición producto de un secuestro transfronterizo, buscando proteger sus derechos como ciudadano mexicano, sentando la posibilidad de que tal hecho pudiera representar un precedente en términos de que cualquier gobierno extranjero pueda llevar a cabo, de manera impune, actos de violación al territorio, soberanía y derechos, resultando en un colapso de la relación bilateral con nuestro vecino. Lo anterior pone en entresijo al gobierno mexicano en dos sentidos. El primero, en cuanto a que, dejando de lado al personaje, el hecho en si es una obligación que el Estado mexicano debe atender sin importar de quien se trate, proveyendo apoyo consular y en estricto apego a derecho a cualquier connacional. A ello sumarle que, de decidirse a hablar el Mayo, podría generar diversas repercusiones, sobre todo políticas, producto de su trayectoria durante poco más de cuarenta años como cabeza del narcotráfico en México.\nLas señales son claras, nada dice que el gobierno estadounidense no pueda llevar a cabo, durante los siguientes cuatro años, operativos para la detención de diversas figuras y cabezas visibles de narcotraficantes, sobre todo al considerar a seis cárteles como organizaciones terroristas; la situación legal de Zambada plantea diversas interrogantes sobre el manejo de casos de alto perfil relacionados con el narcotráfico entre ambos países, sobre todo ante las presiones de la Casa Blanca sobre el tema del fentanilo y sus repercusiones, tanto arancelarias como securitarias, de no atenderlo, aunque la reciente extradición de Caro Quintero y 29 integrantes de diversos carteles es un buen aliciente para su contención. Por lo pronto, y prácticamente asegurando que nuestros vecinos no entregarán a Zambada, la Fiscalía mexicana tendrá la última palabra en cuanto a la estrategia a seguir sobre el caso en los días por venir.\nMás columnas\nElección Judicial: algunos de los guanajuatenses que estarán en la boleta\nCaos en entrega de Tarjetas Rosas con origen en el Ejecutivo\nMorena y su nueva casta política en Guanajuato: los Reyes Carmona",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Los vericuetos del Mayo\n\n**Ismael Mario Zambada García**, alias El Mayo o El Señor del Sombrero, de 77 años de edad, nacido el 1 de enero de 1948 en un pequeño poblado rural perteneciente al municipio de Culiacán, Sinaloa, situado a 14.7 kilómetros de éste, al cual el líder y fundador del cártel de Sinaloa le tiene un aprecio especial, manteniendo ahí una residencia, contribuyendo al mejoramiento de la infraestructura y el bienestar de sus habitantes, empedrando sus calles, reconstruyendo la iglesia principal derrumbada tras el paso de una tormenta, apoyando a las familias que perdieran sus hogares, entre otras, se encuentra actualmente en el ojo del huracán y la opinión pública nacional e internacional.\n\nEl Mayo, quien fuera capturado el 25 de julio de 2024 pasadas las cuatro de la tarde tras aterrizar una avioneta en el aeropuerto rural de Doña Ana (**Nuevo México**), ubicado a las afueras de la ciudad fronteriza del Paso Texas, en donde los esperaban al menos cuatro camionetas, en un operativo orquestado por el Buró Federal de Investigaciones (FBI) y la Administración de Control de Drogas (DEA) de los Estados Unidos, de acuerdo con las declaraciones de Zambada, habría sido secuestrado tras llegar a una reunión en las afueras de Culiacán para ayudar a resolver diferencias  políticas, en donde se encontraría con el actual gobernador de Sinaloa, Rubén Rocha Moya y Héctor Melesio Cuén, fundador y presidente del Partido Sinaloense, ex alcalde de Culiacán, ex rector de la Universidad Autónoma de Sinaloa y diputado federal electo por el PAN-PRI-PRD, mismo que, de acuerdo con la versión del Mayo, habría sido asesinado en el rancho donde se llevaría a cabo el secuestro orquestado por Joaquín Guzmán López, uno de los cuatro hijos de Joaquín “El Chapo” Guzmán, conocidos como “los chapitos”, herederos de la facción de su padre en el cártel, llevando con engaños al Mayo, siendo el objetivo de esta acción ayudar a su hermano, Ovidio Guzmán “el ratón”, extraditado en septiembre del año pasado al país vecino, y desapareciendo después de este hecho su nombre del portal de la Agencia Federal de Prisiones de E.U. en el cual puede buscarse a los prisioneros por nombre.\n\nLa Fiscalía de **Nueva York** acusa al Mayo, detenido sin derecho a fianza, de 17 cargos relacionados con el delito de narcotráfico, lavado de dinero, tráfico de armas, secuestro, asesinatos y un cargo adicional por tráfico de fentanilo, siendo el juez Brian Cogan, quien juzgara y condenara también al Chapo Guzmán, el encargado de dictarle condena, esperando que la misma pueda favorecerle al Mayo en caso de que decida colaborar con las autoridades a través de su testimonio.\n\nAl respecto cabe llevar a cabo diversos comentarios. No es la primera vez que el gobierno norteamericano lleva a cabo una acción de este tipo. A principio de la década de los 90’s del siglo XX, el médico Humberto Álvarez Machain fue secuestrado por la DEA en el marco de la llamada Operación Leyenda, encargada de localizar a los autores del secuestro y asesinato del agente antinarcóticos Enrique “Kiki” Camarena en donde Machain habría sido el médico que lo mantuviera con vida durante su interrogatorio, sobornando la DEA al menos a una docena de militares y policías mexicanos para llevar a cabo este cometido, lo cual provocó una disputa con los Estados Unidos, quedando dos años bajo custodia, desechando posteriormente la justicia estadounidense el caso debido a la serie de violaciones al debido proceso, declarando la Fiscalía carecer de evidencia para inculparlo en su participación por la tortura y muerte del agente, repatriándolo a nuestro país, donde nunca más ejerció la medicina, siendo actualmente dueño de una taquería en Guadalajara.\n\nSin embargo, el caso del Mayo es radicalmente distinto. Su detención se llevó a cano durante el final del mandato del presidente Joe Biden durante la campaña presidencial para su reelección, la cual finalmente perdió frente al actual presidente Donald Trump, el cual también desde su campaña envió el mensaje de que sería él quien frenaría a los grupos de narcotraficantes en México, nombrando en el ejercicio del cargo, como lo platicábamos la entrega anterior, a seis cárteles como organizaciones terroristas, por lo que este caso se inscribe en el mismo tenor, poniendo seguramente al Mayo como un claro ejemplo de lo que el largo brazo de la justicia estadounidense puede y llevará a cabo para frenar el tráfico de drogas, en específico el fentanilo dentro de sus fronteras. Cabe apuntar que el Mayo podría enfrentar incluso la pena de muerte por al menos dos de las acusaciones que enfrenta; y llámeme mal pensado, pero de llegar a funcionarle la estrategia a Trump, sería uno de los alicientes en busca de la reelección presidencial para un tercer mandato, aunque para tal fin deba llevar a cabo una reforma a la Enmienda 22 constitucional norteamericana la cual le  impide llevar a cabo tal cometido.\n\nAnte tal escenario, el Mayo envió una carta de 33 páginas al gobierno mexicano solicitando su repatriación, cuestionando la legalidad del procedimiento mediante el cual fue trasladado a territorio estadounidense sin que se llevara a cabo un proceso formal de extradición producto de un secuestro transfronterizo, buscando proteger sus derechos como ciudadano mexicano, sentando la posibilidad de que tal hecho pudiera representar un precedente en términos de que cualquier gobierno extranjero pueda llevar a cabo, de manera impune, actos de violación al territorio, soberanía y derechos, resultando en un colapso de la relación bilateral con nuestro vecino. Lo anterior pone en entresijo al gobierno mexicano en dos sentidos. El primero, en cuanto a que, dejando de lado al personaje, el hecho en si es una obligación que el Estado mexicano debe atender sin importar de quien se trate, proveyendo apoyo consular y en estricto apego a derecho a cualquier connacional. A ello sumarle que, de decidirse a hablar el Mayo, podría generar diversas repercusiones, sobre todo políticas, producto de su trayectoria durante poco más de cuarenta años como cabeza del narcotráfico en México.\n\nLas señales son claras, nada dice que el gobierno estadounidense no pueda llevar a cabo, durante los siguientes cuatro años, operativos para la detención de diversas figuras y cabezas visibles de narcotraficantes, sobre todo al considerar a seis cárteles como organizaciones terroristas; la situación legal de Zambada plantea diversas interrogantes sobre el manejo de casos de alto perfil relacionados con el narcotráfico entre ambos países, sobre todo ante las presiones de la Casa Blanca sobre el tema del fentanilo y sus repercusiones, tanto arancelarias como securitarias, de no atenderlo, aunque la reciente extradición de Caro Quintero y 29 integrantes de diversos carteles es un buen aliciente para su contención. Por lo pronto, y prácticamente asegurando que nuestros vecinos no entregarán a Zambada, la Fiscalía mexicana tendrá la última palabra en cuanto a la estrategia a seguir sobre el caso en los días por venir.\n\n \n\n## Más columnas\n\n[Elección Judicial: algunos de los guanajuatenses que estarán en la boleta](https://periodicocorreo.com.mx/opinion/eleccion-judicial-algunos-de-los-guanajuatenses-que-estaran-en-la-boleta-20250219-121454.html)\n\n[Caos en entrega de Tarjetas Rosas con origen en el Ejecutivo](https://periodicocorreo.com.mx/opinion/caos-en-entrega-de-tarjetas-rosas-con-origen-en-el-ejecutivo-20250218-121365.html)\n\n[Morena y su nueva casta política en Guanajuato: los Reyes Carmona](https://periodicocorreo.com.mx/opinion/morena-y-su-nueva-casta-politica-en-guanajuato-los-reyes-carmona-20250217-121280.html)",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ },
+ {
+  "url": "https://www.proceso.com.mx/nacional/2025/2/24/no-conozco-la-persona-sheinbaum-sobre-abogado-de-el-mayo-zambada-3445",
+  "crawl": {
+   "loadedUrl": "https://www.proceso.com.mx/nacional/2025/2/24/no-conozco-la-persona-sheinbaum-sobre-abogado-de-el-mayo-zambada-3445",
+   "loadedTime": "2026-12-12T02:47:46.330Z",
+   "referrerUrl": "https://www.proceso.com.mx/nacional/2025/2/24/no-conozco-la-persona-sheinbaum-sobre-abogado-de-el-mayo-zambada-3445",
+   "httpStatusCode": 404,
+   "depth": 0,
+   "contentLengthBytes": 934,
+   "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+   "canonicalUrl": "https://www.proceso.com.mx/nacional/2025/2/24/no-conozco-la-persona-sheinbaum-sobre-abogado-de-el-mayo-zambada-3445",
+   "title": "Página no encontrada",
+   "description": null,
+   "author": null,
+   "keywords": null,
+   "languageCode": "es",
+   "jsonLd": null,
+   "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "cf-ray": "a68967fc2b82c0c4-PHX",
+    "connection": "keep-alive",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 12 Dec 2026 02:47:46 GMT",
+    "keep-alive": "timeout=5",
+    "server": "cloudflare",
+    "server-timing": "cfg;dur=0, l1;dur=4, reval;dur=28, head;dur=142, map;dur=47, neg;dur=55, do;dur=594",
+    "transfer-encoding": "chunked",
+    "x-apify-unblocker-final-url": "https://www.proceso.com.mx/nacional/2025/2/24/no-conozco-la-persona-sheinbaum-sobre-abogado-de-el-mayo-zambada-3445",
+    "x-apify-unblocker-route": "GANYMEDE",
+    "x-e80-store": "miss-404",
+    "x-tenant-slug": "proceso"
+   }
+  },
+  "screenshotUrl": null,
+  "text": "Página no encontrada\nError 404\n404\nPágina no encontrada\nVolver al inicio",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Página no encontrada\n\nError 404\n\n## 404\n\nPágina no encontrada\n\n[Volver al inicio](https://www.proceso.com.mx/)",
+  "debug": {
+   "requestHandlerMode": "http"
+  }
+ }
+]

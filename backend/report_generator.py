@@ -28,7 +28,7 @@ REPORT_CSS = """
   size: letter;
   margin: 14mm 15mm 14mm 15mm;
   @bottom-center {
-    content: "NEXO · Confidential · Página " counter(page) " de " counter(pages);
+    content: "ARGOS OSINT · Confidential · Página " counter(page) " de " counter(pages);
     font-size: 7.5pt;
     color: #9ca3af;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -64,6 +64,9 @@ body {
   font-weight: 700; font-size: 17px; color: #0f1115;
 }
 .cover .brand-name { font-size: 15px; font-weight: 600; letter-spacing: 0.5px; }
+/* Lockup de marca embebido en base64: el dossier se comparte fuera del servidor y
+   una ruta relativa llegaría rota. El alto se fija para que no dependa del original. */
+.cover .brand-logo { height: 30px; width: auto; display: block; }
 .cover .brand-sub { font-size: 10px; color: #8a93a6; margin-top: 2px; }
 .cover .doc-type {
   font-size: 10px; color: #6ee7b7; text-transform: uppercase;
@@ -334,8 +337,68 @@ li.repuve-item {
   font-size: 9pt;
   margin-right: 4px;
 }
+
+/* ===== Alcance, límites y método (2026-10-13) ===== */
+/* Píldoras de estado: hacen visible de un golpe qué fuente trajo datos, cuál no
+   aportó nada y cuál simplemente no cubre a la persona. */
+.pill {
+  display: inline-block; padding: 2px 8px; border-radius: 999px;
+  font-size: 8pt; font-weight: 600; letter-spacing: .3px; white-space: nowrap;
+}
+.pill-ok { background: #d1fae5; color: #065f46; }
+.pill-none { background: #f9fafb; color: #6b7280; border: 1px solid #e5e7eb; }
+.pill-nada { background: #e5e7eb; color: #374151; }
+.pill-gap { background: #fef3c7; color: #92400e; }
+.pill-fail { background: #fee2e2; color: #991b1b; }
+.pill-inf { background: #e0e7ff; color: #3730a3; }
+
+/* Cifras alineadas a la derecha y con ancho fijo: en una columna de cantidades el
+   ojo compara mal cuando los dígitos no se apilan. */
+th.num, td.num {
+  text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+
+ul.limites { margin: 6px 0 10px 0; padding-left: 20px; font-size: 10pt; line-height: 1.5; }
+ul.limites li { margin-bottom: 6px; }
+ul.limites li strong { color: #0f1115; }
+
+@media print {
+  .page { box-shadow: none; }
+  table, tr, .alert, .narrative, .network-card, .repuve-vehiculo { page-break-inside: avoid; }
+  h2, h3 { page-break-after: avoid; }
+  /* La portada se dimensiona con 100vh, que en papel puede dejar una hoja en
+     blanco: en impresión se fija una altura que cabe en la caja de la página. */
+  .cover { height: 246mm; }
+  a { color: inherit; text-decoration: none; }
 }
 """
+
+
+_LOGO_URI: Optional[str] = None
+
+
+def _logo_data_uri(nombre: str = "argos-osint_horizontal_mono-blanco.png") -> str:
+    """Marca ARGOS OSINT embebida como data URI.
+
+    Va embebida y no enlazada para que el dossier y su PDF viajen autocontenidos: el
+    archivo se comparte fuera del servidor y un <img> con ruta relativa llegaría roto.
+    """
+    global _LOGO_URI
+    if _LOGO_URI is None:
+        import base64
+        from pathlib import Path as _P
+        candidatas = [
+            _P("/app/frontend/assets") / nombre,                       # dentro del contenedor
+            _P(__file__).resolve().parent.parent / "frontend" / "assets" / nombre,
+        ]
+        _LOGO_URI = ""
+        for ruta in candidatas:
+            try:
+                _LOGO_URI = "data:image/png;base64," + base64.b64encode(ruta.read_bytes()).decode()
+                break
+            except Exception:
+                continue
+    return _LOGO_URI
 
 
 def _esc(s: Any) -> str:
@@ -610,6 +673,247 @@ def _render_inteligencia_section(data):
 """
 
 
+def _pill(estado: str) -> str:
+    """Píldora de estado para la tabla de presencia por fuente."""
+    mapa = {
+        "con_datos": ("pill-ok", "con datos"),
+        "sin_resultado": ("pill-nada", "sin resultado"),
+        "sin_cobertura": ("pill-gap", "sin cobertura"),
+        "fallida": ("pill-fail", "consulta fallida"),
+        "no_consultada": ("pill-none", "no consultada"),
+        "inferido": ("pill-inf", "inferido"),
+        "aproximado": ("pill-gap", "aproximado"),
+    }
+    cls, txt = mapa.get(estado, ("pill-none", estado))
+    return f'<span class="pill {cls}">{txt}</span>'
+
+
+def _estado_fuente(dato: dict | None) -> str:
+    """Clasifica el resultado de una fuente externa a partir de lo que ella misma dice."""
+    if not isinstance(dato, dict) or not dato:
+        return "no_consultada"
+    for clave in ("error", "err", "mensaje_error"):
+        if dato.get(clave):
+            return "fallida"
+    if any(dato.get(k) for k in ("exitoso", "valid", "ok", "found", "encontrado")):
+        return "con_datos"
+    return "sin_resultado"
+
+
+def _render_alcance_y_limites(subject_data: dict, enrichment: dict,
+                              extra_maps: Optional[list] = None,
+                              non_matched_addresses: Optional[list] = None,
+                              repuve_addresses: Optional[list] = None,
+                              actas_anexos: Optional[list] = None,
+                              inteligencia_data: Optional[dict] = None) -> str:
+    """Sección de alcance: qué fuente devolvió algo y cuál no, qué es inferido o
+    aproximado, qué límites tienen las fuentes y qué cerraría cada hueco.
+
+    Antes de esta sección el dossier decía «Limitaciones del Reporte» con un párrafo
+    idéntico en todos los documentos, así que un cero por falta de cobertura se leía
+    igual que un cero por inexistencia.
+    """
+    enrichment = enrichment or {}
+    extra_maps = extra_maps or []
+    non_matched_addresses = non_matched_addresses or []
+    repuve_addresses = repuve_addresses or []
+    actas_anexos = actas_anexos or []
+    intel = inteligencia_data or {}
+
+    # ── 1. Presencia por fuente, calculada con lo que devolvió cada una ──
+    filas = []
+
+    def agrega(fuente, que_busca, estado, nota):
+        filas.append((fuente, que_busca, _pill(estado), nota))
+
+    tiene_padron = bool(subject_data.get("nombre_completo") or subject_data.get("curp"))
+    agrega("Padrón electoral (INE)", "Identidad, domicilio, sección y clave de elector",
+           "con_datos" if tiene_padron else "sin_resultado",
+           "Registro base del expediente: 88.4M de filas, consulta local")
+
+    agrega("CheckID", "SAT (RFC, régimen fiscal) e IMSS (NSS, patrón)",
+           _estado_fuente(enrichment.get("checkid")),
+           "Consulta externa al momento de generar el dossier")
+
+    agrega("Tlaloc", "RENAPO: validación de CURP",
+           _estado_fuente(enrichment.get("tlaloc_curp")) if enrichment.get("tlaloc_curp")
+           else _estado_fuente(enrichment.get("tlaloc_rfc")),
+           "Consulta externa")
+
+    agrega("Singula", "RFC validado, antecedentes, PEP y blacklist",
+           _estado_fuente(enrichment.get("singula")),
+           "Consulta externa, perfil por CURP")
+
+    issste = enrichment.get("issste") or {}
+    n_issste = issste.get("count") if isinstance(issste, dict) else None
+    agrega("ISSSTE", "Padrón de empleados federales (2.7M)",
+           ("con_datos" if (n_issste or 0) > 0 else
+            "fallida" if issste.get("error") else
+            "sin_resultado" if issste else "no_consultada"),
+           "Sin RFC ni CURP en la base: se busca por nombre y apellidos")
+
+    sm = enrichment.get("social_media") or {}
+    n_sm = sm.get("total_encontrados") or 0
+    agrega("Redes sociales (Apify)", "Presencia pública en 13 redes",
+           ("con_datos" if n_sm else "fallida" if sm.get("error") else
+            "sin_resultado" if sm else "no_consultada"),
+           "Coincidencia exacta de nombre: no verifica identidad")
+
+    servicios = intel.get("servicios_cfe_inmueble") or []
+    cfe_fallback = [m for m in extra_maps if (m.get("cfe_fallback") or {}).get("rows")]
+    agrega("CFE", "Suministros eléctricos a nombre del sujeto o del inmueble",
+           "con_datos" if (servicios or cfe_fallback) else "sin_resultado",
+           "El código postal viene vacío en la mayoría de sus registros: se busca por zona y calle")
+
+    agrega("REPUVE", "Vehículos registrados a su nombre",
+           "con_datos" if repuve_addresses else "sin_resultado",
+           "No tiene columna de código postal: se busca por propietario o municipio")
+
+    agrega("Registro Civil", "Actas de nacimiento y matrimonio",
+           "con_datos" if actas_anexos else "no_consultada",
+           "Depende de un proveedor externo; si no responde, no hay dato (anexo de actas)")
+
+    # Lista nominal 2018: es el único caso de «sin cobertura» del corpus y conviene
+    # verlo en la tabla, porque un cero ahí NO significa que la persona no exista.
+    # El corpus sólo trae 33 entidades; la clave `e` del padrón sigue el orden
+    # alfabético de entidades (1 AGU … 32 ZAC).
+    ENTIDADES_2018 = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 18, 19, 24, 25, 26, 27, 28, 29, 30, 31, 32}
+    try:
+        e_clave = int(str(subject_data.get("e", "")).strip() or 0)
+    except (TypeError, ValueError):
+        e_clave = 0
+    if e_clave:
+        cubierta = e_clave in ENTIDADES_2018
+        agrega("Lista nominal INE 2018", "Segunda fuente electoral por entidad",
+               "no_consultada" if cubierta else "sin_cobertura",
+               "El corpus la trae para 33 entidades" + ("" if cubierta else
+               "; la entidad de residencia del sujeto no está entre ellas, así que su ausencia "
+               "aquí no cuenta como indicio"))
+
+    # ── 2. Domicilios: cuántos ubicados, cuántos sólo a nivel colonia y cuántos no ──
+    total_dom = len(extra_maps) + len(non_matched_addresses)
+    con_calle = len([m for m in extra_maps if m.get("lat") and (m.get("precision") or "calle") == "calle"])
+    aprox = len([m for m in extra_maps if m.get("lat") and m.get("precision") == "colonia"])
+    sin_mapa = len(non_matched_addresses)
+
+    # ── 3. Límites conocidos de las fuentes (verificados en el corpus) ──
+    limites = [
+        "El padrón electoral <strong>no expone parentesco</strong>: todo vínculo familiar de este "
+        "dossier es <em>inferido</em> por apellidos, domicilio compartido o teléfono en común, y así "
+        "se marca en su sección.",
+        "La lista nominal de 2018 cubre 33 esquemas estatales y <strong>no incluye Oaxaca</strong>: "
+        "para un sujeto de esa entidad no existe segunda fuente electoral.",
+        "La base de la CFE guarda el <strong>código postal vacío</strong> en la mayoría de sus "
+        "registros y no trae fechas de alta ni de baja: una titularidad no se puede fechar.",
+        "Los perfiles de redes sociales son <strong>coincidencias de nombre</strong>, no verificación "
+        "de identidad; su ausencia no implica que la persona no exista en esas redes.",
+        "Las bases son una <strong>fotografía</strong> sin fecha de corte uniforme: los datos pueden "
+        "haber cambiado después de su captura.",
+        "Las actas del Registro Civil y las validaciones externas (CheckID, Tlaloc, Singula) dependen "
+        "de servicios de terceros: cuando no responden, este informe lo dice en lugar de omitirlo.",
+    ]
+
+    # ── 4. Qué cerraría cada hueco abierto ──
+    cierres = []
+    if sin_mapa:
+        cierres.append(f"{sin_mapa} domicilio(s) no se pudieron ubicar: un recibo de luz o de agua "
+                       f"del inmueble confirmaría la dirección y el número de servicio.")
+    if aprox:
+        cierres.append(f"{aprox} domicilio(s) quedaron ubicados sólo a nivel colonia: el número "
+                       f"exterior exacto los llevaría a precisión de calle.")
+    if not (n_issste or 0):
+        cierres.append("No se localizó registro laboral: con el número de seguridad social o el "
+                       "nombre del patrón se puede confirmar o descartar.")
+    if not n_sm:
+        cierres.append("No se localizaron perfiles sociales por nombre: un correo o un teléfono "
+                       "del sujeto permiten la búsqueda por identificador.")
+    if not actas_anexos:
+        cierres.append("No hay actas anexadas: con la CURP y la entidad de registro se solicita el "
+                       "acta de nacimiento y se confirman los vínculos que hoy van inferidos.")
+    if not cierres:
+        cierres.append("No quedaron huecos abiertos de los que este corpus pueda dar cuenta.")
+
+    filas_html = "".join(
+        f"<tr><td><strong>{_esc(f)}</strong></td><td>{_esc(q)}</td><td>{p}</td><td>{_esc(n)}</td></tr>"
+        for f, q, p, n in filas)
+
+    return f"""
+<section class="page">
+  <h2><span class="num">11</span> Alcance y Límites de la Evidencia</h2>
+  <p class="section-intro">Qué devolvió cada fuente para <strong>este</strong> sujeto, qué dato es
+  documentado y qué es inferido o aproximado, y qué no puede responder el corpus. Un «sin resultado»
+  aquí significa que la fuente se consultó y no aportó nada; «sin cobertura» significa que la fuente
+  no alcanza a esta persona y por tanto su ausencia no cuenta como indicio.</p>
+
+  <h3>Presencia por fuente</h3>
+  <table>
+    <tr><th>Fuente</th><th>Qué aporta</th><th>Estado</th><th>Nota de la fuente</th></tr>
+    {filas_html}
+  </table>
+
+  <h3>Domicilios y precisión de la ubicación</h3>
+  <table>
+    <tr><th>Concepto</th><th class="num">Cantidad</th><th>Lectura</th></tr>
+    <tr><td>Domicilios recabados de todas las bases</td><td class="num">{total_dom}</td>
+        <td>Padrón, banca, telefonía, CFE, laboral y vehicular</td></tr>
+    <tr><td>Ubicados con precisión de calle</td><td class="num">{con_calle}</td>
+        <td>Punto exacto sobre la vialidad</td></tr>
+    <tr><td class="k">Ubicados sólo a nivel colonia</td><td class="num">{aprox}</td>
+        <td>{_pill("aproximado")} referencia del centroide de la colonia, no del inmueble</td></tr>
+    <tr><td>Sin ubicación posible</td><td class="num">{sin_mapa}</td>
+        <td>Listados con su motivo en el anexo 04d: es un límite de las fuentes, no un dato faltante</td></tr>
+  </table>
+
+  <h3>Límites conocidos de las fuentes</h3>
+  <ul class="limites">{''.join(f'<li>{t}</li>' for t in limites)}</ul>
+
+  <h3>Qué cerraría cada hueco</h3>
+  <ul class="limites">{''.join(f'<li>{t}</li>' for t in cierres)}</ul>
+</section>
+"""
+
+
+def _render_nota_metodologica(subject_data: dict, enrichment: dict,
+                              extra_maps: Optional[list] = None) -> str:
+    """Cómo se buscó. Sin esto el lector no puede juzgar el alcance ni reproducirlo."""
+    enrichment = enrichment or {}
+    extra_maps = extra_maps or []
+    geo_local = len([m for m in extra_maps if m.get("geocode_source") == "local"])
+    geo_pub = len([m for m in extra_maps if m.get("geocode_source") == "public"])
+    pasos = [
+        "Corpus local de 90 bases y 149 tablas (≈888.7 millones de filas), consultadas "
+        "<strong>siempre en lectura</strong>: ninguna búsqueda escribe en las fuentes.",
+        "El sujeto se localiza primero en el padrón electoral, que es el único registro que trae "
+        "identidad y domicilio juntos; de ahí salen su CURP y su clave de elector.",
+        "Con el identificador en mano, el barrido se repite <strong>por identificador exacto</strong> "
+        "(CURP, RFC, NSS) sobre todas las tablas, y por <strong>nombre compuesto</strong> como palabra "
+        "completa: nunca con comodines, para que «Nogal» no caiga dentro de «Nogales» ni «Tobías» "
+        "dentro de «Tovías».",
+        "Los homónimos se descartan exigiendo el par de apellidos en la misma fila y en columnas de "
+        "nombre de persona: los apellidos que aparecen en una dirección, una colonia o una razón "
+        "social no cuentan como identidad.",
+        "La CFE se consulta <strong>por zona y calle</strong>, nunca por colonia ni código postal, "
+        "porque su campo de CP viene vacío y su nombre de titular llega truncado.",
+        "Los domicilios se limpian antes de geocodificar: se separan calle, número e interior, y la "
+        "colonia se resuelve con el código postal contra las tablas locales de asentamientos.",
+        f"La geocodificación usa el servicio local primero y el público después ({geo_local} por la "
+        f"vía local, {geo_pub} por la pública), respetando el límite de una consulta por segundo, con "
+        "reintento y caché; la precisión obtenida (calle o colonia) se declara en el mapa.",
+        "Las validaciones externas (CheckID, Tlaloc, Singula, Apify) se ejecutan al momento de generar "
+        "el dossier y su respuesta se cita tal cual, incluido su error cuando lo hubo.",
+        "Cada dato lleva la fuente que lo devolvió, y lo que no se pudo obtener se declara en la "
+        "sección 11 en lugar de omitirse: un hueco explicado vale más que un dato sin origen.",
+    ]
+    return f"""
+<section class="page">
+  <h2><span class="num">12</span> Nota Metodológica</h2>
+  <p class="section-intro">Cómo se hizo esta búsqueda, para que el alcance pueda juzgarse y la
+  búsqueda pueda repetirse.</p>
+  <ul class="limites">{''.join(f'<li>{t}</li>' for t in pasos)}</ul>
+</section>
+"""
+
+
 def generate_subject_html(subject_data: dict, narrative: str = "",
                           enrichment: Optional[dict] = None,
                           map_image_base64: Optional[str] = None,
@@ -684,9 +988,8 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
     cover = f"""
 <section class="cover">
   <div class="brand">
-    <div class="brand-mark">NX</div>
+    <img class="brand-logo" src="{_logo_data_uri()}" alt="ARGOS OSINT">
     <div>
-      <div class="brand-name">NEXO INTELLIGENCE</div>
       <div class="brand-sub">Plataforma de Verificación de Identidad · Padrón Nacional</div>
     </div>
   </div>
@@ -694,7 +997,7 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
   <h1>{nombre}</h1>
   <div class="subject">
     <span class="confidential">CONFIDENCIAL</span>
-    &nbsp;&nbsp;ID interno: NEXO-{curp[:8] if curp != '—' else 'N/A'}-{datetime.now().strftime('%Y%m%d')}
+    &nbsp;&nbsp;ID interno: ARGOS-{curp[:8] if curp != '—' else 'N/A'}-{datetime.now().strftime('%Y%m%d')}
   </div>
   <div class="meta-grid">
     <div><div class="k">CURP</div><div class="v">{curp}</div></div>
@@ -705,7 +1008,7 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
     <div><div class="k">Tipo de Reporte</div><div class="v">Verificación Integral</div></div>
   </div>
   <div class="footer">
-    <div>© {datetime.now().year} Nexo Intelligence · Todos los datos provienen de fuentes oficiales verificables</div>
+    <div>© {datetime.now().year} Argos OSINT · Todos los datos provienen de fuentes oficiales verificables</div>
   </div>
 </section>
 """
@@ -1024,12 +1327,16 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
                         "de medidores de CFE (66M de registros)."
                     )
                 else:
-                    # Nominatim no geocodificó Y CFE no encontró medidores
+                    # Nominatim no geocodificó Y CFE no encontró medidores.
+                    # 2026-10-13: el texto anterior («sin ubicación verificable») se leía como
+                    # un hallazgo sobre el sujeto, no como un límite de la consulta.
                     msg_detalle = (
-                        "Nominatim (OpenStreetMap) no pudo ubicar esta "
-                        "dirección en el mapa, y la búsqueda fuzzy contra "
-                        "el padrón de medidores de CFE no encontró "
-                        "coincidencias para los componentes extraídos."
+                        "Este domicilio no se pudo ubicar en el mapa: OpenStreetMap no lo "
+                        "reconoce con los datos disponibles y el padrón de medidores de la CFE "
+                        "no tiene un titular con esa dirección. El domicilio SÍ consta en el "
+                        "registro original y se lista, con el motivo, en el anexo 04d "
+                        "(Domicilios sin Mapa). No es un dato que falte: es un límite de las "
+                        "fuentes de geolocalización."
                     )
                     if calle_intentada or colonia_intentada or cp_intentado:
                         msg_detalle += (
@@ -1042,7 +1349,7 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
                         )
                 img_html = (
                     f'<div class="alert alert-warn">'
-                    f'<strong>⚠ Sin ubicación verificable.</strong> '
+                    f'<strong>⚠ Domicilio no ubicable en el mapa.</strong> '
                     f'{msg_detalle}'
                     f'</div>'
                 )
@@ -1654,17 +1961,37 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
 
     actas_anexos_html = _render_actas_anexos(actas_anexos)
 
+    alcance_html = _render_alcance_y_limites(subject_data, enrichment, extra_maps=extra_maps,
+                                            non_matched_addresses=non_matched_addresses,
+                                            repuve_addresses=repuve_addresses,
+                                            actas_anexos=actas_anexos,
+                                            inteligencia_data=inteligencia_data)
+    metodo_html = _render_nota_metodologica(subject_data, enrichment, extra_maps=extra_maps)
+
     conclusion_html = f"""
 <section class="page">
   <h2><span class="num">09</span> Observaciones y Conclusiones</h2>
   <h3>Validación Cruzada</h3>
   {obs_html}
-  <h3>Limitaciones del Reporte</h3>
-  <p class="section-intro">Este reporte se basa en las fuentes consultadas al momento de su generación. Los datos pueden haber cambiado desde entonces. La información de redes sociales es OSINT público; su ausencia no implica inexistencia. Los perfiles sociales mostrados son coincidencias exactas de nombre y no constituyen verificación definitiva de identidad.</p>
+  <h3>Alcance de este informe</h3>
+  <p class="section-intro">Lo que cada fuente devolvió para este sujeto, los datos inferidos y los
+  límites de cobertura están en la <strong>sección 11</strong>; la forma en que se hizo la búsqueda,
+  en la <strong>sección 12</strong>. Se separaron allí porque antes se resolvían con un párrafo
+  idéntico en todos los dossieres, que no decía nada de este caso.</p>
   <h3>Fuentes Utilizadas</h3>
   {sources_html}
-  <h3>Cláusula de Confidencialidad</h3>
-  <p class="section-intro">Este documento contiene información personal protegida por la LFPDPPP. Su uso está restringido a los fines autorizados por el titular. Prohibida su reproducción total o parcial sin consentimiento escrito. La veracidad de los datos corresponde a las fuentes consultadas; este reporte no certifica la identidad del sujeto.</p>
+</section>
+"""
+
+    clausula_html = f"""
+<section class="page">
+  <h2><span class="num">13</span> Confidencialidad y Uso</h2>
+  <p class="section-intro">Este documento contiene información personal protegida por la LFPDPPP. Su
+  uso está restringido a los fines autorizados por el titular. Prohibida su reproducción total o
+  parcial sin consentimiento escrito. La veracidad de los datos corresponde a las fuentes
+  consultadas; este reporte no certifica la identidad del sujeto.</p>
+  <p class="section-intro">El documento se generó el {fecha} y refleja el estado de las fuentes en ese
+  momento. Los datos que no se pudieron obtener están declarados en la sección 11, no omitidos.</p>
 </section>
 """
 
@@ -1690,8 +2017,11 @@ def generate_subject_html(subject_data: dict, narrative: str = "",
 {singula_html}
 {social_html}
 {inteligencia_html}
-{actas_anexos_html}
 {conclusion_html}
+{actas_anexos_html}
+{alcance_html}
+{metodo_html}
+{clausula_html}
 </body>
 </html>"""
 
@@ -1769,7 +2099,7 @@ def generate_static_map(lat: float, lon: float, width: int = 780, height: int = 
     from staticmap import StaticMap, CircleMarker
     import io
 
-    m = StaticMap(width, height, url_template="https://tile.openstreetmap.org/{z}/{x}/{y}.png")
+    m = StaticMap(width, height, url_template="https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png")
 
     # Círculo exterior blanco para visibilidad
     outer = CircleMarker((lon, lat), "white", 16)
@@ -1783,6 +2113,129 @@ def generate_static_map(lat: float, lon: float, width: int = 780, height: int = 
     buf = io.BytesIO()
     image.save(buf, format="PNG")
     return buf.getvalue()
+
+
+_GEO_CON = None
+_CP_CACHE: dict = {}
+
+# Marcadores de interior que NO son parte de la calle: si se cuelan en la consulta,
+# Nominatim no encuentra nada y la búsqueda por LIKE contra CFE devuelve cero.
+_RE_INTERIOR = None
+
+
+def _re_interior():
+    global _RE_INTERIOR
+    if _RE_INTERIOR is None:
+        import re
+        _RE_INTERIOR = re.compile(
+            r"\b(INT|INTERIOR|PISO|P(?=\s*\d)|OFICINA|OFIC|DEPTO|DPTO|DEPT|DEPARTAMENTO|CASA|"
+            r"EDIF|EDIFICIO|LOCAL|LOCALES|MZ|MZA|MANZANA|LT|LOTE|AND|ANDADOR|"
+            r"PASILLO|BODEGA|NAVE|TORRE|PB|PLANTA)\b\.?", re.I)
+    return _RE_INTERIOR
+
+
+def _resolver_cp(cp: str) -> dict:
+    """Colonia / municipio / estado desde el CP, con las tablas locales del proyecto.
+
+    El generador enviaba `colonia=""` porque nunca consultaba el CP, aunque la
+    respuesta está en geo.db y sepomex.db. Sin red y en memoria.
+    """
+    global _GEO_CON
+    cp = (cp or "").strip()
+    if not (len(cp) == 5 and cp.isdigit() and cp != "00000"):
+        return {}
+    if cp in _CP_CACHE:
+        return _CP_CACHE[cp]
+    dato = {}
+    try:
+        import duckdb
+        from pathlib import Path
+        if _GEO_CON is None:
+            ruta = Path(__file__).resolve().parent.parent / "bases" / "geo.db"
+            _GEO_CON = duckdb.connect(str(ruta), read_only=True)
+        fila = _GEO_CON.execute(
+            "SELECT colonia, municipio, estado FROM cp WHERE cp = ? ORDER BY colonia LIMIT 1",
+            (cp,)).fetchone()
+        if fila:
+            dato = {"colonia": fila[0] or "", "municipio": fila[1] or "", "estado": fila[2] or ""}
+    except Exception:
+        dato = {}
+    _CP_CACHE[cp] = dato
+    return dato
+
+
+def limpiar_direccion(direccion: str, cp: str = "") -> dict:
+    """Separa una dirección cruda en calle + número y resuelve la colonia por CP.
+
+    El padrón, la banca y la telefónica guardan el domicilio como un bloque de
+    texto («RIO SAN JOAQUIN 406 INT PISO 3 OFICINA 3»). Enviado tal cual, Nominatim
+    no lo ubica y el LIKE contra CFE no encuentra nada, y el informe acababa
+    diciendo «sin ubicación verificable» sobre una dirección que sí existe.
+
+    Devuelve {calle, num_ext, interior, colonia, municipio, estado, cp, query, calle_cfe}.
+    """
+    import re
+    t = re.sub(r"\s+", " ", (direccion or "").replace("\n", " ")).strip(" ,;.")
+    # 2026-10-13: muchas direcciones vienen con comas («AV REFORMA 100 INT 5,
+    # COL CENTRO, CDMX, 06060»). Sólo el primer segmento es la calle; de los demás
+    # se rescatan la colonia y el CP cuando no llegaron como argumento.
+    segmentos = [s.strip(" ,;.") for s in re.split(r"[,;]", t) if s.strip(" ,;.")]
+    cp_txt = ""
+    for s in reversed(segmentos):
+        if re.fullmatch(r"\d{5}", s):
+            cp_txt = s
+            segmentos = [x for x in segmentos if x is not s]
+            break
+    colonia_txt = ""
+    for s in segmentos[1:]:
+        if re.match(r"^(COL|COLONIA|FRACC|BARRIO|UNIDAD|EJIDO|AMPL|SECC)\b", s, re.I):
+            colonia_txt = s
+            break
+    if segmentos:
+        t = segmentos[0]
+    cp = (cp or "").strip() or cp_txt
+    calle_num, interior = t, ""
+    m = _re_interior().search(t)
+    if m and m.start() > 2:
+        calle_num, interior = t[:m.start()].strip(" ,;."), t[m.start():].strip(" ,;.")
+    num_ext = ""
+    m = re.search(r"(?:^|\s)(\d+[A-Za-z]?(?:\s?(?:BIS|A|B))?)$", calle_num)
+    if m:
+        num_ext = m.group(1).strip()
+        calle_num = calle_num[:m.start()].strip(" ,;.")
+    calle = calle_num.strip()
+    dato = _resolver_cp(cp)
+    # La colonia que declara la dirección manda sobre la que deduce el CP: es la
+    # del propio registro y Nominatim la usa para desambiguar la calle.
+    colonia = colonia_txt or dato.get("colonia", "")
+    municipio = dato.get("municipio", "")
+    estado = dato.get("estado", "")
+    partes = [f"{calle} {num_ext}".strip() if (calle and num_ext) else calle,
+              colonia, municipio, estado, (cp or "").strip()]
+    query = ", ".join([p for p in partes if p])
+    return {"calle": calle, "num_ext": num_ext, "interior": interior,
+            "colonia": colonia, "colonia_cp": dato.get("colonia", ""),
+            "municipio": municipio, "estado": estado,
+            "cp": (cp or "").strip(), "query": query, "calle_cfe": calle.upper()}
+
+
+_GEO_CACHE: dict = {}
+_GEO_ULTIMA = [0.0]
+
+
+def _nominatim_espera() -> None:
+    """Respeta el límite del Nominatim público (≤1 petición por segundo)."""
+    import time
+    delta = time.time() - _GEO_ULTIMA[0]
+    if delta < 1.1:
+        time.sleep(1.1 - delta)
+    _GEO_ULTIMA[0] = time.time()
+
+
+def limpiar_cache_geocode() -> None:
+    """Vacía la caché de geocodificado (la usan las pruebas y la regeneración de un
+    dossier completo, para no arrastrar resultados de una corrida anterior)."""
+    _GEO_CACHE.clear()
 
 
 def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
@@ -1810,6 +2263,17 @@ def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
     if not direccion and not cp:
         return None
 
+    # Caché por dirección+CP: en un dossier se repiten domicilios y cada repetición
+    # gastaba una petición contra el Nominatim público.
+    clave = (str(direccion).strip(), str(cp).strip())
+    if clave in _GEO_CACHE:
+        return _GEO_CACHE[clave]
+
+    # 2026-10-13: la dirección cruda trae el interior pegado («... 406 INT PISO 3
+    # OFICINA 3») y sin colonia. Se limpia y se completa con la colonia del CP
+    # antes de armar la consulta: es lo que hacía fallar el geocodificado.
+    limpio = limpiar_direccion(direccion, cp)
+
     # Bbox aproximado de México continental + algunas islas
     # (sin Yucatán sur ni Quintana Roo oriental que están en 18°N).
     # Lat: 14.5 (sur Chiapas) a 32.7 (norte Baja California).
@@ -1821,31 +2285,59 @@ def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
         return MX_LAT_MIN <= lat <= MX_LAT_MAX and MX_LON_MIN <= lon <= MX_LON_MAX
 
     def _build_params(local: bool) -> str:
-        if direccion:
+        consulta = limpio.get("query") or ""
+        if consulta:
             params = {
-                "q": f"{direccion}, Mexico",
+                "q": f"{consulta}, Mexico",
                 "format": "jsonv2" if local else "json",
                 # Pedimos varios resultados para poder elegir el que esté en México.
                 "limit": "5",
             }
         else:
-            params = {
-                "postalcode": cp,
-                "country": "Mexico",
-                "format": "jsonv2" if local else "json",
-                "limit": "5",
-            }
+            # Sin calle utilizable: al menos la colonia/municipio que da el CP,
+            # que ubica mejor que el código postal suelto.
+            zona = ", ".join([p for p in (limpio.get("colonia"), limpio.get("municipio"),
+                                          limpio.get("estado")) if p])
+            if zona:
+                params = {
+                    "q": f"{zona}, Mexico",
+                    "format": "jsonv2" if local else "json",
+                    "limit": "5",
+                }
+            else:
+                params = {
+                    "postalcode": cp,
+                    "country": "Mexico",
+                    "format": "jsonv2" if local else "json",
+                    "limit": "5",
+                }
         return urllib.parse.urlencode(params)
 
     def _do_request(url_base: str, params_str: str, use_ua: bool):
         url = f"{url_base}/search?{params_str}"
         headers = {"Accept": "application/json"}
         if use_ua:
-            headers["User-Agent"] = "CuartoDePazSearch/1.0 (search.cuartodepaz.org)"
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=8) as resp:
-            data = json.loads(resp.read().decode())
-        return data
+            headers["User-Agent"] = "ArgosOSINT/1.0 (argos-osint.com)"
+        ultimo = None
+        # Sólo se reintenta contra el público: el local, si está caído, lo está para
+        # toda la corrida y reintentarlo sólo gasta tiempo.
+        for intento in range(2 if use_ua else 1):
+            # 2026-10-13: el Nominatim público pide como máximo UNA petición por
+            # segundo. Sin la instancia local (que puede estar caída), ir a la
+            # carrera devuelve 429 y el informe acaba diciendo «no ubicada» sobre
+            # direcciones que sí existen: se espera y se reintenta una vez.
+            if use_ua:
+                _nominatim_espera()
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                with urllib.request.urlopen(req, timeout=8) as resp:
+                    return json.loads(resp.read().decode())
+            except Exception as e:
+                ultimo = e
+                if intento == 0:
+                    import time as _t
+                    _t.sleep(2.0)
+        raise ultimo
 
     def _pick_in_mexico(results):
         """Devuelve el primer resultado cuyas coordenadas caen en México."""
@@ -1863,6 +2355,18 @@ def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
                         "source": None}  # source se setea fuera
         return None
 
+    # Precisión declarada: con calle es una ubicación de calle; si sólo se pudo
+    # usar la colonia del CP, el informe lo dice en vez de simular precisión.
+    precision = "calle" if limpio.get("calle") else "colonia"
+
+    def _cerrar(picked, precision_forzada=None):
+        if picked:
+            picked["precision"] = precision_forzada or precision
+            picked["consulta"] = limpio.get("query") or ""
+            # Sólo se cachean los aciertos: un fallo de red no debe quedar pegado.
+            _GEO_CACHE[clave] = picked
+        return picked
+
     # 1) Intentar local primero
     if local_url:
         try:
@@ -1870,7 +2374,7 @@ def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
             picked = _pick_in_mexico(data)
             if picked:
                 picked["source"] = "local"
-                return picked
+                return _cerrar(picked)
         except Exception:
             pass
 
@@ -1880,8 +2384,38 @@ def geocode_address(direccion: str, cp: str = "") -> Optional[dict]:
         picked = _pick_in_mexico(data)
         if picked:
             picked["source"] = "public"
-            return picked
+            return _cerrar(picked)
     except Exception:
         pass
 
-    return None
+    # 3) Último recurso: la colonia del código postal, DECLARADO como aproximación.
+    # Antes se devolvía None y el informe decía «sin ubicación verificable» aunque la
+    # colonia fuera ubicable: mejor una referencia aproximada y rotulada.
+    # Nominatim no conoce las secciones («Lomas de Chapultepec I Sección» da cero,
+    # «Lomas de Chapultepec» ubica), así que se prueban las variantes sin sección.
+    def _base_colonia(s):
+        import re as _re
+        return _re.sub(r"\s*(([IVX]+|\d+[aº°]?)\s+)?secci[oó]n.*$", "", s or "", flags=_re.I).strip(" ,;.")
+
+    candidatas = []
+    for c in (limpio.get("colonia"), limpio.get("colonia_cp")):
+        if c:
+            candidatas.append(c)
+            b = _base_colonia(c)
+            if b and b not in candidatas:
+                candidatas.append(b)
+    for colonia_cand in candidatas:
+        try:
+            zona = ", ".join([p for p in (colonia_cand, limpio.get("municipio"),
+                                          limpio.get("estado"), cp) if p])
+            params = urllib.parse.urlencode({"q": f"{zona}, Mexico", "format": "json", "limit": "5"})
+            data = _do_request(public_url, params, use_ua=True)
+            picked = _pick_in_mexico(data)
+            if picked:
+                picked["source"] = "public"
+                picked["colonia_usada"] = colonia_cand
+                return _cerrar(picked, precision_forzada="colonia")
+        except Exception:
+            continue
+
+    return _cerrar(None)

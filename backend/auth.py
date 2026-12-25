@@ -373,6 +373,105 @@ def verify_password(username: str, password: str) -> dict:
     return create_session(user["id"], username)
 
 
+def get_user_profile(user_id: int) -> dict:
+    """Perfil editable de una cuenta. En Argos el correo ES el login: `username`."""
+    with _db() as conn:
+        row = conn.execute(
+            "SELECT id, username, display_name, is_admin, is_active, created_at "
+            "FROM users WHERE id=?",
+            (user_id,),
+        ).fetchone()
+    if not row:
+        return None
+    perfil = dict(row)
+    perfil["email"] = perfil["username"]
+    return perfil
+
+
+def update_user_profile(user_id: int, email: str = None, display_name: str = None) -> dict:
+    """Cambia correo (login) y/o nombre visible. No toca la contraseña.
+
+    El correo es el `username`, así que cambiarlo cambia con qué se inicia
+    sesión; las sesiones abiertas siguen vivas porque van por user_id.
+    """
+    updates, params = [], []
+    with _db() as conn:
+        actual = conn.execute(
+            "SELECT id, username, display_name FROM users WHERE id=?", (user_id,)
+        ).fetchone()
+        if not actual:
+            raise ValueError("Usuario no encontrado")
+        if email is not None:
+            email = email.strip().lower()
+            if (not email or "@" not in email or len(email) > 190
+                    or any(c.isspace() for c in email)):
+                raise ValueError("Correo inválido")
+            if email != actual["username"]:
+                dup = conn.execute(
+                    "SELECT id FROM users WHERE username=? AND id<>?", (email, user_id)
+                ).fetchone()
+                if dup:
+                    raise ValueError("Ese correo ya está registrado en otra cuenta")
+                updates.append("username=?")
+                params.append(email)
+        if display_name is not None:
+            display_name = display_name.strip()
+            if not display_name:
+                raise ValueError("El nombre no puede quedar vacío")
+            if len(display_name) > 120:
+                raise ValueError("El nombre es demasiado largo")
+            updates.append("display_name=?")
+            params.append(display_name)
+        if updates:
+            params.append(user_id)
+            conn.execute(f"UPDATE users SET {', '.join(updates)} WHERE id=?", params)
+            conn.commit()
+    return get_user_profile(user_id)
+
+
+def check_password(user_id: int, password: str) -> bool:
+    """Verifica la contraseña de una cuenta SIN abrir sesión."""
+    with _db() as conn:
+        row = conn.execute(
+            "SELECT password_hash FROM users WHERE id=?", (user_id,)
+        ).fetchone()
+    return bool(row and row["password_hash"] and _verify_password(password or "", row["password_hash"]))
+
+
+def change_own_password(user_id: int, current_password: str, new_password: str) -> dict:
+    """Cambio de contraseña con la actual como prueba. Mínimo 8 caracteres."""
+    new_password = new_password or ""
+    if len(new_password) < 8:
+        raise ValueError("La contraseña nueva debe tener al menos 8 caracteres")
+    if new_password == (current_password or ""):
+        raise ValueError("La contraseña nueva debe ser distinta de la actual")
+    with _db() as conn:
+        row = conn.execute(
+            "SELECT username, password_hash FROM users WHERE id=?", (user_id,)
+        ).fetchone()
+        if not row:
+            raise ValueError("Usuario no encontrado")
+        if not row["password_hash"] or not _verify_password(current_password or "", row["password_hash"]):
+            raise ValueError("La contraseña actual no es correcta")
+        conn.execute(
+            "UPDATE users SET password_hash=? WHERE id=?",
+            (_hash_password(new_password), user_id),
+        )
+        conn.commit()
+    return {"username": row["username"]}
+
+
+def delete_other_sessions(user_id: int, keep_token: str) -> int:
+    """Cierra las demás sesiones del usuario (tras cambiar la contraseña)."""
+    with _db() as conn:
+        cur = conn.execute(
+            "DELETE FROM sessions WHERE user_id=? AND token<>?",
+            (user_id, keep_token or ""),
+        )
+        conn.commit()
+        return cur.rowcount
+
+
 def create_user_with_password(current_user: dict, username: str, password: str) -> dict:
     """Solo admin puede crear usuarios."""
     if current_user.get("username") != "admin":

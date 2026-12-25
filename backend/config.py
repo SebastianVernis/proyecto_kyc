@@ -88,7 +88,14 @@ class Config:
         self.padron_db_path: str = _padron_abs
 
         # === Tlaloc ===
+        # Admite varias llaves para rotación. Formato recomendado: todas en
+        # TLALOC_API_KEY separadas por comas (repetir la variable sólo conserva la
+        # última). Si además se define TLALOC_API_KEYS, sus llaves se agregan.
         self.tlaloc_api_key: Optional[str] = _get_optional("TLALOC_API_KEY")
+        _tlaloc_extra = _get_optional("TLALOC_API_KEYS")
+        if _tlaloc_extra:
+            self.tlaloc_api_key = ",".join(
+                p for p in (self.tlaloc_api_key or "", _tlaloc_extra) if p)
 
         # === Singula ===
         self.singula_api_key: Optional[str] = _get_optional("SINGULA_API_KEY")

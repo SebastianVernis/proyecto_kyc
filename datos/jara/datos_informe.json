@@ -1,0 +1,384 @@
+{
+ "n": 2973,
+ "tot": {
+  "lo": 7711000.0,
+  "mid": 8618775.5,
+  "hi": 9526551.0
+ },
+ "anios": {
+  "2020": {
+   "n": 75,
+   "lo": 15500.0,
+   "hi": 23737.0,
+   "mid": 19618.5
+  },
+  "2021": {
+   "n": 75,
+   "lo": 49300.0,
+   "hi": 62542.0,
+   "mid": 55921.0
+  },
+  "2022": {
+   "n": 448,
+   "lo": 2251000.0,
+   "hi": 2751474.0,
+   "mid": 2501237.0
+  },
+  "2023": {
+   "n": 46,
+   "lo": 141800.0,
+   "hi": 175077.0,
+   "mid": 158438.5
+  },
+  "2024": {
+   "n": 618,
+   "lo": 1711300.0,
+   "hi": 2088018.0,
+   "mid": 1899659.0
+  },
+  "2025": {
+   "n": 872,
+   "lo": 2394700.0,
+   "hi": 2980926.0,
+   "mid": 2687813.0
+  },
+  "2026": {
+   "n": 839,
+   "lo": 1147400.0,
+   "hi": 1444777.0,
+   "mid": 1296088.5
+  }
+ },
+ "fev": {
+  "comunicaciondigital@oaxaca.gob.mx": {
+   "n": 2261,
+   "mid": 5675220.5,
+   "desde": "2023-05-25",
+   "hasta": "2026-10-29"
+  },
+  "comunicacion@salomongobernador.mx": {
+   "n": 413,
+   "mid": 2477340.0,
+   "desde": "2022-01-31",
+   "hasta": "2022-05-31"
+  },
+  "SIN ENTIDAD DECLARADA": {
+   "n": 217,
+   "mid": 163971.5,
+   "desde": "2020-08-07",
+   "hasta": "2026-12-10"
+  },
+  "descargooaxaca@gmail.com": {
+   "n": 47,
+   "mid": 278346.5,
+   "desde": "2026-11-06",
+   "hasta": "2026-12-10"
+  },
+  "contacto@salomonjara.mx": {
+   "n": 35,
+   "mid": 23897.0,
+   "desde": "2022-10-10",
+   "hasta": "2022-11-25"
+  }
+ },
+ "byline": [
+  [
+   "Gobierno del Estado de Oaxaca",
+   2259
+  ],
+  [
+   "Salomon Jara - Campaña Estatal Oaxaca 2022",
+   349
+  ],
+  [
+   "Salomón Jara Cruz",
+   111
+  ],
+  [
+   "Noe Jara Espejel",
+   106
+  ],
+  [
+   "SIN FIRMA",
+   67
+  ],
+  [
+   "Salomon Jara Cruz",
+   35
+  ],
+  [
+   "Silverio Espinoza Lopez",
+   34
+  ],
+  [
+   "Alejandra Ariel Gómez Sanchez",
+   10
+  ],
+  [
+   "Gobierno del Estado de... ⋅ Digitally created",
+   2
+  ]
+ ],
+ "temas": [
+  {
+   "tema": "Obra pública e inversión",
+   "n": 578,
+   "mid": 1635337.5
+  },
+  {
+   "tema": "Programas sociales y tarjetas",
+   "n": 301,
+   "mid": 898047.0
+  },
+  {
+   "tema": "Seguridad",
+   "n": 390,
+   "mid": 1403676.5
+  },
+  {
+   "tema": "Informes de gobierno",
+   "n": 238,
+   "mid": 879561.5
+  },
+  {
+   "tema": "Llamado al voto / electoral",
+   "n": 97,
+   "mid": 617935.5
+  },
+  {
+   "tema": "Crítica a la oposición",
+   "n": 68,
+   "mid": 366736.5
+  }
+ ],
+ "vedas": [
+  {
+   "ventana": "Veda y jornada electoral federal 2024",
+   "n": 1,
+   "mid": 3250.0,
+   "piezas": [
+    {
+     "ini": "2024-05-31",
+     "fin": "2024-06-05",
+     "gasto": "MX$3K - MX$3.5K",
+     "texto": "¡Ya se acerca nuestra máxima fiesta! Cada vez estamos más cerca de Julio, Mes de la #Guelaguetza2024, en donde",
+     "byline": "Gobierno del Estado de Oaxaca"
+    }
+   ]
+  },
+  {
+   "ventana": "Veda y jornada elección judicial 2025",
+   "n": 10,
+   "mid": 20797.5,
+   "piezas": [
+    {
+     "ini": "2025-05-06",
+     "fin": "2025-05-29",
+     "gasto": "MX$8K - MX$9K",
+     "texto": "CON MÁS DE DOS MIL OBRAS DE INFRAESTRUCTURA, ESTAMOS HACIENDO LO QUE NUNCA SE HIZO PARA TRANSFORMAR OAXACA En ",
+     "byline": "Gobierno del Estado de Oaxaca"
+    },
+    {
+     "ini": "2025-05-06",
+     "fin": "2025-05-29",
+     "gasto": "MX$8K - MX$9K",
+     "texto": "CON MÁS DE DOS MIL OBRAS DE INFRAESTRUCTURA, ESTAMOS HACIENDO LO QUE NUNCA SE HIZO PARA TRANSFORMAR OAXACA En ",
+     "byline": "Gobierno del Estado de Oaxaca"
+    },
+    {
+     "ini": "2025-05-16",
+     "fin": "2025-05-29",
+     "gasto": "MX$1.5K - MX$2K",
+     "texto": "Quiero informarle al sector ganadero de Oaxaca que seguimos libres del gusano barrenador. Junto al titular de ",
+     "byline": "Gobierno del Estado de Oaxaca"
+    },
+    {
+     "ini": "2025-05-28",
+     "fin": "2025-06-02",
+     "gasto": "MX$900 - MX$999",
+     "texto": "LO QUE NUNCA SE HIZO PARA TRANSFORMAR OAXACA, LO ESTAMOS HACIENDO JUNTOS, CONECTANDO A CHAHUITES CON UNA CARRE",
+     "byline": "Gobierno del Estado de Oaxaca"
+    },
+    {
+     "ini": "2025-05-28",
+     "fin": "2025-05-31",
+     "gasto": "MX$400 - MX$499",
+     "texto": "ESTAMOS HACIENDO LO QUE NUNCA SE HIZO PARA TRANSFORMAR OAXACA, MEJORANDO LA INFRAESTRUCTURA ESCOLAR EN TUTUTEP",
+     "byline": null
+    },
+    {
+     "ini": "2025-05-28",
+     "fin": "2025-05-30",
+     "gasto": "MX$200 - MX$299",
+     "texto": "AMPLIAMOS LA RED DE ENERGÍA ELÉCTRICA EN XAGACÍA, HACIENDO LO QUE NUNCA SE HIZO PARA TRANSFORMAR OAXACA Desde ",
+     "byline": null
+    }
+   ]
+  },
+  {
+   "ventana": "Veda y jornada electoral Oaxaca 2022",
+   "n": 0,
+   "mid": 0,
+   "piezas": []
+  }
+ ],
+ "dups": {
+  "grupos": 392,
+  "anuncios": 1215,
+  "mid": 4873046.5,
+  "top": [
+   {
+    "texto": "es el momento de las y los jóvenes tu voto puede hacer historia súmate al movimiento de la transformación y vota este 5 de junio p",
+    "n": 32,
+    "mid": 134897.5,
+    "ini": "2022-05-17",
+    "fin": "2022-05-31"
+   },
+   {
+    "texto": "vamos a construir un gobierno que respete y proteja la riqueza de nuestras lenguas que lleve bienestar justicia y paz a todas nues",
+    "n": 24,
+    "mid": 66798.0,
+    "ini": "2022-05-17",
+    "fin": "2022-05-31"
+   },
+   {
+    "texto": "la primaveraoaxaqueña está floreciendo en las ocho regiones de oaxaca para dar inicio a una nueva etapa en la historia en la que h",
+    "n": 18,
+    "mid": 70298.5,
+    "ini": "2022-05-18",
+    "fin": "2022-05-31"
+   },
+   {
+    "texto": "me siento muy feliz de que una mujer como claudia sheinbaum haya estado con nosotros no tengo duda de que con el apoyo del pueblo ",
+    "n": 16,
+    "mid": 71848.0,
+    "ini": "2022-05-23",
+    "fin": "2022-05-31"
+   },
+   {
+    "texto": "quieres saber algunas razones para ir a votar la participación de las y los jóvenes será determinante para poner fin a la corrupci",
+    "n": 16,
+    "mid": 38948.0,
+    "ini": "2022-05-18",
+    "fin": "2022-05-31"
+   },
+   {
+    "texto": "nuestro proyecto de transformación debe generar las condiciones necesarias para que las oaxaqueñas puedan ejercer plenamente sus d",
+    "n": 16,
+    "mid": 10393.5,
+    "ini": "2022-05-02",
+    "fin": "2022-05-12"
+   },
+   {
+    "texto": "el cambio verdadero necesita la participación de las mujeres oaxaqueñas y exige que todas puedan ejercer plenamente sus derechos p",
+    "n": 16,
+    "mid": 10893.0,
+    "ini": "2022-04-30",
+    "fin": "2022-05-12"
+   },
+   {
+    "texto": "nuestro compromiso para detener la violencia que sufren las mujeres es auténtico con el gobierno de la transformación se acabará l",
+    "n": 16,
+    "mid": 10093.0,
+    "ini": "2022-05-03",
+    "fin": "2022-05-12"
+   }
+  ]
+ },
+ "sin_etiqueta": {
+  "n": 67,
+  "mid": 88432.0,
+  "por_anio": {
+   "2026": 19,
+   "2024": 3,
+   "2025": 44,
+   "2023": 1
+  }
+ },
+ "gmail": {
+  "n": 47,
+  "mid": 278346.5,
+  "desde": "2026-11-06",
+  "hasta": "2026-12-06"
+ },
+ "pre2022": {
+  "n": 150,
+  "mid": 75539.5,
+  "firmas": [
+   [
+    "Noe Jara Espejel",
+    106
+   ],
+   [
+    "Silverio Espinoza Lopez",
+    34
+   ],
+   [
+    "Alejandra Ariel Gómez Sanchez",
+    10
+   ]
+  ]
+ },
+ "gobierno": {
+  "n": 2375,
+  "mid": 6041999.0,
+  "firmas": [
+   [
+    "Gobierno del Estado de Oaxaca",
+    2259
+   ],
+   [
+    "SIN FIRMA",
+    67
+   ],
+   [
+    "Salomón Jara Cruz",
+    47
+   ],
+   [
+    "Gobierno del Estado de... ⋅ Digitally created",
+    2
+   ]
+  ]
+ },
+ "picos": [
+  [
+   "2022-05-24",
+   69
+  ],
+  [
+   "2024-11-07",
+   60
+  ],
+  [
+   "2025-10-31",
+   42
+  ],
+  [
+   "2022-04-05",
+   28
+  ],
+  [
+   "2022-05-23",
+   28
+  ]
+ ],
+ "prom_dias": 4.82711066263034,
+ "cruce": {
+  "pagina_gobierno": {
+   "n": 3563,
+   "mid": 9600932.5,
+   "desde": "2023-03-11",
+   "hasta": "2026-12-06",
+   "gmail_n": 468,
+   "gmail_mid": 479261.5
+  },
+  "combinado_n": 6536,
+  "combinado_mid": 18219708.0,
+  "textos_compartidos": 222,
+  "ads_gobierno_gemelos": 328,
+  "mid_gobierno_gemelos": 704360.0,
+  "ads_gobernador_gemelos": 235,
+  "mid_gobernador_gemelos": 369554.5
+ }
+}

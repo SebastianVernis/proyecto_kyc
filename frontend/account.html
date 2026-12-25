@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Mi cuenta — Plataforma Encuentra</title>
+<title>Mi cuenta — Argos OSINT</title>
 <link rel="stylesheet" href="/css/global.css">
 <style>
 header {
@@ -78,6 +78,7 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
 <header>
   <h1>Mi cuenta</h1>
   <nav>
+    <a href="/dashboard.html">Dashboard</a>
     <a href="/buscar.html">Búsqueda</a>
     <a href="#" onclick="logout(); return false;">Salir</a>
   </nav>
@@ -85,8 +86,44 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
 
 <main>
   <div class="card">
-    <h2>Información de la cuenta</h2>
+    <h2>Datos de la cuenta</h2>
     <div class="user-info" id="user-info">Cargando…</div>
+    <div id="profile-msg" class="msg"></div>
+    <div class="field">
+      <label for="profile-email">Correo electrónico — es tu usuario de acceso</label>
+      <input type="email" id="profile-email" autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="profile-name">Nombre visible</label>
+      <input type="text" id="profile-name" autocomplete="name">
+    </div>
+    <div class="field" id="email-pass-wrap" style="display:none">
+      <label for="profile-pass">Contraseña actual — necesaria para cambiar el correo</label>
+      <input type="password" id="profile-pass" autocomplete="current-password">
+    </div>
+    <button class="btn btn-primary" id="profile-save" onclick="saveProfile()">Guardar cambios</button>
+  </div>
+
+  <div class="card">
+    <h2>Contraseña</h2>
+    <p class="text-muted text-sm mt-0">
+      Mínimo 8 caracteres. Al cambiarla se cierran las demás sesiones abiertas;
+      esta se mantiene.
+    </p>
+    <div id="pass-msg" class="msg"></div>
+    <div class="field">
+      <label for="pass-current">Contraseña actual</label>
+      <input type="password" id="pass-current" autocomplete="current-password">
+    </div>
+    <div class="field">
+      <label for="pass-new">Nueva contraseña</label>
+      <input type="password" id="pass-new" autocomplete="new-password">
+    </div>
+    <div class="field">
+      <label for="pass-new2">Repite la nueva contraseña</label>
+      <input type="password" id="pass-new2" autocomplete="new-password">
+    </div>
+    <button class="btn btn-primary" onclick="changePassword()">Cambiar contraseña</button>
   </div>
 
   <div class="card">
@@ -136,21 +173,95 @@ function showMsg(elId, type, msg) {
   el.textContent = msg;
 }
 
+let ORIGINAL_EMAIL = "";
+
 async function init() {
-  // auth check
   try {
-    const me = await fetch(`${API_URL}/api/auth/me`, { headers: authHeaders() }).then(r => r.json());
-    if (!me.ok) { location.href = "/login.html"; return; }
-    $("user-info").innerHTML = `
-      <strong>${esc(me.user.username)}</strong>
-      <span class="pill ${me.user.is_admin ? "pill-set" : "pill-global"}">${me.user.is_admin ? "admin" : "usuario"}</span>
-      <span>· display: ${esc(me.user.display_name || me.user.username)}</span>
-    `;
+    const r = await fetch(`${API_URL}/api/account/profile`, { headers: authHeaders() });
+    if (r.status === 401) { location.href = "/login.html"; return; }
+    const d = await r.json();
+    if (!d.ok || !d.user) throw new Error(d.error || "no autenticado");
+    renderProfile(d.user);
   } catch (e) {
     location.href = "/login.html";
     return;
   }
+  $("profile-email").addEventListener("input", () => {
+    const changed = $("profile-email").value.trim().toLowerCase() !== ORIGINAL_EMAIL.toLowerCase();
+    $("email-pass-wrap").style.display = changed ? "block" : "none";
+  });
   await loadMyAvailableKeys();
+}
+
+function renderProfile(u) {
+  ORIGINAL_EMAIL = (u.username || "").toLowerCase();
+  $("profile-email").value = u.email || u.username || "";
+  $("profile-name").value = u.display_name || "";
+  $("email-pass-wrap").style.display = "none";
+  $("user-info").innerHTML = `
+    <strong>${esc(u.username)}</strong>
+    <span class="pill ${u.is_admin ? "pill-set" : "pill-global"}">${u.is_admin ? "admin" : "usuario"}</span>
+    <span>· alta: ${fmtDate(u.created_at)}</span>
+    ${u.is_active ? "" : '<span class="pill pill-global">inactiva</span>'}
+  `;
+}
+
+async function saveProfile() {
+  const email = $("profile-email").value.trim();
+  const name = $("profile-name").value.trim();
+  if (!name) { showMsg("profile-msg", "error", "El nombre no puede quedar vacío."); return; }
+  const body = { display_name: name };
+  const emailChanged = email.toLowerCase() !== ORIGINAL_EMAIL;
+  if (emailChanged) {
+    if (!email.includes("@")) { showMsg("profile-msg", "error", "Correo inválido."); return; }
+    if (!$("profile-pass").value) {
+      showMsg("profile-msg", "error", "Escribe tu contraseña actual para cambiar el correo.");
+      return;
+    }
+    body.email = email;
+    body.current_password = $("profile-pass").value;
+  }
+  $("profile-save").disabled = true;
+  try {
+    const r = await fetch(`${API_URL}/api/account/profile`, {
+      method: "POST", headers: authHeaders(), body: JSON.stringify(body)
+    });
+    const d = await r.json();
+    if (!r.ok || d.error) throw new Error(d.error || "No se pudo guardar");
+    renderProfile(d.user);
+    $("profile-pass").value = "";
+    showMsg("profile-msg", "ok", d.email_changed
+      ? "Correo actualizado. Úsalo para iniciar sesión la próxima vez."
+      : "Datos actualizados.");
+  } catch (e) {
+    showMsg("profile-msg", "error", e.message);
+  } finally {
+    $("profile-save").disabled = false;
+  }
+}
+
+async function changePassword() {
+  const actual = $("pass-current").value;
+  const nueva = $("pass-new").value;
+  const nueva2 = $("pass-new2").value;
+  if (!actual) { showMsg("pass-msg", "error", "Escribe tu contraseña actual."); return; }
+  if (nueva.length < 8) { showMsg("pass-msg", "error", "La nueva debe tener al menos 8 caracteres."); return; }
+  if (nueva !== nueva2) { showMsg("pass-msg", "error", "Las contraseñas nuevas no coinciden."); return; }
+  try {
+    const r = await fetch(`${API_URL}/api/account/password`, {
+      method: "POST", headers: authHeaders(),
+      body: JSON.stringify({ current_password: actual, new_password: nueva })
+    });
+    const d = await r.json();
+    if (!r.ok || d.error) throw new Error(d.error || "No se pudo cambiar");
+    $("pass-current").value = $("pass-new").value = $("pass-new2").value = "";
+    const otras = d.other_sessions_closed || 0;
+    showMsg("pass-msg", "ok", otras
+      ? `Contraseña actualizada. Se cerraron ${otras} sesión(es) en otros dispositivos.`
+      : "Contraseña actualizada.");
+  } catch (e) {
+    showMsg("pass-msg", "error", e.message);
+  }
 }
 
 // Carga SOLO los providers disponibles (key válida + health OK).

@@ -968,7 +968,7 @@ async function loadMap(s) {
   $("map-direccion-label").textContent = direccion || `CP ${cp}`;
   if (_mapInstance) { _mapInstance.remove(); _mapInstance = null; }
   _mapInstance = L.map("map").setView([geo.lat, geo.lon], 16);
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution:'&copy; OSM', maxZoom:19}).addTo(_mapInstance);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>', subdomains:'abcd', maxZoom:19}).addTo(_mapInstance);
   L.marker([geo.lat, geo.lon]).addTo(_mapInstance).bindPopup(`<b>📍 ${esc(direccion)}</b><br><small>CP ${cp}</small>`).openPopup();
   if (geo.boundingbox?.length === 4) try { _mapInstance.fitBounds([[geo.boundingbox[0],geo.boundingbox[2]],[geo.boundingbox[1],geo.boundingbox[3]]],{padding:[20,20]}); } catch(e){}
 }

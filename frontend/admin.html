@@ -69,6 +69,19 @@ a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent2)}
       .tab{flex:0 0 auto;white-space:nowrap;padding:9px 12px}
     }
   
+    /* Modal de edición de usuario */
+    #edit-user-modal{display:none;position:fixed;inset:0;z-index:50;background:rgba(3,6,18,.72);align-items:center;justify-content:center;padding:16px}
+    #edit-user-modal.open{display:flex}
+    .eu-card{width:100%;max-width:420px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+    .eu-card h2{margin:0 0 4px;font-size:16px}
+    .eu-sub{margin:0 0 16px;font-size:12px;color:var(--muted);word-break:break-all}
+    .eu-field{margin-bottom:12px}
+    .eu-field label{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+    .eu-msg{display:none;font-size:12px;padding:8px 10px;border-radius:6px;margin-bottom:12px}
+    .eu-msg.ok{display:block;background:rgba(110,231,183,.15);color:var(--accent2)}
+    .eu-msg.error{display:block;background:rgba(239,68,68,.15);color:var(--error)}
+    .eu-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:6px}
+
 /* --- Argos OSINT Portal Background --- */
 .argos-bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:radial-gradient(ellipse 80% 75% at 50% 50%, #0f1115 0%, #080C20 60%, #05081A 100%)}
 .argos-bg canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -88,6 +101,7 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
         <div class="sidebar-title">Administración</div>
         <a href="/admin.html" class="sidebar-item active"><span>⚙️</span> Panel admin</a>
         <a href="/dashboard.html" class="sidebar-item"><span>📊</span> Dashboard</a>
+        <a href="/account.html" class="sidebar-item"><span>👤</span> Mi cuenta</a>
       </div>
       <div class="mt-auto">
         <a href="#" class="sidebar-item" id="logout-btn"><span>🚪</span> Cerrar sesión</a>
@@ -183,6 +197,30 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
     </main>
   </div>
 
+  <div id="edit-user-modal" aria-hidden="true">
+    <div class="eu-card" role="dialog" aria-modal="true" aria-labelledby="eu-title">
+      <h2 id="eu-title">Editar usuario</h2>
+      <p class="eu-sub" id="eu-user"></p>
+      <div class="eu-field">
+        <label for="eu-email">Correo — es el usuario de acceso</label>
+        <input id="eu-email" type="email" class="form-input" autocomplete="off">
+      </div>
+      <div class="eu-field">
+        <label for="eu-name">Nombre visible</label>
+        <input id="eu-name" type="text" class="form-input" autocomplete="off">
+      </div>
+      <div class="eu-field">
+        <label for="eu-pass">Nueva contraseña (opcional)</label>
+        <input id="eu-pass" type="password" class="form-input" autocomplete="new-password" placeholder="Déjala vacía para no cambiarla">
+      </div>
+      <div id="eu-msg" class="eu-msg"></div>
+      <div class="eu-actions">
+        <button class="btn btn-secondary btn-sm" onclick="closeEditUser()">Cancelar</button>
+        <button class="btn btn-primary btn-sm" id="eu-save" onclick="saveEditUser()">Guardar</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const API=window.location.origin;
     const TOKEN=localStorage.getItem('session_token');
@@ -267,6 +305,7 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
         const r=await fetch(API+'/api/admin/users',{headers:H});
         const d=await r.json();
         const users=Array.isArray(d)?d:(d.users||[]);
+        window.__adminUsers=users;
         document.getElementById('s-users').textContent=users.length;
         const tbody=document.getElementById('users-body');
         if(users.length===0){tbody.innerHTML='<tr><td colspan="7" class="empty">No hay usuarios</td></tr>';}
@@ -279,6 +318,7 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
             <td>${fmtDate(usr.created_at)}</td>
             <td class="actions-cell">
               ${usr.username!==myUser?`
+                <button class="btn btn-ghost btn-sm" onclick="openEditUser('${usr.username}')" title="Editar correo, nombre o contraseña">✎ Editar</button>
                 <button class="btn btn-ghost btn-sm" onclick="toggleAdmin('${usr.username}',${usr.is_admin?0:1})" title="${usr.is_admin?'Quitar admin':'Hacer admin'}">${usr.is_admin?'↓ Admin':'↑ Admin'}</button>
                 ${usr.is_active
                   ?`<button class="btn btn-danger btn-sm" onclick="toggleActive('${usr.username}',false)">Deshabilitar</button>`
@@ -406,6 +446,54 @@ body > *:not(.argos-bg) { position: relative; z-index: 1; }
       await fetch(API+'/api/admin/users',{method:'POST',headers:H,body:JSON.stringify({action:'delete',username})});
       load();
     }
+
+    // --- Edición de cuenta (correo = login, nombre, contraseña) ---
+    let EDIT_USER=null;
+    function openEditUser(username){
+      const usr=(window.__adminUsers||[]).find(u=>u.username===username);
+      EDIT_USER=usr||{username,display_name:''};
+      document.getElementById('eu-user').textContent=EDIT_USER.username;
+      document.getElementById('eu-email').value=EDIT_USER.username||'';
+      document.getElementById('eu-name').value=EDIT_USER.display_name||'';
+      document.getElementById('eu-pass').value='';
+      const msg=document.getElementById('eu-msg');
+      msg.className='eu-msg'; msg.textContent='';
+      document.getElementById('edit-user-modal').classList.add('open');
+      document.getElementById('eu-email').focus();
+    }
+    function closeEditUser(){
+      document.getElementById('edit-user-modal').classList.remove('open');
+      EDIT_USER=null;
+    }
+    async function saveEditUser(){
+      if(!EDIT_USER)return;
+      const email=document.getElementById('eu-email').value.trim().toLowerCase();
+      const name=document.getElementById('eu-name').value.trim();
+      const pass=document.getElementById('eu-pass').value;
+      const msg=document.getElementById('eu-msg');
+      if(!name){msg.className='eu-msg error';msg.textContent='El nombre no puede quedar vacío.';return;}
+      if(!email.includes('@')){msg.className='eu-msg error';msg.textContent='Correo inválido.';return;}
+      if(pass&&pass.length<8){msg.className='eu-msg error';msg.textContent='La contraseña debe tener al menos 8 caracteres.';return;}
+      const btn=document.getElementById('eu-save');
+      btn.disabled=true;
+      try{
+        const body={action:'update_profile',username:EDIT_USER.username,email,display_name:name};
+        if(pass)body.password=pass;
+        const r=await fetch(API+'/api/admin/users',{method:'POST',headers:H,body:JSON.stringify(body)});
+        const d=await r.json().catch(()=>({}));
+        if(!r.ok||d.error)throw new Error(d.error||'No se pudo guardar');
+        closeEditUser();
+        load();
+      }catch(e){
+        msg.className='eu-msg error';msg.textContent=e.message;
+      }finally{btn.disabled=false;}
+    }
+    document.getElementById('edit-user-modal').addEventListener('click',e=>{
+      if(e.target.id==='edit-user-modal')closeEditUser();
+    });
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&EDIT_USER)closeEditUser();
+    });
 
     async function changeSubPlan(userId, plan){
       if(!plan)return;

@@ -50,10 +50,35 @@ _con = None
 
 
 def get_con():
-    """Conexión lazy a perfil_completo.duckdb.
-    Retorna None si el archivo ya está ATTACHed en otra conexión (evita conflicto)."""
-    global _con
-    # Si ya hay una conexión activa, verificar que el archivo no esté bloqueado
+    """Conexión a perfil_completo.duckdb.
+
+    Prioriza SIEMPRE la conexión del servidor (ya ATTACHed como `b_perfil`):
+    abrir una segunda conexión de escritura al mismo archivo en el mismo
+    proceso puede corromper los índices ART secundarios (checkpoint del WAL
+    por un segundo motor — duckdb/duckdb#23788) y dejar toda la base
+    invalidada. Retorna None si no hay conexión usable.
+    """
+    global _con, _server_con
+    # 1) Conexión del servidor viva y con b_perfil → usarla (nunca 2º motor).
+    if _server_con is not None:
+        try:
+            _server_con.execute("SELECT 1 FROM b_perfil.perfil_completo LIMIT 1")
+            return _server_con
+        except Exception:
+            pass  # sin b_perfil o invalidada → seguir
+    # 2) Servidor presente pero aún sin init (o con la conexión invalidada):
+    #    pedirle SU conexión — _init_extended_con se reconstruye sola si
+    #    DuckDB la invalidó con un error fatal.
+    try:
+        from servir import _init_extended_con
+        con_srv = _init_extended_con()
+        if con_srv is not None:
+            con_srv.execute("SELECT 1 FROM b_perfil.perfil_completo LIMIT 1")
+            _server_con = con_srv
+            return con_srv
+    except Exception:
+        pass
+    # 3) Sin servidor (tests/scripts sueltos): conexión directa lazy.
     if _con is not None:
         try:
             _con.execute("SELECT 1 FROM b_perfil.perfil_completo LIMIT 1")

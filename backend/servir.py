@@ -23,6 +23,7 @@ import re
 import socket
 import sys
 import time
+import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs, quote
@@ -37,6 +38,15 @@ import urllib.request
 import urllib.parse
 
 ROOT = Path(__file__).parent.resolve()
+
+# Cuando servir.py corre como __main__ (producción: `python servir.py`),
+# cualquier `from servir import ...` posterior RECARGABA este archivo como
+# un módulo nuevo con globales frescas (`_extended_con = None`), creando un
+# SEGUNDO motor DuckDB sobre los mismos archivos — con WAL pendiente eso
+# corrompe los índices ART secundarios (duckdb/duckdb#23788) y deja la base
+# invalidada. Se alias el nombre al módulo vivo para que todos compartan
+# una sola conexión.
+sys.modules.setdefault("servir", sys.modules[__name__])
 
 # Inicializar auth DB y admin por defecto
 auth.init_db()
@@ -1106,6 +1116,9 @@ class Handler(BaseHTTPRequestHandler):
             self._handle_admin_subscriptions()
             return
         # === provider keys per-usuario (self-service) ===
+        if path == "/api/account/profile":
+            self._handle_account_profile()
+            return
         if path == "/api/account/provider-keys":
             self._handle_account_provider_keys_list()
             return
@@ -1676,6 +1689,10 @@ class Handler(BaseHTTPRequestHandler):
             self._handle_auth_login_password()
         elif url.path == "/api/auth/logout":
             self._handle_auth_logout()
+        elif url.path == "/api/account/profile":
+            self._handle_account_profile_update()
+        elif url.path == "/api/account/password":
+            self._handle_account_password_change()
         elif url.path == "/api/subscribe/status":
             self._handle_subscribe_status()
         elif url.path == "/api/subscribe/confirm":
@@ -8431,6 +8448,25 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 res = auth.set_user_password(username, password)
                 audit_action = "user_reset"
+            elif action == "update_profile":
+                # Correo (login), nombre visible y, opcionalmente, contraseña.
+                with auth._db() as conn:
+                    target = conn.execute(
+                        "SELECT id FROM users WHERE username=?", (username,)
+                    ).fetchone()
+                if not target:
+                    self._json(404, {"error": "usuario no encontrado"})
+                    return
+                res = auth.update_user_profile(
+                    target["id"],
+                    email=body.get("email"),
+                    display_name=body.get("display_name"),
+                )
+                password = body.get("password") or ""
+                if password:
+                    auth.set_user_password(res["username"], password)
+                    res["password_reset"] = True
+                audit_action = "user_update"
             else:
                 self._json(400, {"error": f"acción desconocida: {action}"})
                 return
@@ -8685,6 +8721,101 @@ class Handler(BaseHTTPRequestHandler):
         for provider in ("singula", "apify", "tlaloc"):
             out.append(self._check_provider_for_user(username, provider))
         return out
+
+    def _handle_account_profile(self):
+        """GET /api/account/profile — datos editables de la cuenta actual."""
+        session = self._require_session()
+        if not session:
+            return
+        try:
+            perfil = auth.get_user_profile(session["user_id"])
+        except Exception as e:
+            self._json(500, {"error": str(e)})
+            return
+        if not perfil:
+            self._json(404, {"error": "usuario no encontrado"})
+            return
+        self._json(200, {"ok": True, "user": perfil})
+
+    def _handle_account_profile_update(self):
+        """POST /api/account/profile — cambia correo (login) y/o nombre visible.
+
+        Body: {email?, display_name?, current_password?}. El correo es el
+        `username` de la cuenta, así que cambiarlo exige la contraseña actual.
+        """
+        session = self._require_session()
+        if not session:
+            return
+        body = self._read_json_body()
+        if "_error" in body:
+            self._json(400, {"error": "JSON inválido"})
+            return
+        email = body.get("email")
+        display_name = body.get("display_name")
+        if email is None and display_name is None:
+            self._json(400, {"error": "nada que actualizar"})
+            return
+        email_change = False
+        if email is not None:
+            email = str(email).strip().lower()
+            if (not email or "@" not in email or len(email) > 190
+                    or any(c.isspace() for c in email)):
+                self._json(400, {"error": "Correo inválido"})
+                return
+            email_change = email != (session.get("username") or "").lower()
+        if email_change and not auth.check_password(session["user_id"], body.get("current_password") or ""):
+            self._json(400, {"error": "La contraseña actual no es correcta"})
+            return
+        try:
+            perfil = auth.update_user_profile(
+                session["user_id"], email=email, display_name=display_name
+            )
+        except ValueError as e:
+            self._json(400, {"error": str(e)})
+            return
+        except Exception as e:
+            self._json(500, {"error": str(e)})
+            return
+        self._audit(
+            session=session, action="account_profile_update",
+            endpoint="/api/account/profile", method="POST", status_code=200,
+            duration_ms=0,
+            query_summary={"email_changed": bool(email_change),
+                           "display_name_changed": display_name is not None},
+        )
+        self._json(200, {"ok": True, "user": perfil, "email_changed": bool(email_change)})
+
+    def _handle_account_password_change(self):
+        """POST /api/account/password — cambio con la contraseña actual.
+
+        Cierra las demás sesiones y conserva la que hizo el cambio.
+        """
+        session = self._require_session()
+        if not session:
+            return
+        body = self._read_json_body()
+        if "_error" in body:
+            self._json(400, {"error": "JSON inválido"})
+            return
+        try:
+            auth.change_own_password(
+                session["user_id"],
+                body.get("current_password") or "",
+                body.get("new_password") or "",
+            )
+        except ValueError as e:
+            self._json(400, {"error": str(e)})
+            return
+        except Exception as e:
+            self._json(500, {"error": str(e)})
+            return
+        cerradas = auth.delete_other_sessions(session["user_id"], self._get_session_token())
+        self._audit(
+            session=session, action="account_password_change",
+            endpoint="/api/account/password", method="POST", status_code=200,
+            duration_ms=0, query_summary={"other_sessions_closed": cerradas},
+        )
+        self._json(200, {"ok": True, "other_sessions_closed": cerradas})
 
     def _handle_account_provider_keys_available(self):
         """GET /api/account/provider-keys/available — solo providers que
@@ -11296,9 +11427,40 @@ for _entidad, _aliases in ENTITY_TO_BASES.items():
 TABLE_FOR_BASE = {alias: ext[1] for alias, ext in EXTENDED_DBS.items()}
 
 _extended_con = None  # conexión DuckDB in-memory con ATTACH + vistas api.*
+_extended_con_lock = threading.Lock()
 
 
 def _init_extended_con():
+    """Acceso a la conexión extendida (health-check + lock).
+
+    Un error fatal de DuckDB invalida la conexión ENTERA hasta reiniciar el
+    proceso («database has been invalidated»); antes esa conexión envenenada
+    se seguía sirviendo y TODOS los endpoints de perfil/bases morían hasta un
+    reinicio manual del contenedor. Ahora se detecta con un SELECT 1 y se
+    reconstruye sola. El lock evita que dos requests en frío construyan dos
+    motores a la vez sobre los mismos archivos.
+    """
+    global _extended_con
+    if _extended_con is not None:
+        try:
+            _extended_con.execute("SELECT 1")
+            return _extended_con
+        except Exception:
+            print("[!] conexión DuckDB invalidada por error fatal; se reconstruye", file=sys.stderr)
+    with _extended_con_lock:
+        # Doble chequeo: otro hilo pudo reconstruirla mientras esperábamos.
+        if _extended_con is not None:
+            try:
+                _extended_con.execute("SELECT 1")
+                return _extended_con
+            except Exception:
+                _extended_con = None
+        con = _construir_extended_con()
+        _extended_con = con
+        return con
+
+
+def _construir_extended_con():
     """Crea la conexión in-memory con ATTACH a las bases externas + schema api.*.
 
     Es idempotente: si las ATTACHs fallan, los warnings se imprimen pero el
@@ -11306,8 +11468,6 @@ def _init_extended_con():
     error hasta que se restauren las bases).
     """
     global _extended_con
-    if _extended_con is not None:
-        return _extended_con
     con = duckdb.connect(":memory:")
     con.execute("SET autoinstall_known_extensions=true; SET autoload_known_extensions=true;")
 

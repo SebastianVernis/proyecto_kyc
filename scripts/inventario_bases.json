@@ -5241,5 +5241,44 @@
    }
   ],
   "error": null
+ },
+ "oraculo_chat.db": {
+  "motor": "sqlite",
+  "tamano_mb": 0.1,
+  "tablas": [
+   {
+    "tabla": "conversaciones",
+    "filas": 3,
+    "columnas": [
+     "id",
+     "user_id",
+     "tenant_id",
+     "titulo",
+     "estado_json",
+     "created_at",
+     "updated_at"
+    ]
+   },
+   {
+    "tabla": "mensajes",
+    "filas": 25,
+    "columnas": [
+     "id",
+     "conv_id",
+     "rol",
+     "bloques_json",
+     "created_at"
+    ]
+   },
+   {
+    "tabla": "sqlite_sequence",
+    "filas": 1,
+    "columnas": [
+     "name",
+     "seq"
+    ]
+   }
+  ],
+  "error": null
  }
 }

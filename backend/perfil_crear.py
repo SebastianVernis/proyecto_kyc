@@ -156,16 +156,40 @@ def crear_perfil(
         # Usar con_padron si está disponible, sino con_extended
         padron_con = con_padron if con_padron else con_extended
         rows = padron_con.execute(
-            "SELECT curp, nombre, paterno, materno, fecnac, sexo, calle, ext, int, "
+            "SELECT curp, cve, nombre, paterno, materno, fecnac, sexo, calle, ext, int, "
             "       colonia, cp, e, d, m, s, l, mza, consec, fuente "
             "FROM padron WHERE curp = ? LIMIT 1",
             [curp]
         ).fetchall()
 
-        if rows:
+        if not rows:
+            # Fallback: el padrón tiene filas sin CURP (sólo clave de elector en
+            # `cve`). Una persona real puede estar ahí: se busca por la clave
+            # de elector, que es el identificador de 18 chars que el INE
+            # entrega aunque el padrón no traiga CURP. Sin este fallback, un
+            # familiar con registro en el padrón pero sin CURP resulta
+            # "no encontrado" y su expediente nunca se puede crear.
+            try:
+                rows = padron_con.execute(
+                    "SELECT curp, cve, nombre, paterno, materno, fecnac, sexo, calle, "
+                    "       ext, int, colonia, cp, e, d, m, s, l, mza, consec, fuente "
+                    "FROM padron WHERE cve = ? LIMIT 1",
+                    [curp]
+                ).fetchall()
+            except Exception:
+                rows = []
+            if rows:
+                cols = [d[0] for d in padron_con.description]
+                datos_padron = dict(zip(cols, rows[0]))
+                # La clave de elector no es CURP: se marca para que el
+                # consumidor sepa qué identificador se usó.
+                datos_padron["_curp_del_padron"] = datos_padron.get("curp") or ""
+                datos_padron["_id_del_padron"] = "clave_elector"
+        elif not datos_padron:
             cols = [d[0] for d in padron_con.description]
             datos_padron = dict(zip(cols, rows[0]))
-        else:
+
+        if not datos_padron:
             result["errores"].append("CURP no encontrado en padrón")
             result["estado"] = "error"
             return result
@@ -201,9 +225,18 @@ def crear_perfil(
             "distrito": datos_padron.get("d", ""),
             "municipio": datos_padron.get("m", ""),
             "seccion": datos_padron.get("s", ""),
-            "clave_elector": datos_padron.get("curp", ""),
+            "clave_elector": datos_padron.get("cve") or datos_padron.get("curp", ""),
             "folio": datos_padron.get("fuente", ""),
         }
+        # Si el padrón no traía CURP (se localizó por clave de elector), se
+        # deja constancia: el identificador del perfil NO es una CURP.
+        if datos_padron.get("_id_del_padron") == "clave_elector":
+            padron_json["curp_del_padron"] = datos_padron.get("_curp_del_padron", "")
+            padron_json["identificador_en_padron"] = "clave_elector"
+            padron_json["advertencia"] = (
+                "El padrón no registra CURP para esta persona: se localizó por "
+                "clave de elector. La CURP del expediente proviene de otra fuente."
+            )
         ok = insertar_padron(con_perfil, curp, padron_json)
         result["pasos"].append({
             "paso": "insert_padron_db",

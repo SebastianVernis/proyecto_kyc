@@ -1,0 +1,769 @@
+{
+ "n_anuncios": 2973,
+ "gasto_min": 7711000.0,
+ "gasto_max": 9526551.0,
+ "gasto_mid": 8618775.5,
+ "por_anio": {
+  "2020": {
+   "n": 75,
+   "min": 15500.0,
+   "max": 23737.0,
+   "mid": 19618.5
+  },
+  "2021": {
+   "n": 75,
+   "min": 49300.0,
+   "max": 62542.0,
+   "mid": 55921.0
+  },
+  "2022": {
+   "n": 448,
+   "min": 2251000.0,
+   "max": 2751474.0,
+   "mid": 2501237.0
+  },
+  "2023": {
+   "n": 46,
+   "min": 141800.0,
+   "max": 175077.0,
+   "mid": 158438.5
+  },
+  "2024": {
+   "n": 618,
+   "min": 1711300.0,
+   "max": 2088018.0,
+   "mid": 1899659.0
+  },
+  "2025": {
+   "n": 872,
+   "min": 2394700.0,
+   "max": 2980926.0,
+   "mid": 2687813.0
+  },
+  "2026": {
+   "n": 839,
+   "min": 1147400.0,
+   "max": 1444777.0,
+   "mid": 1296088.5
+  }
+ },
+ "por_mes": {
+  "2020-08": {
+   "n": 17,
+   "mid": 3143.0,
+   "min": 2300.0,
+   "max": 3986.0
+  },
+  "2020-09": {
+   "n": 27,
+   "mid": 5238.5,
+   "min": 3900.0,
+   "max": 6577.0
+  },
+  "2020-10": {
+   "n": 20,
+   "mid": 4891.0,
+   "min": 3900.0,
+   "max": 5882.0
+  },
+  "2020-11": {
+   "n": 2,
+   "mid": 399.0,
+   "min": 300.0,
+   "max": 498.0
+  },
+  "2020-12": {
+   "n": 9,
+   "mid": 5947.0,
+   "min": 5100.0,
+   "max": 6794.0
+  },
+  "2021-01": {
+   "n": 6,
+   "mid": 2997.0,
+   "min": 2700.0,
+   "max": 3294.0
+  },
+  "2021-02": {
+   "n": 3,
+   "mid": 1648.5,
+   "min": 1500.0,
+   "max": 1797.0
+  },
+  "2021-03": {
+   "n": 15,
+   "mid": 5142.5,
+   "min": 4400.0,
+   "max": 5885.0
+  },
+  "2021-04": {
+   "n": 15,
+   "mid": 6643.0,
+   "min": 5700.0,
+   "max": 7586.0
+  },
+  "2021-05": {
+   "n": 2,
+   "mid": 899.0,
+   "min": 800.0,
+   "max": 998.0
+  },
+  "2021-08": {
+   "n": 7,
+   "mid": 2646.5,
+   "min": 2300.0,
+   "max": 2993.0
+  },
+  "2021-09": {
+   "n": 3,
+   "mid": 1648.5,
+   "min": 1500.0,
+   "max": 1797.0
+  },
+  "2021-10": {
+   "n": 22,
+   "mid": 28746.0,
+   "min": 25400.0,
+   "max": 32092.0
+  },
+  "2021-11": {
+   "n": 2,
+   "mid": 5550.0,
+   "min": 5000.0,
+   "max": 6100.0
+  },
+  "2022-01": {
+   "n": 4,
+   "mid": 75399.5,
+   "min": 70300.0,
+   "max": 80499.0
+  },
+  "2022-02": {
+   "n": 60,
+   "mid": 487446.5,
+   "min": 428100.0,
+   "max": 546793.0
+  },
+  "2022-04": {
+   "n": 83,
+   "mid": 588787.0,
+   "min": 527700.0,
+   "max": 649874.0
+  },
+  "2022-05": {
+   "n": 266,
+   "mid": 1325707.0,
+   "min": 1204600.0,
+   "max": 1446814.0
+  },
+  "2022-10": {
+   "n": 35,
+   "mid": 23897.0,
+   "min": 20300.0,
+   "max": 27494.0
+  },
+  "2023-05": {
+   "n": 1,
+   "mid": 7500.0,
+   "min": 7000.0,
+   "max": 8000.0
+  },
+  "2023-07": {
+   "n": 1,
+   "mid": 249.5,
+   "min": 200.0,
+   "max": 299.0
+  },
+  "2023-09": {
+   "n": 10,
+   "mid": 46200.0,
+   "min": 41500.0,
+   "max": 50900.0
+  },
+  "2023-10": {
+   "n": 4,
+   "mid": 50449.5,
+   "min": 44900.0,
+   "max": 55999.0
+  },
+  "2023-11": {
+   "n": 29,
+   "mid": 41539.5,
+   "min": 38200.0,
+   "max": 44879.0
+  },
+  "2023-12": {
+   "n": 1,
+   "mid": 12500.0,
+   "min": 10000.0,
+   "max": 15000.0
+  },
+  "2024-01": {
+   "n": 5,
+   "mid": 64699.5,
+   "min": 58900.0,
+   "max": 70499.0
+  },
+  "2024-02": {
+   "n": 37,
+   "mid": 228346.5,
+   "min": 209700.0,
+   "max": 246993.0
+  },
+  "2024-03": {
+   "n": 12,
+   "mid": 46800.0,
+   "min": 42500.0,
+   "max": 51100.0
+  },
+  "2024-05": {
+   "n": 2,
+   "mid": 6000.0,
+   "min": 5500.0,
+   "max": 6500.0
+  },
+  "2024-06": {
+   "n": 35,
+   "mid": 66847.0,
+   "min": 60400.0,
+   "max": 73294.0
+  },
+  "2024-07": {
+   "n": 27,
+   "mid": 112396.0,
+   "min": 103300.0,
+   "max": 121492.0
+  },
+  "2024-08": {
+   "n": 64,
+   "mid": 293139.0,
+   "min": 263600.0,
+   "max": 322678.0
+  },
+  "2024-09": {
+   "n": 88,
+   "mid": 256736.0,
+   "min": 233000.0,
+   "max": 280472.0
+  },
+  "2024-10": {
+   "n": 103,
+   "mid": 158634.5,
+   "min": 137900.0,
+   "max": 179369.0
+  },
+  "2024-11": {
+   "n": 207,
+   "mid": 599317.0,
+   "min": 536900.0,
+   "max": 661734.0
+  },
+  "2024-12": {
+   "n": 38,
+   "mid": 66743.5,
+   "min": 59600.0,
+   "max": 73887.0
+  },
+  "2025-01": {
+   "n": 96,
+   "mid": 229234.5,
+   "min": 207600.0,
+   "max": 250869.0
+  },
+  "2025-02": {
+   "n": 53,
+   "mid": 119991.0,
+   "min": 108300.0,
+   "max": 131682.0
+  },
+  "2025-03": {
+   "n": 70,
+   "mid": 94085.5,
+   "min": 83200.0,
+   "max": 104971.0
+  },
+  "2025-04": {
+   "n": 77,
+   "mid": 132074.5,
+   "min": 115900.0,
+   "max": 148249.0
+  },
+  "2025-05": {
+   "n": 51,
+   "mid": 163643.0,
+   "min": 140300.0,
+   "max": 186986.0
+  },
+  "2025-06": {
+   "n": 65,
+   "mid": 85981.0,
+   "min": 77200.0,
+   "max": 94762.0
+  },
+  "2025-07": {
+   "n": 35,
+   "mid": 35590.5,
+   "min": 31400.0,
+   "max": 39781.0
+  },
+  "2025-08": {
+   "n": 77,
+   "mid": 109088.5,
+   "min": 95600.0,
+   "max": 122577.0
+  },
+  "2025-09": {
+   "n": 60,
+   "mid": 138994.0,
+   "min": 123800.0,
+   "max": 154188.0
+  },
+  "2025-10": {
+   "n": 117,
+   "mid": 530887.5,
+   "min": 475800.0,
+   "max": 585975.0
+  },
+  "2025-11": {
+   "n": 76,
+   "mid": 583597.0,
+   "min": 521000.0,
+   "max": 646194.0
+  },
+  "2025-12": {
+   "n": 95,
+   "mid": 464646.0,
+   "min": 414600.0,
+   "max": 514692.0
+  },
+  "2026-01": {
+   "n": 6,
+   "mid": 13500.0,
+   "min": 12000.0,
+   "max": 15000.0
+  },
+  "2026-02": {
+   "n": 46,
+   "mid": 48637.5,
+   "min": 42900.0,
+   "max": 54375.0
+  },
+  "2026-03": {
+   "n": 103,
+   "mid": 138667.5,
+   "min": 123700.0,
+   "max": 153635.0
+  },
+  "2026-04": {
+   "n": 150,
+   "mid": 139049.5,
+   "min": 123500.0,
+   "max": 154599.0
+  },
+  "2026-05": {
+   "n": 105,
+   "mid": 115918.5,
+   "min": 100600.0,
+   "max": 131237.0
+  },
+  "2026-06": {
+   "n": 107,
+   "mid": 107866.0,
+   "min": 94700.0,
+   "max": 121032.0
+  },
+  "2026-07": {
+   "n": 113,
+   "mid": 132071.0,
+   "min": 115600.0,
+   "max": 148542.0
+  },
+  "2026-08": {
+   "n": 96,
+   "mid": 185541.5,
+   "min": 164400.0,
+   "max": 206683.0
+  },
+  "2026-09": {
+   "n": 29,
+   "mid": 41344.0,
+   "min": 36500.0,
+   "max": 46188.0
+  },
+  "2026-10": {
+   "n": 20,
+   "mid": 29698.0,
+   "min": 25700.0,
+   "max": 33696.0
+  },
+  "2026-11": {
+   "n": 28,
+   "mid": 74095.5,
+   "min": 66400.0,
+   "max": 81791.0
+  },
+  "2026-12": {
+   "n": 36,
+   "mid": 269699.5,
+   "min": 241400.0,
+   "max": 297999.0
+  }
+ },
+ "veda": [
+  {
+   "ventana": "Campaña y veda electoral Oaxaca 2022 (campaña 3 abr–1 jun; veda 2–5 jun; jornada 5 jun 2022)",
+   "n": 349,
+   "gasto_mid": 1914494.0,
+   "gasto_min": 1732300.0,
+   "gasto_max": 2096688.0,
+   "muestra": [
+    {
+     "inicio": "2022-05-22",
+     "fin": "2022-05-27",
+     "gasto": "MX$90K - MX$100K",
+     "texto": "Juntas y juntos podemos hacer realidad el sueño de acabar con los malos gobiernos, que son"
+    },
+    {
+     "inicio": "2022-05-22",
+     "fin": "2022-05-26",
+     "gasto": "MX$150K - MX$175K",
+     "texto": "Juntas y juntos podemos hacer realidad el sueño de acabar con los malos gobiernos, que son"
+    },
+    {
+     "inicio": "2022-05-25",
+     "fin": "2022-05-27",
+     "gasto": "MX$80K - MX$90K",
+     "texto": "Es el momento de las y los jóvenes, tu voto puede hacer historia. ¡Súmate al movimiento de"
+    }
+   ]
+  },
+  {
+   "ventana": "Campaña y veda electoral federal 2024 (campaña 1 mar–29 may; veda 30 may–2 jun; jornada 2 jun 2024)",
+   "n": 17,
+   "gasto_mid": 66300.0,
+   "gasto_min": 60500.0,
+   "gasto_max": 72100.0,
+   "muestra": [
+    {
+     "inicio": "2024-05-31",
+     "fin": "2024-06-05",
+     "gasto": "MX$3K - MX$3.5K",
+     "texto": "¡Ya se acerca nuestra máxima fiesta! Cada vez estamos más cerca de Julio, Mes de la #Guela"
+    },
+    {
+     "inicio": "2024-03-20",
+     "fin": "2024-03-31",
+     "gasto": "MX$7K - MX$8K",
+     "texto": "Disfrutemos la autopista a la Costa con responsabilidad. Conduce libre de alcohol y #Viaja"
+    },
+    {
+     "inicio": "2024-03-11",
+     "fin": "2024-03-14",
+     "gasto": "MX$5K - MX$6K",
+     "texto": "¡Esto es violencia patrimonial! Porque la violencia contra las mujeres es un asunto de tod"
+    }
+   ]
+  }
+ ],
+ "duplicados": {
+  "grupos": 392,
+  "anuncios_en_grupos": 1215,
+  "gasto_mid": 4873046.5,
+  "top": [
+   {
+    "texto": "es el momento de las y los jóvenes tu voto puede hacer historia súmate al movimiento de la transformación y vota este 5 ",
+    "n": 32,
+    "gasto_mid": 134897.5
+   },
+   {
+    "texto": "vamos a construir un gobierno que respete y proteja la riqueza de nuestras lenguas que lleve bienestar justicia y paz a ",
+    "n": 24,
+    "gasto_mid": 66798.0
+   },
+   {
+    "texto": "la primaveraoaxaqueña está floreciendo en las ocho regiones de oaxaca para dar inicio a una nueva etapa en la historia e",
+    "n": 18,
+    "gasto_mid": 70298.5
+   },
+   {
+    "texto": "me siento muy feliz de que una mujer como claudia sheinbaum haya estado con nosotros no tengo duda de que con el apoyo d",
+    "n": 16,
+    "gasto_mid": 71848.0
+   },
+   {
+    "texto": "quieres saber algunas razones para ir a votar la participación de las y los jóvenes será determinante para poner fin a l",
+    "n": 16,
+    "gasto_mid": 38948.0
+   },
+   {
+    "texto": "nuestro proyecto de transformación debe generar las condiciones necesarias para que las oaxaqueñas puedan ejercer plenam",
+    "n": 16,
+    "gasto_mid": 10393.5
+   },
+   {
+    "texto": "el cambio verdadero necesita la participación de las mujeres oaxaqueñas y exige que todas puedan ejercer plenamente sus ",
+    "n": 16,
+    "gasto_mid": 10893.0
+   },
+   {
+    "texto": "nuestro compromiso para detener la violencia que sufren las mujeres es auténtico con el gobierno de la transformación se",
+    "n": 16,
+    "gasto_mid": 10093.0
+   },
+   {
+    "texto": "la política por la igualdad entre mujeres y hombres será transversal y se impulsará desde todas las dependencias de nues",
+    "n": 16,
+    "gasto_mid": 8393.0
+   },
+   {
+    "texto": "la transformación que ya se vive en el país está por llegar a oaxaca sólo falta salir a votar con determinación hagamos ",
+    "n": 15,
+    "gasto_mid": 29048.0
+   }
+  ]
+ },
+ "sin_disclaimer": 67,
+ "gasto_sin_disclaimer": 88432.0,
+ "formatos": [
+  [
+   "VIDEO",
+   2145
+  ],
+  [
+   "MULTI_IMAGES",
+   540
+  ],
+  [
+   "IMAGE",
+   269
+  ],
+  [
+   "CAROUSEL",
+   17
+  ],
+  [
+   "DCO",
+   1
+  ],
+  [
+   "EVENT",
+   1
+  ]
+ ],
+ "plataformas": [
+  [
+   "FACEBOOK+INSTAGRAM",
+   1662
+  ],
+  [
+   "FACEBOOK",
+   598
+  ],
+  [
+   "FACEBOOK+INSTAGRAM+THREADS",
+   351
+  ],
+  [
+   "INSTAGRAM",
+   308
+  ],
+  [
+   "AUDIENCE_NETWORK+FACEBOOK+INSTAGRAM+MESSENGER",
+   39
+  ],
+  [
+   "AUDIENCE_NETWORK+FACEBOOK+INSTAGRAM",
+   13
+  ],
+  [
+   "INSTAGRAM+THREADS",
+   1
+  ],
+  [
+   "FACEBOOK+MESSENGER",
+   1
+  ]
+ ],
+ "disclaimer": [
+  [
+   "PAID_FOR_BY",
+   2906
+  ],
+  [
+   "SIN ETIQUETA",
+   67
+  ]
+ ],
+ "con_link": 132,
+ "top_gasto": [
+  {
+   "inicio": "2022-05-22",
+   "fin": "2022-05-26",
+   "gasto": "MX$150K - MX$175K",
+   "imp": ">1M",
+   "texto": "Juntas y juntos podemos hacer realidad el sueño de acabar con los malos gobiernos, que son responsables de la "
+  },
+  {
+   "inicio": "2022-05-22",
+   "fin": "2022-05-27",
+   "gasto": "MX$90K - MX$100K",
+   "imp": ">1M",
+   "texto": "Juntas y juntos podemos hacer realidad el sueño de acabar con los malos gobiernos, que son responsables de la "
+  },
+  {
+   "inicio": "2022-05-25",
+   "fin": "2022-05-27",
+   "gasto": "MX$80K - MX$90K",
+   "imp": ">1M",
+   "texto": "Es el momento de las y los jóvenes, tu voto puede hacer historia. ¡Súmate al movimiento de la transformación y"
+  },
+  {
+   "inicio": "2025-10-31",
+   "fin": "2025-11-17",
+   "gasto": "MX$70K - MX$80K",
+   "imp": ">1M",
+   "texto": "SEGUIMOS TRANSFORMANDO OAXACA Y HOY SOMOS EL QUINTO ESTADO MÁS SEGURO\n\nGracias al trabajo continuo y a nuestra"
+  },
+  {
+   "inicio": "2022-05-20",
+   "fin": "2022-05-27",
+   "gasto": "MX$70K - MX$80K",
+   "imp": ">1M",
+   "texto": "La #PrimaveraOaxaqueña florecerá con la conquista de los derechos de las mujeres. Este 5 de junio tomemos la m"
+  },
+  {
+   "inicio": "2024-08-14",
+   "fin": "2024-08-26",
+   "gasto": "MX$60K - MX$70K",
+   "imp": ">1M",
+   "texto": "La #TarjetaMargaritaMaza cambió la vida de Génesis, de San Juan Bautista Tuxtepec. Representa un gran apoyo pa"
+  },
+  {
+   "inicio": "2025-11-17",
+   "fin": "2025-12-06",
+   "gasto": "MX$60K - MX$70K",
+   "imp": ">1M",
+   "texto": "Con la inauguración del Centro de Control, Comando, Comunicación, Coordinación e Inteligencia, @c5i_oaxaca, cu"
+  },
+  {
+   "inicio": "2024-08-05",
+   "fin": "2024-08-24",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "En la #PrimaveraOaxaqueña, invertimos 4 mil 940 mdp para la construcción de obras que transforman las ocho reg"
+  },
+  {
+   "inicio": "2025-10-31",
+   "fin": "2025-11-17",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "SEGUIMOS TRANSFORMANDO OAXACA Y HOY SOMOS EL QUINTO ESTADO MÁS SEGURO\n\nGracias al trabajo continuo y a nuestra"
+  },
+  {
+   "inicio": "2024-09-10",
+   "fin": "2024-10-04",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "Con una inversión sin precedentes, #ElIstmoRenace con el Corredor Interoceánico. La #PrimaveraOaxaqueña y el G"
+  },
+  {
+   "inicio": "2022-04-05",
+   "fin": "2022-04-30",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "Soy un hombre orgullosamente oaxaqueño; tengo más de 30 años trabajando al lado de “ya sabes quién” para impul"
+  },
+  {
+   "inicio": "2024-02-08",
+   "fin": "2024-02-29",
+   "gasto": "MX$45K - MX$50K",
+   "imp": ">1M",
+   "texto": "En la #PrimaveraOaxaqueña, las y los jóvenes son una prioridad, por eso, creamos el programa #MiPrimeraChamba "
+  },
+  {
+   "inicio": "2024-02-08",
+   "fin": "2024-02-29",
+   "gasto": "MX$45K - MX$50K",
+   "imp": ">1M",
+   "texto": "En la #PrimaveraOaxaqueña tenemos el compromiso de apoyar y contribuir al desarrollo de las juventudes. Con el"
+  },
+  {
+   "inicio": "2022-04-10",
+   "fin": "2022-04-20",
+   "gasto": "MX$45K - MX$50K",
+   "imp": "900K - 1M",
+   "texto": "Fue muy divertido resolver este reto junto con Irma Bolaños, mi esposa. Además, nos permite mostrar un pedacit"
+  },
+  {
+   "inicio": "2022-05-16",
+   "fin": "2022-05-21",
+   "gasto": "MX$45K - MX$50K",
+   "imp": "700K - 800K",
+   "texto": "Juntas y juntos podemos hacer realidad el sueño de acabar con los malos gobiernos, que son responsables de la "
+  }
+ ],
+ "top_impresiones": [
+  {
+   "inicio": "2025-01-15",
+   "gasto": "MX$40K - MX$45K",
+   "imp": ">1M",
+   "texto": "TRABAJANDO COMO NUNCA, INICIAMOS EL MEGA PLAN DE BACHEO Y REENCARPETAMIENTO TACH"
+  },
+  {
+   "inicio": "2024-07-09",
+   "gasto": "MX$35K - MX$40K",
+   "imp": ">1M",
+   "texto": "A un año y medio del inicio de nuestro Gobierno, seguimos dando resultados. Hoy,"
+  },
+  {
+   "inicio": "2025-01-06",
+   "gasto": "MX$25K - MX$30K",
+   "imp": ">1M",
+   "texto": "TRABAJANDO COMO NUNCA, HOY ANUNCIAMOS EL MEGA PLAN DE BACHEO Y REENCARPETAMIENTO"
+  },
+  {
+   "inicio": "2024-09-11",
+   "gasto": "MX$25K - MX$30K",
+   "imp": ">1M",
+   "texto": "Con una inversión sin precedentes, #ElIstmoRenace con el Corredor Interoceánico."
+  },
+  {
+   "inicio": "2024-08-05",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "En la #PrimaveraOaxaqueña, invertimos 4 mil 940 mdp para la construcción de obra"
+  },
+  {
+   "inicio": "2025-10-31",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "SEGUIMOS TRANSFORMANDO OAXACA Y HOY SOMOS EL QUINTO ESTADO MÁS SEGURO\n\nGracias a"
+  },
+  {
+   "inicio": "2024-07-09",
+   "gasto": "MX$30K - MX$35K",
+   "imp": ">1M",
+   "texto": "A un año y medio del inicio de nuestro Gobierno, seguimos dando resultados. Hoy,"
+  },
+  {
+   "inicio": "2025-10-31",
+   "gasto": "MX$70K - MX$80K",
+   "imp": ">1M",
+   "texto": "SEGUIMOS TRANSFORMANDO OAXACA Y HOY SOMOS EL QUINTO ESTADO MÁS SEGURO\n\nGracias a"
+  },
+  {
+   "inicio": "2024-08-14",
+   "gasto": "MX$60K - MX$70K",
+   "imp": ">1M",
+   "texto": "La #TarjetaMargaritaMaza cambió la vida de Génesis, de San Juan Bautista Tuxtepe"
+  },
+  {
+   "inicio": "2024-09-10",
+   "gasto": "MX$50K - MX$60K",
+   "imp": ">1M",
+   "texto": "Con una inversión sin precedentes, #ElIstmoRenace con el Corredor Interoceánico."
+  }
+ ],
+ "duracion_prom": 4.820047090480996,
+ "gasto_por_anuncio_mid": 2899.016313488059
+}

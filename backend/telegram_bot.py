@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bot de Telegram para Cuarto de Paz Search.
+Bot de Telegram para Argos OSINT.
 Consulta el padrón INE vía la API local (http://127.0.0.1:8765).
 
 Comandos:
@@ -63,20 +63,29 @@ SESSION_TOKEN: Optional[str] = None
 
 
 async def get_session_token() -> str:
-    """Obtiene un token de sesión válido contra la API."""
+    """Obtiene un token de sesión válido contra la API.
+
+    2026-10-13: las credenciales del usuario de servicio salen del entorno
+    (TG_API_USER / TG_API_PASS). Antes venían escritas aquí, con una contraseña de
+    administrador en claro, y este archivo estaba publicado en un repositorio
+    público: cualquiera podía leerla y entrar como administrador. Si no hay
+    credenciales configuradas, el bot NO intenta iniciar sesión.
+    """
     global SESSION_TOKEN
-    # Intentar login con password (admin / admin123 por defecto)
-    try:
-        r = await http.post(
-            f"{API_BASE}/api/auth/login/password",
-            json={"username": "admin", "password": "admin123"},
-        )
-        if r.status_code == 200:
-            data = r.json()
-            SESSION_TOKEN = data.get("token", "")
-            return SESSION_TOKEN
-    except Exception:
-        pass
+    usuario = os.getenv("TG_API_USER", "").strip()
+    clave = os.getenv("TG_API_PASS", "").strip()
+    if usuario and clave:
+        try:
+            r = await http.post(
+                f"{API_BASE}/api/auth/login/password",
+                json={"username": usuario, "password": clave},
+            )
+            if r.status_code == 200:
+                data = r.json()
+                SESSION_TOKEN = data.get("token", "")
+                return SESSION_TOKEN
+        except Exception:
+            pass
 
     # Fallback: intentar con token existente
     if SESSION_TOKEN:
@@ -135,7 +144,7 @@ def whitelist_only(func):
 async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Mensaje de bienvenida."""
     await update.message.reply_text(
-        "🔍 *Cuarto de Paz Search — Bot*\n\n"
+        "🔍 *Argos OSINT — Bot*\n\n"
         "Consulta el padrón INE desde Telegram.\n\n"
         "*Comandos:*\n"
         "`/curp XXXX` — Datos completos de un CURP\n"

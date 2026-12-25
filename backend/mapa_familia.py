@@ -546,7 +546,7 @@ def descargar_tiles(tiles: set, cache_dir: Path, *, progress=None,
 
     for i, (z, x, y) in enumerate(pendientes, 1):
         dest = cache_dir / f"{z}_{x}_{y}.png"
-        url = f"https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+        url = f"https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         for intento in range(reintentos + 1):
             try:
                 req = urllib.request.Request(
@@ -709,7 +709,7 @@ const TILES = @@TILES@@;
 const COLOR = @@COLOR@@;
 const LABEL = @@LABEL@@;
 const RADIO = @@RADIO@@;
-const ONLINE = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+const ONLINE = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
 
 /* La clave del mosaico usa guiones bajos ("14_3654_7299"), igual que el
    nombre del archivo. Con "/" nunca coincidiría y el mapa saldría vacío
