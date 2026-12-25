@@ -1,10 +1,11 @@
 # AGENTS.md — Proyecto KYC consolidado
 
 Plataforma KYC / OSINT para personas físicas en México. Backend Python +
-frontend estático + 29 bases de datos federadas + motor LLM (Oráculo).
-Integra Padrón INE con 28 bases extendidas (ATT, Telcel ×4, REPUVE,
+frontend estático + 32 bases de datos federadas + motor LLM (Oráculo).
+Integra Padrón INE con 31 bases extendidas (ATT, Telcel ×4, REPUVE,
 IMSS Asegurados, IMSS Segmentación, Empleadores, CFE, FOTOSMX, ISSSTE,
-7 bancos, Docentes, COVID23, Hospital Ángeles) y proveedores externos
+7 bancos, Docentes, COVID23, Hospital Ángeles, INFONAVIT, Control
+Vehicular, Visa) y proveedores externos
 (Tlaloc/RENAPO, Singula, CheckID, Apify, Moffin, Kiban, Buró, Círculo,
 Gemini, Ollama Cloud).
 
@@ -26,7 +27,9 @@ $VENV -m unittest discover -s tests -v
 docker compose build backend && docker compose up -d backend
 ```
 
-Login por defecto: `admin / admin123` (Bearer token).
+Login: usuario `admin` con la contraseña del entorno (`KYC_ADMIN_PW`). `auth.py`
+crea `admin / admin123` sólo si no existe ningún admin en `bases/auth.db` — es
+la contraseña de un arranque en limpio, no la del sistema en operación.
 El backend corre dentro del contenedor `kyc-backend` (Python 3.13, imagen
 `proyecto_kyc-backend`): los cambios en `backend/` requieren reconstruir la
 imagen. Ver `DEPLOY.md`.
@@ -172,7 +175,7 @@ proyecto_kyc/
 │   ├── m.html                     # mobile
 │   ├── css/ js/ static/  assets/
 │
-├── bases/                         # 29 DuckDB + 5 infra (~38 GB)
+├── bases/                         # 32 DuckDB attacheadas + espejos e infra (~44 GB)
 │   ├── padron.duckdb              # 88.4M filas, 6.2 GB (TABLA MAESTRA)
 │   ├── att.duckdb                 # 1M filas (AT&T)
 │   ├── empleadores.duckdb         # 162k empresas
@@ -248,10 +251,10 @@ proyecto_kyc/
 ## 4. Inicialización de bases externas
 
 `servir.py::_init_extended_con()` (línea 9952) abre una conexión DuckDB
-in-memory y hace ATTACH READ_ONLY a las 29 bases externas. Después crea
+in-memory y hace ATTACH READ_ONLY a las 32 bases externas. Después crea
 las vistas en el schema `api.*`.
 
-### EXTENDED_DBS — 29 aliases (servir.py:9854-9898)
+### EXTENDED_DBS — 32 aliases (servir.py:11334-11396)
 
 | Alias | Archivo | Tabla |
 |-------|---------|-------|
@@ -284,6 +287,9 @@ las vistas en el schema `api.*`.
 | `b_docentes` | docentes_v1.duckdb | main.personas |
 | `b_covid23` | covid_v1.duckdb | main.personas |
 | `b_hospital_ang` | hospital_angeles_v1.duckdb | main.personas |
+| `b_infonavit` | infonavit.duckdb | main.infonavit |
+| `b_control_vehicular` | control-vehicular.duckdb | main.control |
+| `b_visa` | visa.duckdb | main.visa |
 
 **Nota:** santander_4 excluido — verificado 100% duplicado de hsbc_1.
 
@@ -311,6 +317,9 @@ Permite que `/api/v1/sujeto/validar/<entidad>` unifique consultas:
 | docentes | b_docentes |
 | covid23 | b_covid23 |
 | hospital-angeles | b_hospital_ang |
+| infonavit | b_infonavit |
+| control-vehicular | b_control_vehicular |
+| visa | b_visa |
 
 ### Vistas api.* — estáticas
 
@@ -335,6 +344,9 @@ Permite que `/api/v1/sujeto/validar/<entidad>` unifique consultas:
 | `api.telcel_linea` | — | — | Telcel individual |
 | `api.repuve_vehiculo` | — | — | REPUVE individual |
 | `api.cfe_medidor_kyc` | — | — | CFE para KYC |
+| `api.infonavit_persona` | rfc/curp | 27.4M | INFONAVIT: RFC, CURP, NSS, celular + referencia, domicilio |
+| `api.control_vehicular_persona` | curp/rfc | 57,250 | Control vehicular: CURP, RFC, teléfonos, domicilio y salud declarada |
+| `api.visa_persona` | tel | 168,981 | Visa: nombre, domicilio, teléfono (sin CURP ni RFC) |
 
 ### Vistas api.* — dinámicas (19 bases nuevas, servir.py:10366-10386)
 
@@ -434,17 +446,32 @@ Para agregar una nueva base al runtime:
    → Para >5M filas usar SQL puro (20x más rápido que UDF Python)
    → Para paths con espacios: hardlink primero
 
-3. **EXTENDED_DBS** en `servir.py:9854`
+3. **EXTENDED_DBS** en `servir.py:11334`
    → `"b_<name>": (str(ROOT.parent / "bases" / "<file>.duckdb"), "main.<table>")`
+   → **Antes de attachear, comprobar que la base no sea un corte CRUDO de algo ya
+     integrado.** Un archivo nuevo puede traer exactamente el mismo universo que
+     otra base: compara `COUNT(*)` por estado y muestrea por la llave primaria
+     (`cve` del padrón, por ejemplo). Caso verificado: `mexico.duckdb` (87,381,584
+     filas) era el corte crudo del padrón ya integrado como `fuente='ine'`;
+     attachearlo habría duplicado el padrón entero en cada barrido.
 
 4. **View api.<name>_lineas_full**
    → Mismo shape que views existentes (loop dinámico en `_nuevas_bases_personas`
    si la base usa `main.personas`)
+   → Si el esquema es propio (INFONAVIT, Control Vehicular, Visa), crear una vista
+     explícita `api.<name>_persona` con columnas llamadas `rfc`, `curp`,
+     `telefono`, `celular` y `direccion`: así `_build_where_adaptativo` y
+     `_search_entity_bases` la resuelven sin ramas nuevas.
 
 5. **Wire lookup en 3 lugares:**
-   - dict `attached` en `_init_extended_con` (servir.py ~9987)
-   - dict `attached` en `_enriquecer_bases_externas` (servir.py ~11053)
+   - dict `attached` en `_init_extended_con` (servir.py ~11484)
+   - dict `attached` en `_enriquecer_bases_externas` (servir.py ~12569)
    - out dict init + bloque de lookup específico
+   - además: `ENTITY_TO_BASES`, `api.fuentes_por_rfc`, la tabla «presencia por
+     fuente» de `report_generator._render_alcance_y_limites`, `EXPECTED` de
+     `tests/test_bases.py` y `BASES` de `healthcheck.py` (sin esto, el canario de
+     layout falla con «duckdb inesperados»), y `python scripts/barrido_universal.py
+     --solo-inventario` para que el barrido local vea la base.
 
 ---
 
@@ -530,7 +557,7 @@ Para agregar una nueva base al runtime:
 
 ## 12. Métricas
 
-- 29 bases attacheadas, ~342M filas, ~38 GB en disco
+- 32 bases attacheadas, ~370M filas, ~44 GB en disco
 - 88.4M padrón electoral (tabla maestra)
 - servir.py: 11,773 líneas
 - 270 tests en 22 archivos

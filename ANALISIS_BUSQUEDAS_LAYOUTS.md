@@ -278,7 +278,7 @@ Cada base tiene un layout distinto. Agrupadas por tipo de PK:
 2.10 ADMIN
 ────────────────────────────────────────────────────────────────
   GET /api/auth/me                                    current user
-  POST /api/auth/login/password                      {admin,admin123}
+  POST /api/auth/login/password                      {admin, $KYC_ADMIN_PW}
   POST /api/auth/logout
   GET /api/admin/stats
   GET /api/admin/activity?limit=

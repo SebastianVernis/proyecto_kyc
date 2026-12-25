@@ -1,7 +1,7 @@
 {
-  "overall_ok": false,
-  "total_size_gb": 21.579,
-  "total_rows": 341911245,
+  "overall_ok": true,
+  "total_size_gb": 27.271,
+  "total_rows": 369572955,
   "bases": [
     {
       "name": "padron",
@@ -94,7 +94,7 @@
       "name": "auth",
       "ok": true,
       "size_gb": 0.001,
-      "rows": 1879,
+      "rows": 3438,
       "tables": [
         "users",
         "sqlite_sequence",
@@ -114,7 +114,8 @@
         "kyc_verifications",
         "user_approvals",
         "payment_tokens",
-        "actas_submissions"
+        "actas_submissions",
+        "konfio_pagos"
       ]
     },
     {
@@ -146,6 +147,33 @@
       "rows": 89,
       "tables": [
         "customers"
+      ]
+    },
+    {
+      "name": "infonavit",
+      "ok": true,
+      "size_gb": 5.679,
+      "rows": 27433920,
+      "tables": [
+        "infonavit"
+      ]
+    },
+    {
+      "name": "control_vehicular",
+      "ok": true,
+      "size_gb": 0.005,
+      "rows": 57250,
+      "tables": [
+        "control"
+      ]
+    },
+    {
+      "name": "visa",
+      "ok": true,
+      "size_gb": 0.008,
+      "rows": 168981,
+      "tables": [
+        "visa"
       ]
     }
   ]

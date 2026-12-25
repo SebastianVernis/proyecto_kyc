@@ -759,6 +759,28 @@ def _render_alcance_y_limites(subject_data: dict, enrichment: dict,
             "sin_resultado" if sm else "no_consultada"),
            "Coincidencia exacta de nombre: no verifica identidad")
 
+    # 2026-12-24: bundle INFONAVIT / Control Vehicular / Visa. Se busca por CURP,
+    # RFC, NSS y teléfono; Visa no trae CURP ni RFC, así que ahí la coincidencia
+    # es por teléfono y no prueba identidad por sí sola.
+    def _fuente_local(clave: str, que_busca: str, nota: str):
+        dato = enrichment.get(clave) or {}
+        n = dato.get("total") or dato.get("count") or 0
+        agrega(clave.replace("_", " ").title(), que_busca,
+               ("con_datos" if n else
+                "fallida" if dato.get("error") else
+                "sin_resultado" if dato else "no_consultada"),
+               nota)
+
+    _fuente_local(
+        "infonavit", "Crédito de vivienda: RFC, CURP, NSS, teléfono propio y de referencia, domicilio",
+        "27.4M registros; el domicilio y el segundo teléfono vienen en ~17% de las filas")
+    _fuente_local(
+        "control_vehicular", "Trámite de licencia: CURP, RFC, teléfonos, domicilio y datos de salud declarados",
+        "57 mil registros; los datos de salud son declaración del trámite, no diagnóstico")
+    _fuente_local(
+        "visa", "Solicitudes de visa: nombre, domicilio y teléfono",
+        "169 mil registros sin CURP ni RFC: se busca por teléfono y la coincidencia no prueba identidad")
+
     servicios = intel.get("servicios_cfe_inmueble") or []
     cfe_fallback = [m for m in extra_maps if (m.get("cfe_fallback") or {}).get("rows")]
     agrega("CFE", "Suministros eléctricos a nombre del sujeto o del inmueble",

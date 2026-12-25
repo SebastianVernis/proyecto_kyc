@@ -442,6 +442,7 @@ async function load() {
     // motor relacional arrancan en cuanto la ficha está pintada; cada uno
     // actualiza su tarjeta cuando termina.
     mapearBancos();
+    mapearBasesNuevas();
     ejecutarInteligencia();
   } catch (e) {
     setStatus("error", `Error: ${e.message}`);
@@ -597,6 +598,20 @@ const BASES_DEF = [
   { key: "cfe_data",         icon: "⚡", title: "CFE",              desc: "Suministros y titulares en el domicilio" },
 ];
 
+/* ==== Bundle dic-2026: INFONAVIT, Control Vehicular y Visa ====
+   Estas tres no viven en el registro del perfil (perfil_completo): se consultan
+   en vivo contra /api/v1/sujeto/validar/<entidad>, que responde
+   {total_encontrado, resultados}. Se pintan con el mismo componente que las
+   demás bases de la pestaña. */
+const BASES_NUEVAS_DEF = [
+  { id: "infonavit", icon: "🏠", title: "INFONAVIT",
+    desc: "Crédito de vivienda — RFC, CURP, NSS, teléfonos y domicilio" },
+  { id: "control-vehicular", icon: "🚦", title: "Control Vehicular",
+    desc: "Trámite de licencia — CURP, RFC, teléfonos, domicilio y salud declarada" },
+  { id: "visa", icon: "🛂", title: "Visa",
+    desc: "Solicitudes de visa — nombre, domicilio y teléfono (sin CURP ni RFC)" },
+];
+
 const OCULTAS_BASE = new Set([
   "curp", "curp_raw", "nss_clean", "raw", "id", "_id", "rowid",
   "archivo_origen", "vista_origen", "_vista_origen", "_base", "_fuente",
@@ -635,6 +650,12 @@ const ETIQUETAS = {
   regimen_fiscal: "Régimen fiscal", estado_69_69b: "Situación 69-B",
   busqueda_por: "Buscado por", total_encontrados: "Total encontrado",
   rfc_original: "RFC original", asesor: "Asesor",
+  /* Bundle dic-2026: INFONAVIT, Control Vehicular y Visa. */
+  curp: "CURP", nss: "NSS", nombre_ref: "Persona de referencia",
+  localidad: "Localidad", limitacion_fisica: "Limitación física",
+  hipertension: "Hipertenso", diabetes: "Diabético", agudeza_visual: "Agudeza visual",
+  delegacion: "Delegación", apellido: "Apellido", fecnac: "Nacimiento",
+  total_encontrado: "Total encontrado",
 };
 
 /* Orden preferente de columnas: primero lo que identifica y localiza. */
@@ -660,6 +681,7 @@ const SUBTITULOS = {
   lineas: "Líneas",
   por_paso: "Intentos de búsqueda",
   buscado_por: "Buscado por",
+  coincidencias: "Coincidencias",
 };
 
 let LABELS_ACTUAL = null; /* etiquetas propias de la base que se está pintando */
@@ -911,6 +933,9 @@ function renderBases(perfil) {
   let html = conDatos.map(def => baseCard(def, perfil[def.key])).join("");
   html += renderBancos(bancosState.estado === "ok" ? bancosState.data
     : (bancosState.estado === "error" ? { error: bancosState.error } : null));
+  // 2026-12-24: INFONAVIT, Control Vehicular y Visa se consultan en vivo (no
+  // están en el registro del perfil) y se pintan con el mismo componente.
+  html += renderBasesNuevas();
 
   // Las bases sin datos no ocupan una tarjeta cada una: se resumen en una
   // franja. Así la pestaña no arrastra seis bloques grises hasta el fondo.
@@ -945,6 +970,98 @@ async function mapearBancos() {
     bancosState = { estado: "error", data: null, error: e.message };
   }
   renderBases((perfilData && perfilData.perfil) || {});
+}
+
+/* ==== Render: bundle dic-2026 (INFONAVIT, Control Vehicular, Visa) ==== */
+
+let nuevasState = {};  /* id → {estado, data, error} */
+
+/* Un teléfono del propio expediente sirve para las bases que se buscan por
+   número (Visa no tiene CURP ni RFC). Se toma el primero que aparezca en el
+   perfil ya cargado: contacto, bancos, CFE. */
+function primerTelefono(obj, prof) {
+  if (obj === null || obj === undefined || prof > 5) return "";
+  if (Array.isArray(obj)) {
+    for (const v of obj) { const t = primerTelefono(v, prof + 1); if (t) return t; }
+    return "";
+  }
+  if (typeof obj !== "object") return "";
+  for (const [k, v] of Object.entries(obj)) {
+    if (/^(telefono|celular|tel)$/i.test(k)) {
+      const d = String(v == null ? "" : v).replace(/\D/g, "");
+      if (d.length >= 10) return d.slice(-10);
+    }
+    const t = primerTelefono(v, prof + 1);
+    if (t) return t;
+  }
+  return "";
+}
+
+function baseCardNueva(def, estado) {
+  estado = estado || { estado: "cargando" };
+  const d = estado.data || {};
+  const regs = d.coincidencias || [];
+  const n = regs.length;
+  let cuerpo;
+  if (estado.estado === "error") {
+    cuerpo = `<div class="base-card-empty">${esc(estado.error || "consulta fallida")}</div>`;
+  } else if (estado.estado === "cargando") {
+    cuerpo = '<div class="base-card-empty">Consultando la base…</div>';
+  } else if (!n) {
+    cuerpo = '<div class="base-card-empty">Sin coincidencias para esta identidad.</div>';
+  } else {
+    LABELS_ACTUAL = null;
+    cuerpo = tablaBase(regs, { maxCols: 8, max: 6 });
+  }
+  const badge = estado.estado === "error" ? "error"
+    : estado.estado === "cargando" ? "consultando…"
+    : n ? `${n} registro${n === 1 ? "" : "s"}` : "sin datos";
+  const criterio = d.criterio ? ` <span class="base-desc">· ${esc(d.criterio)}</span>` : "";
+  return `<div class="base-card" style="${n ? "" : "opacity:.55"}">
+    <div class="base-card-head">
+      <h3>${def.icon} ${esc(def.title)} <span class="base-desc">${esc(def.desc || "")}${criterio}</span></h3>
+      <span class="badge-mini ${n ? "ok" : ""}">${badge}</span>
+    </div>
+    <div class="base-card-body">${cuerpo}</div>
+  </div>`;
+}
+
+function renderBasesNuevas() {
+  return BASES_NUEVAS_DEF.map(def => baseCardNueva(def, nuevasState[def.id])).join("");
+}
+
+async function mapearBasesNuevas() {
+  if (!CURP) return;
+  const perfil = (perfilData && perfilData.perfil) || {};
+  const padron = perfil.padron_data || {};
+  const checkid = perfil.checkid_data || {};
+  const rfc = String(perfil.rfc || padron.rfc || "").trim();
+  const tel = primerTelefono(perfil, 0);
+  nuevasState = {};
+  for (const def of BASES_NUEVAS_DEF) nuevasState[def.id] = { estado: "cargando" };
+  renderBases(perfil);
+  await Promise.all(BASES_NUEVAS_DEF.map(async def => {
+    const p = new URLSearchParams();
+    p.set("curp", CURP);
+    if (rfc) p.set("rfc", rfc);
+    if (tel) p.set("telefono", tel);
+    p.set("limit", "50");
+    try {
+      const r = await fetch(`${API_URL}/api/v1/sujeto/validar/${def.id}?${p}`, { headers: authH() });
+      const d = await r.json();
+      if (!r.ok || d.error) throw new Error(d.error || ("HTTP " + r.status));
+      const conDatos = d.bases_con_resultados || [];
+      nuevasState[def.id] = { estado: "ok", data: {
+        coincidencias: d.resultados || [],
+        criterio: conDatos.length
+          ? `coincidencia en ${conDatos.join(", ")}${tel ? ` · buscado también por teléfono ${tel}` : ""}`
+          : (def.id === "visa" && !tel ? "se busca por teléfono y el expediente aún no tiene uno" : ""),
+      } };
+    } catch (e) {
+      nuevasState[def.id] = { estado: "error", error: e.message };
+    }
+    renderBases(perfil);
+  }));
 }
 
 /* ==== Utilidades de render (nunca JSON crudo) ==== */

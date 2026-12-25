@@ -35,6 +35,10 @@ EXPECTED = {
     "oraculo_audit":     ("oraculo_audit.db",         "sqlite", None, 0),
     "oraculo_mem":       ("oraculo_mem_1.db",         "sqlite", None, 0),
     "perfil_completo":   ("perfil_completo.duckdb",   "duckdb", None, 0),
+    # 2026-12-24: bundle nuevo copiado a bases/ (INFONAVIT, Control Vehicular, Visa).
+    "infonavit":         ("infonavit.duckdb",          "duckdb", {"infonavit"}, 27_000_000),
+    "control_vehicular": ("control-vehicular.duckdb",  "duckdb", {"control"},       50_000),
+    "visa":              ("visa.duckdb",               "duckdb", {"visa"},         160_000),
 }
 
 

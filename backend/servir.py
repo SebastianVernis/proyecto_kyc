@@ -345,6 +345,110 @@ def parse_coord_input(text: str, allow_network: bool = True) -> dict:
 # === Generación del expediente (compartida HTTP + job de dossier) ==========
 
 
+def _enriquecer_bundle_2026_12(sujeto: dict, enrichment: dict | None = None,
+                               cap: int = 25) -> dict:
+    """Consulta las tres bases del bundle de dic-2026 para un sujeto.
+
+    INFONAVIT (27.4M), Control Vehicular (57k) y Visa (169k) no pasan por
+    `_enriquecer_bases_externas` porque su esquema no es el bancario: aquí se
+    resuelven por CURP/RFC/NSS y, si no hay match, por teléfono conocido.
+
+    Devuelve `{infonavit|control_vehicular|visa: {rows, count, total, error, cols}}`,
+    el mismo contrato que las demás fuentes del enriquecimiento, para que el
+    expediente las pueda mostrar en «presencia por fuente».
+    """
+    sujeto = sujeto or {}
+    enrichment = enrichment or {}
+    curp = str(sujeto.get("curp") or "").strip().upper()
+    rfc = str(sujeto.get("rfc") or "").strip().upper()
+    rfc10 = rfc[:10]
+    nss = re.sub(r"\D", "", str(sujeto.get("nss") or ""))
+
+    telefonos: list = []
+    for v in (sujeto.get("telefono"), sujeto.get("celular"), sujeto.get("tel"),
+              enrichment.get("telefono")):
+        d = re.sub(r"\D", "", str(v or ""))
+        if len(d) >= 10 and d[-10:] not in telefonos:
+            telefonos.append(d[-10:])
+
+    out = {
+        "infonavit": {"rows": [], "count": 0, "total": 0, "error": None,
+                      "cols": ["rfc", "curp", "nss", "nombre", "nombre_ref",
+                               "telefono", "celular", "direccion", "ciudad"]},
+        "control_vehicular": {"rows": [], "count": 0, "total": 0, "error": None,
+                              "cols": ["curp", "rfc", "nombre", "sexo", "fecnac",
+                                       "telefono", "celular", "direccion", "localidad",
+                                       "limitacion_fisica", "hipertension", "diabetes",
+                                       "agudeza_visual"]},
+        "visa": {"rows": [], "count": 0, "total": 0, "error": None,
+                 "cols": ["nombre", "apellido", "direccion", "colonia", "delegacion",
+                          "ciudad", "estado", "municipio", "cp", "telefono", "id_visa"]},
+    }
+    if not (curp or rfc or nss or telefonos):
+        return out
+
+    con = _init_extended_con()
+    if con is None:
+        return out
+
+    def _consulta(key: str, vista: str, condiciones: list, params: list):
+        """Corre una consulta capada y deja el resultado en `out[key]`."""
+        if not condiciones:
+            return
+        where = " OR ".join(condiciones)
+        cols = out[key]["cols"]
+        sel = ", ".join(cols)
+        try:
+            out[key]["total"] = con.execute(
+                f"SELECT COUNT(*) FROM api.{vista} WHERE {where}", params).fetchone()[0]
+            if out[key]["total"]:
+                rows = con.execute(
+                    f"SELECT {sel} FROM api.{vista} WHERE {where} LIMIT ?",
+                    params + [cap]).fetchall()
+                out[key]["rows"] = [dict(zip(cols, r)) for r in rows]
+                out[key]["count"] = len(rows)
+        except duckdb.Error as e:
+            out[key]["error"] = f"{type(e).__name__}: {str(e)[:160]}"
+
+    def _identidad(con_nss: bool):
+        """Cláusulas comunes por CURP/RFC/NSS (las que tenga la vista)."""
+        cond, par = [], []
+        if curp and len(curp) == 18:
+            cond.append("curp = ?")
+            par.append(curp)
+        if rfc:
+            cond.append("(rfc = ? OR rfc LIKE ? || '%')")
+            par.extend([rfc, rfc10])
+        if con_nss and nss:
+            cond.append("nss = ?")
+            par.append(nss)
+        return cond, par
+
+    # INFONAVIT: CURP/RFC/NSS + los dos celulares que trae la base.
+    cond, par = _identidad(True)
+    for t in telefonos:
+        cond.append("telefono = ?")
+        par.append(t)
+        cond.append("celular = ?")
+        par.append(t)
+    _consulta("infonavit", "infonavit_persona", cond, par)
+
+    # Control Vehicular: CURP/RFC + ambos teléfonos.
+    cond, par = _identidad(False)
+    for t in telefonos:
+        cond.append("telefono = ?")
+        par.append(t)
+        cond.append("celular = ?")
+        par.append(t)
+    _consulta("control_vehicular", "control_vehicular_persona", cond, par)
+
+    # Visa: sin CURP ni RFC en la fuente; sólo teléfono.
+    cond = ["telefono = ?" for _ in telefonos]
+    _consulta("visa", "visa_persona", cond, list(telefonos))
+
+    return out
+
+
 def _generar_reporte_sujeto_html_pdf(sujeto: dict, enrichment: dict, narrative: str,
                                      out_format: str, *, ai_meta: dict | None = None,
                                      inteligencia_data: dict | None = None) -> dict:
@@ -364,6 +468,17 @@ def _generar_reporte_sujeto_html_pdf(sujeto: dict, enrichment: dict, narrative: 
     ai_meta = ai_meta or {}
     from report_generator import generate_subject_html, generate_html_to_pdf
     sujeto["_modelo_ia"] = ai_meta.get("model") or "none"
+
+    # 2026-12-24: bundle nuevo (INFONAVIT / Control Vehicular / Visa). Se consulta
+    # aquí para que el expediente las reporte en «presencia por fuente»; si la
+    # clave ya viene en el enriquecimiento, se respeta la que llegó.
+    if not isinstance(enrichment, dict):
+        enrichment = {}
+    try:
+        for _k, _v in _enriquecer_bundle_2026_12(sujeto, enrichment=enrichment).items():
+            enrichment.setdefault(_k, _v)
+    except Exception as _e:
+        print(f"[!] bundle 2026-12 no consultado: {_e}", file=sys.stderr)
 
     # Generar mapa estático del padrón
     map_b64, map_location = _generate_map_for_sujeto(sujeto)
@@ -11375,6 +11490,22 @@ EXTENDED_DBS = {
     "b_docentes":    (str(ROOT.parent / "bases" / "docentes_v1.duckdb"),      "main.personas"),
     "b_covid23":     (str(ROOT.parent / "bases" / "covid_v1.duckdb"),       "main.personas"),
     "b_hospital_ang":(str(ROOT.parent / "bases" / "hospital_angeles_v1.duckdb"), "main.personas"),
+    # 2026-12-24: bundle nuevo copiado a bases/ (INFONAVIT, Control Vehicular y
+    # Visa). Esquemas propios, NO main.personas:
+    #   - infonavit           6.1 GB  27,433,920 filas  RFC 99.9%, CURP 97.9%,
+    #                         NSS 75.3%, celular 42.5% + celular_2 y nombre_ref
+    #                         (persona de referencia) + dirección.
+    #   - control-vehicular     5 MB      57,250 filas  CURP/RFC/teléfono/
+    #                         dirección 100% + datos de salud del trámite.
+    #   - visa                  9 MB     168,981 filas  nombre+apellido+dirección+
+    #                         teléfono (sin CURP ni RFC: se busca por teléfono,
+    #                         domicilio o nombre).
+    # El cuarto archivo del bundle, `mexico.duckdb` (87,381,584 filas), resultó ser
+    # el corte CRUDO del padrón ya integrado (mismo conteo, estado por estado, que
+    # `padron.fuente='ine'`): no se attachea — duplicaría el padrón en cada barrido.
+    "b_infonavit":        (str(ROOT.parent / "bases" / "infonavit.duckdb"),          "main.infonavit"),
+    "b_control_vehicular":(str(ROOT.parent / "bases" / "control-vehicular.duckdb"),  "main.control"),
+    "b_visa":             (str(ROOT.parent / "bases" / "visa.duckdb"),               "main.visa"),
 }
 
 # 2026-08-24: Mapeo de las bases de EXTENDED_DBS a entidades lógicas. Esto
@@ -11403,6 +11534,10 @@ ENTITY_TO_BASES = {
     "docentes":        ("b_docentes",),
     "covid23":         ("b_covid23",),
     "hospital-angeles": ("b_hospital_ang",),
+    # 2026-12-24: bundle nuevo (INFONAVIT, Control Vehicular, Visa).
+    "infonavit":       ("b_infonavit",),
+    "control-vehicular": ("b_control_vehicular",),
+    "visa":            ("b_visa",),
 }
 
 # Alias inverso para que el endpoint granular acepte cualquiera de los
@@ -12042,7 +12177,8 @@ def _construir_extended_con():
     # Vista agregada: cuántas filas por RFC en cada base.
     # Sólo bases donde la PK del lookup es rfc_clean (att, empleados, repuve, telcel)
     # y la de imss_s cuando el rfc es PF13/PF10/PM12/PM10.
-    if any(a in attached for a in ("b_att","b_emp","b_repuve","b_telcel","b_imss_s")):
+    if any(a in attached for a in ("b_att","b_emp","b_repuve","b_telcel","b_imss_s",
+                                   "b_infonavit","b_control_vehicular")):
         union_parts = []
         if "b_att" in attached:
             union_parts.append("""
@@ -12072,7 +12208,19 @@ def _construir_extended_con():
                 WHERE rfc_clean IS NOT NULL AND rfc_kind IN ('PF13','PM12','PF10','PM10')
                 GROUP BY 1
             """)
-        con.execute("CREATE OR REPLACE VIEW api.fuentes_por_rfc AS " + " UNION ALL ".join(union_parts))
+        # 2026-12-24: bundle nuevo — infonavit y control-vehicular traen RFC propio.
+        if "b_infonavit" in attached:
+            union_parts.append("""
+                SELECT NULLIF(UPPER(TRIM(RFC)), '') AS rfc, 'infonavit' AS fuente, COUNT(*) AS n
+                FROM b_infonavit.main.infonavit WHERE NULLIF(TRIM(RFC), '') IS NOT NULL GROUP BY 1
+            """)
+        if "b_control_vehicular" in attached:
+            union_parts.append("""
+                SELECT NULLIF(UPPER(TRIM(rfc)), '') AS rfc, 'control_vehicular' AS fuente, COUNT(*) AS n
+                FROM b_control_vehicular.main.control WHERE NULLIF(TRIM(rfc), '') IS NOT NULL GROUP BY 1
+            """)
+        if union_parts:
+            con.execute("CREATE OR REPLACE VIEW api.fuentes_por_rfc AS " + " UNION ALL ".join(union_parts))
 
     # 2026-08-22: view consolidada de TODAS las bases nuevas (bancarias +
     # telcel adicionales) para lookup uniforme por RFC en una sola query.
@@ -12133,6 +12281,61 @@ def _construir_extended_con():
                 m.numero_servicio, m.nombre, m.direccion, m.calle_adicional_1,
                 m.calle_adicional_2, m.colonia, m.cp, m.division
             FROM b_cfe.main.medidores m
+        """)
+
+    # 2026-12-24: vistas normalizadas del bundle nuevo. Nombres de columna
+    # deliberadamente `rfc`/`curp`/`telefono`/`celular` para que
+    # `_build_where_adaptativo` las reconozca sin ramas nuevas.
+    if "b_infonavit" in attached:
+        con.execute("""
+            CREATE OR REPLACE VIEW api.infonavit_persona AS
+            SELECT
+                NULLIF(UPPER(TRIM(i.RFC)), '')    AS rfc,
+                NULLIF(UPPER(TRIM(i.CURP)), '')   AS curp,
+                NULLIF(TRIM(i.NSS), '')           AS nss,
+                NULLIF(TRIM(i.NOMBRE), '')        AS nombre,
+                NULLIF(TRIM(i.NOMBRE_REF), '')    AS nombre_ref,
+                NULLIF(REGEXP_REPLACE(CAST(i.CELULAR AS VARCHAR), '[^0-9]', '', 'g'), '')   AS telefono,
+                NULLIF(REGEXP_REPLACE(CAST(i.CELULAR_2 AS VARCHAR), '[^0-9]', '', 'g'), '') AS celular,
+                NULLIF(TRIM(i.DIRECCION), '')     AS direccion,
+                NULLIF(TRIM(i.CIUDAD), '')        AS ciudad
+            FROM b_infonavit.main.infonavit i
+        """)
+    if "b_control_vehicular" in attached:
+        con.execute("""
+            CREATE OR REPLACE VIEW api.control_vehicular_persona AS
+            SELECT
+                NULLIF(UPPER(TRIM(c.curp)), '')   AS curp,
+                NULLIF(UPPER(TRIM(c.rfc)), '')    AS rfc,
+                NULLIF(TRIM(c.nombre_ciudadano), '') AS nombre,
+                NULLIF(TRIM(c.sexo), '')          AS sexo,
+                NULLIF(TRIM(c.fecha_nacimiento), '') AS fecnac,
+                NULLIF(REGEXP_REPLACE(CAST(c.telefono AS VARCHAR), '[^0-9]', '', 'g'), '') AS telefono,
+                NULLIF(REGEXP_REPLACE(CAST(c."otroTelefono" AS VARCHAR), '[^0-9]', '', 'g'), '') AS celular,
+                NULLIF(TRIM(c.direccion), '')     AS direccion,
+                NULLIF(TRIM(c.localidad), '')     AS localidad,
+                NULLIF(TRIM(c.limitacion_fisica), '') AS limitacion_fisica,
+                NULLIF(TRIM(c.es_hipertenso), '') AS hipertension,
+                NULLIF(TRIM(c.es_diabetico), '')  AS diabetes,
+                NULLIF(TRIM(c.desc_agudeza_visual), '') AS agudeza_visual
+            FROM b_control_vehicular.main.control c
+        """)
+    if "b_visa" in attached:
+        con.execute("""
+            CREATE OR REPLACE VIEW api.visa_persona AS
+            SELECT
+                NULLIF(TRIM(v.NOMBRE), '')        AS nombre,
+                NULLIF(TRIM(v.APELLIDO), '')      AS apellido,
+                NULLIF(TRIM(v.CALLE), '')         AS direccion,
+                NULLIF(TRIM(v.COLONIA), '')       AS colonia,
+                NULLIF(TRIM(v.DELEGACION), '')    AS delegacion,
+                NULLIF(TRIM(v.CIUDAD_1), '')      AS ciudad,
+                NULLIF(TRIM(v.ESTADO), '')        AS estado,
+                NULLIF(TRIM(v.MUNICIPIO), '')     AS municipio,
+                NULLIF(LPAD(REGEXP_REPLACE(CAST(v.CP AS VARCHAR), '[^0-9]', '', 'g'), 5, '0'), '00000') AS cp,
+                NULLIF(REGEXP_REPLACE(CAST(v.TELEFONO AS VARCHAR), '[^0-9]', '', 'g'), '') AS telefono,
+                NULLIF(TRIM(v.ID), '')            AS id_visa
+            FROM b_visa.main.visa v
         """)
 
     _extended_con = con
@@ -12302,6 +12505,23 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 }
                 view_name = view_map.get(alias)
                 qualified = f"api.{view_name}" if view_name else f"{alias}.{table_name}"
+                where, params = _build_where_adaptativo(con, qualified, curp_clean, rfc_clean, rfc10, telefono_clean)
+                if where is None:
+                    continue
+                sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
+                rows = con.execute(sql, params).fetchall()
+                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+            elif alias in ("b_infonavit", "b_control_vehicular", "b_visa"):
+                # 2026-12-24: bundle nuevo. Las vistas api.*_persona ya exponen
+                # rfc/curp/telefono/celular normalizados, así que el WHERE
+                # adaptativo sirve tal cual (visa sólo matchea por teléfono:
+                # esa base no tiene CURP ni RFC).
+                view_name = {
+                    "b_infonavit": "infonavit_persona",
+                    "b_control_vehicular": "control_vehicular_persona",
+                    "b_visa": "visa_persona",
+                }[alias]
+                qualified = f"api.{view_name}"
                 where, params = _build_where_adaptativo(con, qualified, curp_clean, rfc_clean, rfc10, telefono_clean)
                 if where is None:
                     continue

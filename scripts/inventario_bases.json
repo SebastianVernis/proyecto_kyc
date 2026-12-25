@@ -5280,5 +5280,83 @@
    }
   ],
   "error": null
+ },
+ "control-vehicular.duckdb": {
+  "motor": "duckdb",
+  "tamano_mb": 5.0,
+  "tablas": [
+   {
+    "esquema": "main",
+    "tabla": "control",
+    "filas": 57250,
+    "columnas": [
+     "nombre_ciudadano",
+     "sexo",
+     "rfc",
+     "fecha_nacimiento",
+     "curp",
+     "telefono",
+     "otroTelefono",
+     "direccion",
+     "localidad",
+     "limitacion_fisica",
+     "es_hipertenso",
+     "es_diabetico",
+     "desc_agudeza_visual"
+    ]
+   }
+  ],
+  "error": null
+ },
+ "infonavit.duckdb": {
+  "motor": "duckdb",
+  "tamano_mb": 6098.0,
+  "tablas": [
+   {
+    "esquema": "main",
+    "tabla": "infonavit",
+    "filas": 27433920,
+    "columnas": [
+     "NOMBRE",
+     "RFC",
+     "CURP",
+     "NSS",
+     "CELULAR",
+     "NOMBRE_REF",
+     "CELULAR_2",
+     "DIRECCION",
+     "CIUDAD"
+    ]
+   }
+  ],
+  "error": null
+ },
+ "visa.duckdb": {
+  "motor": "duckdb",
+  "tamano_mb": 8.9,
+  "tablas": [
+   {
+    "esquema": "main",
+    "tabla": "visa",
+    "filas": 168981,
+    "columnas": [
+     "ciudad",
+     "NOMBRE",
+     "APELLIDO",
+     "CALLE",
+     "COLONIA",
+     "DELEGACION",
+     "CIUDAD_1",
+     "ESTADO",
+     "CP",
+     "TELEFONO",
+     "MUNICIPIO",
+     "CAMPO8",
+     "ID",
+     "CAMPO1"
+    ]
+   }
+  ],
+  "error": null
  }
 }

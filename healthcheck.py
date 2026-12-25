@@ -42,6 +42,10 @@ BASES = [
     # 2026-08-24: store local del modulo Singula (no se consulta en runtime
     # pero vive en bases/ como el resto de infra).
     ("singula_cache",    ROOT / "bases" / "singula_cache.db",       "sqlite"),
+    # 2026-12-24: bundle nuevo (INFONAVIT, Control Vehicular, Visa).
+    ("infonavit",          ROOT / "bases" / "infonavit.duckdb",         "duckdb"),
+    ("control_vehicular",  ROOT / "bases" / "control-vehicular.duckdb", "duckdb"),
+    ("visa",               ROOT / "bases" / "visa.duckdb",              "duckdb"),
 ]
 
 
