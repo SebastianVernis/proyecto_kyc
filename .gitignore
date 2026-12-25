@@ -8,3 +8,4 @@ backend/__pycache__/*
 backend/providers/__pycache__/*
 reportes/*
 scripts/*/__pycache__/
+__pycache__/
