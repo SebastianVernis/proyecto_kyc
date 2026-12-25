@@ -9,3 +9,6 @@ backend/providers/__pycache__/*
 reportes/*
 scripts/*/__pycache__/
 __pycache__/
+scripts/suj_*/
+scripts/tel_*/
+scripts/_validacion_*/
