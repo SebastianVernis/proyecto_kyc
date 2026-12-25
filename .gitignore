@@ -7,4 +7,4 @@ _backups/*
 backend/__pycache__/*
 backend/providers/__pycache__/*
 reportes/*
-scripts/*/
+scripts/*/__pycache__/
