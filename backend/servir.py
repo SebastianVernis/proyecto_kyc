@@ -8382,6 +8382,9 @@ class Handler(BaseHTTPRequestHandler):
                 entidad, curp=curp, rfc=rfc, telefono=telefono, limit=limit)
             self._json(200, data)
         except Exception as e:
+            # Sin esto la traza se perdía y el cliente sólo veía "ver logs"
+            # sobre un log que no la tenía.
+            import traceback; traceback.print_exc()
             self._json(500, {"error": str(e), "trace": "ver logs"})
 
     def _handle_sujeto_validar_base(self, entidad: str, base_alias: str):
@@ -8415,6 +8418,7 @@ class Handler(BaseHTTPRequestHandler):
             data["alias_resolved"] = alias_resolved
             self._json(200, data)
         except Exception as e:
+            import traceback; traceback.print_exc()
             self._json(500, {"error": str(e)})
         finally:
             ENTITY_TO_BASES[entidad] = original
@@ -12547,10 +12551,13 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
     seen = set()
     deduped = []
     for row in all_rows:
-        # Clave de dedup: RFC + cuenta + telefono (cuando existan)
-        rfc_key = (row.get("rfc") or row.get("rfc_original") or "").strip().upper()
-        cta_key = (row.get("cuenta") or "").strip()
-        tel_key = (row.get("telefono") or "").strip()
+        # Clave de dedup: RFC + cuenta + telefono (cuando existan).
+        # Los valores pueden venir de columnas numéricas (un CELULAR BIGINT, una
+        # cuenta entera): str() antes de .strip(), o el endpoint entero revienta
+        # con "'int' object has no attribute 'strip'" y sólo para ese sujeto.
+        rfc_key = str(row.get("rfc") or row.get("rfc_original") or "").strip().upper()
+        cta_key = str(row.get("cuenta") or "").strip()
+        tel_key = str(row.get("telefono") or "").strip()
         if rfc_key:
             dkey = ("rfc", rfc_key, cta_key, tel_key)
         else:
