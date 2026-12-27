@@ -1,0 +1,53 @@
+{
+ "objetos": {
+  "pagina_blog_del_capo": "1381316491723323",
+  "perfil_responsable": "61594823667553",
+  "la_molienda": "1325966947268771"
+ },
+ "gasto_antes": 0.455,
+ "gasto_despues": 0.4841,
+ "resultados": {
+  "pagina_blog_del_capo__active": {
+   "page_id": "1381316491723323",
+   "estado": "active",
+   "n": 1,
+   "seg": 6.8,
+   "error": null
+  },
+  "pagina_blog_del_capo__inactive": {
+   "page_id": "1381316491723323",
+   "estado": "inactive",
+   "n": 1,
+   "seg": 4.5,
+   "error": null
+  },
+  "perfil_responsable__active": {
+   "page_id": "61594823667553",
+   "estado": "active",
+   "n": 1,
+   "seg": 8.9,
+   "error": null
+  },
+  "perfil_responsable__inactive": {
+   "page_id": "61594823667553",
+   "estado": "inactive",
+   "n": 1,
+   "seg": 5.1,
+   "error": null
+  },
+  "la_molienda__active": {
+   "page_id": "1325966947268771",
+   "estado": "active",
+   "n": 1,
+   "seg": 6.8,
+   "error": null
+  },
+  "la_molienda__inactive": {
+   "page_id": "1325966947268771",
+   "estado": "inactive",
+   "n": 1,
+   "seg": 18.7,
+   "error": null
+  }
+ }
+}

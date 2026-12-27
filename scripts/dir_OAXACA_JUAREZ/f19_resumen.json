@@ -1,0 +1,44 @@
+{
+ "reel": "https://www.facebook.com/reel/961583560339072",
+ "pagina_id": "1381316491723323",
+ "gasto_antes": 0.1992,
+ "gasto_despues": 0.45,
+ "trabajos": [
+  {
+   "trabajo": "reel",
+   "actor": "apify~facebook-reels-scraper",
+   "n": 1,
+   "seg": 3.9,
+   "error": null
+  },
+  {
+   "trabajo": "reacciones",
+   "actor": "apify~facebook-posts-scraper",
+   "n": 1,
+   "seg": 3.2,
+   "error": null
+  },
+  {
+   "trabajo": "comentarios",
+   "actor": "apify~facebook-comments-scraper",
+   "n": 77,
+   "seg": 33.2,
+   "error": null
+  },
+  {
+   "trabajo": "pagina",
+   "actor": "apify~facebook-posts-scraper",
+   "n": 10,
+   "seg": 59.3,
+   "error": null
+  },
+  {
+   "trabajo": "ads",
+   "actor": "apify~facebook-ads-scraper",
+   "n": 0,
+   "seg": 0.3,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  }
+ ],
+ "gastado": 0.2508
+}

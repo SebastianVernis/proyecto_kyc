@@ -1,0 +1,212 @@
+{
+ "coordenada": "17.0606,-96.7254",
+ "municipio": "Oaxaca de Juárez",
+ "cps": [
+  "68000",
+  "68010",
+  "68013",
+  "68016",
+  "68018",
+  "68020",
+  "68023",
+  "68024",
+  "68025",
+  "68026",
+  "68027",
+  "68028",
+  "68030",
+  "68033",
+  "68034",
+  "68039",
+  "68040",
+  "68043",
+  "68044",
+  "68045",
+  "68050",
+  "68060",
+  "68067",
+  "68068",
+  "68070",
+  "68075",
+  "68080",
+  "68083",
+  "68090",
+  "68100",
+  "68103",
+  "68104",
+  "68110",
+  "68115",
+  "68120",
+  "68125",
+  "68126",
+  "68127",
+  "68128",
+  "68130",
+  "68133",
+  "68134",
+  "68140",
+  "68143",
+  "68144",
+  "68146",
+  "68148",
+  "68149",
+  "68150",
+  "68153",
+  "68154",
+  "68155",
+  "68156",
+  "68157",
+  "68159",
+  "68274",
+  "68275",
+  "68276",
+  "68277",
+  "68278",
+  "68280",
+  "68283",
+  "68284"
+ ],
+ "fuentes": [
+  {
+   "archivo": "padron.duckdb",
+   "tabla": "padron",
+   "tipo": "padron",
+   "filas": 223582,
+   "csv": "padron__padron.csv"
+  },
+  {
+   "archivo": "covid23_master.duckdb",
+   "tabla": "covid_clinico",
+   "tipo": "covid",
+   "filas": 53093,
+   "csv": "covid23_master__covid_clinico.csv"
+  },
+  {
+   "archivo": "covid23_master.duckdb",
+   "tabla": "personas",
+   "tipo": "covid_personas",
+   "filas": 53093,
+   "csv": "covid23_master__personas.csv"
+  },
+  {
+   "archivo": "telcel.duckdb",
+   "tabla": "telcel",
+   "tipo": "telco",
+   "filas": 67965,
+   "csv": "telcel__telcel.csv"
+  },
+  {
+   "archivo": "telcel_master_v2.duckdb",
+   "tabla": "telcel_46m_proc",
+   "tipo": "telco",
+   "filas": 67965,
+   "csv": "telcel_master_v2__telcel_46m_proc.csv"
+  },
+  {
+   "archivo": "telcel_mexico_master.duckdb",
+   "tabla": "personas",
+   "tipo": "telco",
+   "filas": 60356,
+   "csv": "telcel_mexico_master__personas.csv"
+  },
+  {
+   "archivo": "telcel1_master.duckdb",
+   "tabla": "personas",
+   "tipo": "telco",
+   "filas": 616,
+   "csv": "telcel1_master__personas.csv"
+  },
+  {
+   "archivo": "banorte_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 7696,
+   "csv": "banorte_master__personas.csv"
+  },
+  {
+   "archivo": "citibanamex_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5894,
+   "csv": "citibanamex_master__personas.csv"
+  },
+  {
+   "archivo": "hsbc_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5146,
+   "csv": "hsbc_master__personas.csv"
+  },
+  {
+   "archivo": "hsbc_2_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 170,
+   "csv": "hsbc_2_master__personas.csv"
+  },
+  {
+   "archivo": "bancomer_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 28,
+   "csv": "bancomer_master__personas.csv"
+  },
+  {
+   "archivo": "amex_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 7,
+   "csv": "amex_master__personas.csv"
+  },
+  {
+   "archivo": "santander_1_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5198,
+   "csv": "santander_1_master__personas.csv"
+  },
+  {
+   "archivo": "santander_2_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 4707,
+   "csv": "santander_2_master__personas.csv"
+  },
+  {
+   "archivo": "santander_3_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5240,
+   "csv": "santander_3_master__personas.csv"
+  },
+  {
+   "archivo": "santander_5_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5198,
+   "csv": "santander_5_master__personas.csv"
+  },
+  {
+   "archivo": "santander_6_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5226,
+   "csv": "santander_6_master__personas.csv"
+  },
+  {
+   "archivo": "santander_7_master.duckdb",
+   "tabla": "personas",
+   "tipo": "banco",
+   "filas": 5046,
+   "csv": "santander_7_master__personas.csv"
+  },
+  {
+   "archivo": "cfe.duckdb",
+   "tabla": "medidores",
+   "tipo": "cfe_titular",
+   "filas": 29013,
+   "csv": "cfe__medidores.csv"
+  }
+ ],
+ "segundos_extraccion": 78.6
+}

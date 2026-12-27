@@ -1,0 +1,361 @@
+{
+ "telcel": [
+  {
+   "base": "telcel.duckdb",
+   "filas": [
+    {
+     "nombre1": "LILIANA             ",
+     "nombre2": "HERRERA MARTINEZ        ",
+     "rfc": "HEML890402     ",
+     "domicilio": "ALMENDROS            ",
+     "numero": "721   ",
+     "interior": "     ",
+     "colonia": "REFORMA             ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68050    ",
+     "telefono": "9511601096   ",
+     "tel_contacto": "9511325469   "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "numero": "104   ",
+     "interior": "     ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    ",
+     "telefono": "9515579981   ",
+     "tel_contacto": "9511447540   "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "numero": "104   ",
+     "interior": "     ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    ",
+     "telefono": "9512273474   ",
+     "tel_contacto": "9512051612   "
+    }
+   ]
+  },
+  {
+   "base": "telcel_master_v2.duckdb",
+   "filas": [
+    {
+     "nombre1": "LILIANA",
+     "nombre2": "HERRERA MARTINEZ",
+     "rfc": "HEML890402",
+     "domicilio": "ALMENDROS",
+     "numero": null,
+     "interior": null,
+     "colonia": "REFORMA",
+     "ciudad": "OAXACA DE JREZ",
+     "edo": "OAX",
+     "cp": "68050",
+     "telefono": "9511601096",
+     "tel_contacto": null
+    },
+    {
+     "nombre1": "JANETH ILIANA",
+     "nombre2": "HERRERA FLORES",
+     "rfc": "HEFJ670314",
+     "domicilio": "HUERTA LOS PERALES",
+     "numero": null,
+     "interior": null,
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS",
+     "ciudad": "OAXACA DE JREZ",
+     "edo": "OAX",
+     "cp": "68120",
+     "telefono": "9515579981",
+     "tel_contacto": null
+    },
+    {
+     "nombre1": "JANETH ILIANA",
+     "nombre2": "HERRERA FLORES",
+     "rfc": "HEFJ670314",
+     "domicilio": "HUERTA LOS PERALES",
+     "numero": null,
+     "interior": null,
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS",
+     "ciudad": "OAXACA DE JREZ",
+     "edo": "OAX",
+     "cp": "68120",
+     "telefono": "9512273474",
+     "tel_contacto": null
+    }
+   ]
+  },
+  {
+   "base": "telcel_mexico_master.duckdb",
+   "filas": [
+    {
+     "nombre1": "LILIANA             ",
+     "nombre2": "HERRERA MARTINEZ        ",
+     "rfc": "HEML890402     ",
+     "curp": null,
+     "domicilio": "ALMENDROS            ",
+     "numero": "721   ",
+     "interior": "     ",
+     "colonia": "REFORMA             ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68050    ",
+     "telefono": "9511601096   ",
+     "tel_contacto": "9511325469   "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "curp": null,
+     "domicilio": "HUERTA LOS PERALES       ",
+     "numero": "104   ",
+     "interior": "     ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    ",
+     "telefono": "9515579981   ",
+     "tel_contacto": "9511447540   "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "curp": null,
+     "domicilio": "HUERTA LOS PERALES       ",
+     "numero": "104   ",
+     "interior": "     ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    ",
+     "telefono": "9512273474   ",
+     "tel_contacto": "9512051612   "
+    }
+   ]
+  }
+ ],
+ "cfe_oaxaca": [
+  {
+   "nombre": "HERRERA FLORES JANETH ILIANA",
+   "direccion": "HTO LOS PERALES 104 FRACC T H",
+   "colonia": "TRINIDAD HUERTAS",
+   "cp": null,
+   "zona_nombre": "OAXACA",
+   "numero_servicio": "679041005451",
+   "agencia_nombre": null
+  },
+  {
+   "nombre": "HERRERA FLORES JANETH ILIANA",
+   "direccion": "SIETE DE ENERO MZ O LOC 2 0 0",
+   "colonia": "INFONAVIT 1 MAYO",
+   "cp": null,
+   "zona_nombre": "OAXACA",
+   "numero_servicio": "679080116848",
+   "agencia_nombre": null
+  },
+  {
+   "nombre": "HERRERA FLORES JANETH ILIANA",
+   "direccion": "AND CAOBA 2 CP 00000",
+   "colonia": "INFONAVIT 1 MAYO",
+   "cp": null,
+   "zona_nombre": "OAXACA",
+   "numero_servicio": "679080416353",
+   "agencia_nombre": null
+  },
+  {
+   "nombre": "HERRERA FLORES JANETH ILIANA",
+   "direccion": "MARTIRES DE CHICAGO 711",
+   "colonia": "FOVISSSTE UNIDAD",
+   "cp": null,
+   "zona_nombre": "OAXACA",
+   "numero_servicio": "679201221041",
+   "agencia_nombre": null
+  }
+ ],
+ "hogares": [
+  {
+   "candidata": "JANETH ILIANA",
+   "consec": "26850472",
+   "filas": [
+    {
+     "nombre": "JANETH ILIANA",
+     "paterno": "HERRERA",
+     "materno": "FLORES",
+     "fecnac": "1967-03-14",
+     "sexo": "M",
+     "calle": "C HUERTA LOS PERALES",
+     "int": null,
+     "ext": "104.0",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS",
+     "cp": "68120",
+     "consec": "26850472",
+     "curp": "HEFJ670314MOCRLN01"
+    }
+   ]
+  },
+  {
+   "candidata": "ILIANA IRAIS",
+   "consec": "98662253",
+   "filas": [
+    {
+     "nombre": "PAOLA JANNETH",
+     "paterno": "VILLA",
+     "materno": "NOVOA",
+     "fecnac": "1983-06-25",
+     "sexo": "M",
+     "calle": "AND VIDAL DIAZ MUÑOZ",
+     "int": null,
+     "ext": "9.0",
+     "colonia": "COL OBRERA",
+     "cp": "60370",
+     "consec": "98662253",
+     "curp": "VINP830625MMNLVL04"
+    },
+    {
+     "nombre": "ILIANA IRAIS",
+     "paterno": "HERRERA",
+     "materno": "MENDEZ",
+     "fecnac": "1996-02-28",
+     "sexo": "M",
+     "calle": "C RAMON BEGINEZ GUTIERREZ",
+     "int": null,
+     "ext": "7.0",
+     "colonia": "COL PLAYA DE MONO",
+     "cp": "68345",
+     "consec": "98662253",
+     "curp": "HEMI960228MOCRNL08"
+    }
+   ]
+  },
+  {
+   "candidata": "ILIANA DE JESUS",
+   "consec": "97937480",
+   "filas": [
+    {
+     "nombre": "ILIANA DE JESUS",
+     "paterno": "HERRERA",
+     "materno": "SANCHEZ",
+     "fecnac": "1971-06-27",
+     "sexo": "M",
+     "calle": "C COSTA RICA",
+     "int": null,
+     "ext": "114.0",
+     "colonia": "BARR SANTA ANA",
+     "cp": "24050",
+     "consec": "97937480",
+     "curp": "HESI710627MOCRNL04"
+    }
+   ]
+  }
+ ],
+ "telefonos": [
+  {
+   "base": "telcel.duckdb",
+   "filas": [
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    "
+    },
+    {
+     "nombre1": "ALEJANDRINA           ",
+     "nombre2": "MONTA¥O SANCHEZ         ",
+     "rfc": "MOSA481201     ",
+     "domicilio": "RUFO FIGUEROA          ",
+     "colonia": "UNIDAD HABITACIONAL FOVISSSTE  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68020    "
+    },
+    {
+     "nombre1": "ALEJANDRINA           ",
+     "nombre2": "MONTA¥O SANCHEZ         ",
+     "rfc": "MOSA481201     ",
+     "domicilio": "RUFO FIGUEROA          ",
+     "colonia": "UNIDAD HABITACIONAL ISSSTE   ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68020    "
+    }
+   ]
+  },
+  {
+   "base": "telcel_master_v2.duckdb",
+   "filas": [
+    {
+     "nombre1": "JANETH ILIANA",
+     "nombre2": "HERRERA FLORES",
+     "rfc": "HEFJ670314",
+     "domicilio": "HUERTA LOS PERALES",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS",
+     "ciudad": "OAXACA DE JREZ",
+     "edo": "OAX",
+     "cp": "68120"
+    },
+    {
+     "nombre1": "JANETH ILIANA",
+     "nombre2": "HERRERA FLORES",
+     "rfc": "HEFJ670314",
+     "domicilio": "HUERTA LOS PERALES",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS",
+     "ciudad": "OAXACA DE JREZ",
+     "edo": "OAX",
+     "cp": "68120"
+    }
+   ]
+  },
+  {
+   "base": "telcel_mexico_master.duckdb",
+   "filas": [
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    "
+    },
+    {
+     "nombre1": "JANETH ILIANA          ",
+     "nombre2": "HERRERA FLORES         ",
+     "rfc": "HEFJ670314     ",
+     "domicilio": "HUERTA LOS PERALES       ",
+     "colonia": "FRACC TRINIDAD DE LAS HUERTAS  ",
+     "ciudad": "OAXACA DE JREZ  ",
+     "edo": "OAX   ",
+     "cp": "68120    "
+    }
+   ]
+  }
+ ],
+ "rfc_bancos": [],
+ "segundos": 42.6
+}

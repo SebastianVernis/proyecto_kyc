@@ -1,0 +1,1895 @@
+{
+ "coordenada": "17.0606,-96.7254",
+ "municipio": "Oaxaca de Juárez, Oaxaca",
+ "cps": [
+  "68000",
+  "68010",
+  "68013",
+  "68016",
+  "68018",
+  "68020",
+  "68023",
+  "68024",
+  "68025",
+  "68026",
+  "68027",
+  "68028",
+  "68030",
+  "68033",
+  "68034",
+  "68039",
+  "68040",
+  "68043",
+  "68044",
+  "68045",
+  "68050",
+  "68060",
+  "68067",
+  "68068",
+  "68070",
+  "68075",
+  "68080",
+  "68083",
+  "68090",
+  "68100",
+  "68103",
+  "68104",
+  "68110",
+  "68115",
+  "68120",
+  "68125",
+  "68126",
+  "68127",
+  "68128",
+  "68130",
+  "68133",
+  "68134",
+  "68140",
+  "68143",
+  "68144",
+  "68146",
+  "68148",
+  "68149",
+  "68150",
+  "68153",
+  "68154",
+  "68155",
+  "68156",
+  "68157",
+  "68159",
+  "68274",
+  "68275",
+  "68276",
+  "68277",
+  "68278",
+  "68280",
+  "68283",
+  "68284"
+ ],
+ "bases": [
+  {
+   "archivo": "amex_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 2054,
+     "n_domicilio": 7,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "amex_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 2054,
+     "n_domicilio": 7,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "att.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "att",
+     "cols": 18,
+     "cp_col": null,
+     "filas_totales": 1048575,
+     "n_domicilio": 28098,
+     "via": "texto:colonia,municipio,estado,estado_origen"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "att_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "att",
+     "cols": 18,
+     "cp_col": null,
+     "filas_totales": 1048575,
+     "n_domicilio": 28098,
+     "via": "texto:colonia,municipio,estado,estado_origen"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "auth.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "users",
+     "cols": 7,
+     "cp_col": null,
+     "filas_totales": 6,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sqlite_sequence",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 7,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "credentials",
+     "cols": 8,
+     "cp_col": null,
+     "filas_totales": 5,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "challenges",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 27,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sessions",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 525,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "activity_log",
+     "cols": 13,
+     "cp_col": null,
+     "filas_totales": 1245,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "user_provider_keys",
+     "cols": 8,
+     "cp_col": null,
+     "filas_totales": 2,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "tenants",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 1,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "tenants_users",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 17,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "subscriptions",
+     "cols": 9,
+     "cp_col": null,
+     "filas_totales": 7,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "transactions",
+     "cols": 15,
+     "cp_col": null,
+     "filas_totales": 15,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "onboarding",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 7,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "usage_counters",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 3,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "search_history",
+     "cols": 8,
+     "cp_col": null,
+     "filas_totales": 2,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "saved_reports",
+     "cols": 13,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "kyc_verifications",
+     "cols": 15,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "user_approvals",
+     "cols": 6,
+     "cp_col": null,
+     "filas_totales": 3,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "payment_tokens",
+     "cols": 7,
+     "cp_col": null,
+     "filas_totales": 9,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "actas_submissions",
+     "cols": 9,
+     "cp_col": null,
+     "filas_totales": 15,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "bancomer_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 9993,
+     "n_domicilio": 28,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "bancomer_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 9993,
+     "n_domicilio": 28,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "bancoppel_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 10000,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "bancoppel_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 10000,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "banorte_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 1924172,
+     "n_domicilio": 7696,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "banorte_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 1924172,
+     "n_domicilio": 7696,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "cfe.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "medidores",
+     "cols": 22,
+     "cp_col": "cp",
+     "filas_totales": 66003291,
+     "n_domicilio": 29013,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "cfe_SIN_ESTADO-003.duckdb",
+   "tablas": [],
+   "error": null
+  },
+  {
+   "archivo": "citibanamex_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 2627930,
+     "n_domicilio": 5894,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "citibanamex_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 2627930,
+     "n_domicilio": 5894,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "clavijero_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 13444,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "clavijero_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 13444,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "covid23_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "covid_clinico",
+     "cols": 130,
+     "cp_col": "CP",
+     "filas_totales": 19609795,
+     "n_domicilio": 53093,
+     "via": "cp:CP"
+    },
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 19609795,
+     "n_domicilio": 53093,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "covid_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "covid_clinico",
+     "cols": 130,
+     "cp_col": "CP",
+     "filas_totales": 19609795,
+     "n_domicilio": 53093,
+     "via": "cp:CP"
+    },
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 19609795,
+     "n_domicilio": 53093,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "docentes_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 51,
+     "cp_col": "cp",
+     "filas_totales": 51538,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "docentes_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 52,
+     "cp_col": "cp",
+     "filas_totales": 51538,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "empleadores.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "empleadores",
+     "cols": 48,
+     "cp_col": null,
+     "filas_totales": 161933,
+     "n_domicilio": 834,
+     "via": "texto:otraUbicacion.colonia,otraUbicacion.domicilioRef,otraUbicacion.id_colonia,otraUbicacion.id_municipio,otraUbicacion.municipio,redOtro,ubicacion.colonia,ubicacion.domicilioRef,ubicacion.municipio"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "empleadores_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "empleadores",
+     "cols": 48,
+     "cp_col": null,
+     "filas_totales": 161933,
+     "n_domicilio": 834,
+     "via": "texto:otraUbicacion.colonia,otraUbicacion.domicilioRef,otraUbicacion.id_colonia,otraUbicacion.id_municipio,otraUbicacion.municipio,redOtro,ubicacion.colonia,ubicacion.domicilioRef,ubicacion.municipio"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "fotos.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "fotos",
+     "cols": 7,
+     "cp_col": null,
+     "filas_totales": 14942,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "resumen",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 1,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "fotos_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "fotos",
+     "cols": 7,
+     "cp_col": null,
+     "filas_totales": 14942,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "resumen",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 1,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "geo.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "cp",
+     "cols": 5,
+     "cp_col": "cp",
+     "filas_totales": 155040,
+     "n_domicilio": 296,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "main",
+     "tabla": "manzanas",
+     "cols": 13,
+     "cp_col": null,
+     "filas_totales": 160100,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sqlite_sequence",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 1,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 125,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "ageb_urbana",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 4320,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hospital_angeles_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 57,
+     "cp_col": "cp",
+     "filas_totales": 23331,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hospital_angeles_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 57,
+     "cp_col": "cp",
+     "filas_totales": 23331,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hsbc_2_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 35340,
+     "n_domicilio": 170,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hsbc_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999267,
+     "n_domicilio": 5146,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hsbc_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999267,
+     "n_domicilio": 5146,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "hsbc_v2.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 35340,
+     "n_domicilio": 170,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "imss_asegurados.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "imss_2025",
+     "cols": 15,
+     "cp_col": "codigo_postal",
+     "filas_totales": 57760242,
+     "n_domicilio": 254299,
+     "via": "cp:codigo_postal"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "imss_segmentacion.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "imss_personas",
+     "cols": 61,
+     "cp_col": null,
+     "filas_totales": 23803445,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "ine_2018.duckdb",
+   "tablas": [
+    {
+     "esquema": "AGS",
+     "tabla": "Ags",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1904392,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "AGS",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "BCN",
+     "tabla": "BCN",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 5503704,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "BCN",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "BCS",
+     "tabla": "BCS",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1039034,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "BCS",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "CAM",
+     "tabla": "Camp",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1290444,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "CAM",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "CHIH",
+     "tabla": "Chih",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 5548668,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "CHIH",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "COA",
+     "tabla": "Coa",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4346408,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "COA",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "COL",
+     "tabla": "Col",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1075266,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "COL",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "Chis1",
+     "tabla": "Chis1",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4726464,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "Chis1",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "Chis2",
+     "tabla": "Chis2",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 2414937,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "Chis2",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "DF1",
+     "tabla": "Df1",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4587184,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "DF1",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "DF2",
+     "tabla": "Df2",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4610873,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "DF2",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "DF3",
+     "tabla": "Df3",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4583389,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "DF3",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "DF4",
+     "tabla": "Df4",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1691140,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "DF4",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "DGO",
+     "tabla": "Dgo",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 2607588,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "DGO",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM1",
+     "tabla": "Edm1",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4500773,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM1",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM2",
+     "tabla": "Edm2",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4482357,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM2",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM3",
+     "tabla": "Edm3",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4515102,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM3",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM4",
+     "tabla": "Edm4",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4493383,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM4",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM5",
+     "tabla": "Edm5",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4488560,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM5",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "EDM6",
+     "tabla": "Edm6",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1342938,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "EDM6",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "NAY",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "NAY",
+     "tabla": "Nay",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1719538,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "NL1",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "NL1",
+     "tabla": "Nl1",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4630976,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "NL2",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "NL2",
+     "tabla": "Nl2",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 3239773,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "SIN",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "SIN",
+     "tabla": "Sin",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4308096,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "SLP",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "SLP",
+     "tabla": "Slp",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4012014,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "SON",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "SON",
+     "tabla": "Son",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4239776,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "TAB",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "TAB",
+     "tabla": "Tab",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 3398952,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "TAM",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "TAM",
+     "tabla": "Tam",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 5313320,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "TLX",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "TLX",
+     "tabla": "TLX",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 1858256,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "VER1",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "VER1",
+     "tabla": "Ver1",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4741467,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "VER2",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "VER2",
+     "tabla": "Ver2",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 4749309,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "VER3",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "VER3",
+     "tabla": "Ver3",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 2152793,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "YUC",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "YUC",
+     "tabla": "Yuc",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 3105032,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "ZAC",
+     "tabla": "Municipios",
+     "cols": 4,
+     "cp_col": null,
+     "filas_totales": 2457,
+     "n_domicilio": 1,
+     "via": "texto:MUNICIPIO,NOMBRE MUNICIPIO"
+    },
+    {
+     "esquema": "ZAC",
+     "tabla": "Zac",
+     "cols": 23,
+     "cp_col": "cp",
+     "filas_totales": 2380292,
+     "n_domicilio": 0,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "issste.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "cat_entidades",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 33,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "cat_estados",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 32,
+     "n_domicilio": 1,
+     "via": "texto:estado"
+    },
+    {
+     "esquema": "main",
+     "tabla": "cat_modalidades",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 20,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "cat_ramos",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 453,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "cat_sectores",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 12,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "empleados",
+     "cols": 12,
+     "cp_col": null,
+     "filas_totales": 2706651,
+     "n_domicilio": 0,
+     "via": "texto:estado_id"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "oraculo_audit.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "queries",
+     "cols": 8,
+     "cp_col": null,
+     "filas_totales": 47,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sqlite_sequence",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 2,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "tool_calls",
+     "cols": 8,
+     "cp_col": null,
+     "filas_totales": 157,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "oraculo_mem_1.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "preferencias",
+     "cols": 3,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "aliases",
+     "cols": 3,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sujetos_investigados",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 2,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "feedback",
+     "cols": 5,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    },
+    {
+     "esquema": "main",
+     "tabla": "sqlite_sequence",
+     "cols": 2,
+     "cp_col": null,
+     "filas_totales": 0,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "padron.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "padron",
+     "cols": 25,
+     "cp_col": "cp",
+     "filas_totales": 88402547,
+     "n_domicilio": 223582,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "perfil_completo.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "perfil_completo",
+     "cols": 24,
+     "cp_col": null,
+     "filas_totales": 9,
+     "n_domicilio": 0,
+     "via": "texto:estado"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "repuve.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "repuve",
+     "cols": 20,
+     "cp_col": null,
+     "filas_totales": 1745627,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_1_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999236,
+     "n_domicilio": 5198,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_2_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 917270,
+     "n_domicilio": 4707,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_3_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999276,
+     "n_domicilio": 5240,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_5_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999262,
+     "n_domicilio": 5198,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_6_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999254,
+     "n_domicilio": 5226,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_7_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 999255,
+     "n_domicilio": 5046,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v1.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999236,
+     "n_domicilio": 5198,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v2.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 917270,
+     "n_domicilio": 4707,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v3.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999276,
+     "n_domicilio": 5240,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v5.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999262,
+     "n_domicilio": 5198,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v6.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999254,
+     "n_domicilio": 5226,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "santander_v7.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 999255,
+     "n_domicilio": 5046,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "sepomex.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "cp",
+     "cols": 5,
+     "cp_col": "cp",
+     "filas_totales": 155040,
+     "n_domicilio": 296,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "singula_cache.db",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "customers",
+     "cols": 7,
+     "cp_col": null,
+     "filas_totales": 89,
+     "via": "sin_direccion"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "telcel",
+     "cols": 50,
+     "cp_col": "cp",
+     "filas_totales": 9709461,
+     "n_domicilio": 67965,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel1_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 6819832,
+     "n_domicilio": 616,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel_master_v2.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "telcel_46m_proc",
+     "cols": 50,
+     "cp_col": "cp",
+     "filas_totales": 44649922,
+     "n_domicilio": 67965,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel_mexico_master.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 47,
+     "cp_col": "cp",
+     "filas_totales": 8610455,
+     "n_domicilio": 60356,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel_v2.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 6819832,
+     "n_domicilio": 616,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel_v3.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 21,
+     "cp_col": "cp",
+     "filas_totales": 44649922,
+     "n_domicilio": 67965,
+     "via": "cp:cp"
+    },
+    {
+     "esquema": "main",
+     "tabla": "telcel_46m_proc",
+     "cols": 51,
+     "cp_col": "cp",
+     "filas_totales": 44649922,
+     "n_domicilio": 67965,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  },
+  {
+   "archivo": "telcel_v4.duckdb",
+   "tablas": [
+    {
+     "esquema": "main",
+     "tabla": "personas",
+     "cols": 48,
+     "cp_col": "cp",
+     "filas_totales": 8610455,
+     "n_domicilio": 60356,
+     "via": "cp:cp"
+    }
+   ],
+   "error": null
+  }
+ ],
+ "segundos": 18.1
+}

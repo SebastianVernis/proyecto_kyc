@@ -1,0 +1,75 @@
+[cols] ['tipo_fuente', 'base', 'curp', 'nombre_completo', 'domicilio', 'num_ext_int', 'colonia', 'cp', 'telefono', 'rfc', 'municipio', 'estado', 'estado_origen', 'extra_zona_nombre', 'extra_numero_servicio', 'extra_agencia_nombre', 'extra_edad', 'extra_sexo', 'extra_entidad', 'extra_fecnaci']
+[total] 612,055 registros de las 21 fuentes
+[curp] validos=266,069 (228,801 CURP distintos) | malformados=58,766 | vacios=287,220
+[consolidado] 228,801 personas distintas por CURP
+  -> PERSONAS_OAXACA_JUAREZ.csv
+  -> SIN_CURP_OAXACA_JUAREZ.csv  (345,986 filas)
+[FIN] {"registros_totales": 612055, "curp_distintos": 228801, "personas_consolidadas": 228801, "segundos": 1.5}
+
+== POR BASE ==
+  padron                               filas= 223,582  curp= 218,639  sin_curp=  4,935
+  covid23_master                       filas= 106,186  curp=  18,875  sin_curp= 58,764
+  telcel_master_v2                     filas=  67,965  curp=       0  sin_curp= 67,965
+  telcel                               filas=  67,965  curp=       0  sin_curp= 67,965
+  telcel_mexico_master                 filas=  60,356  curp=       0  sin_curp= 60,356
+  cfe                                  filas=  29,013  curp=       0  sin_curp= 29,013
+  banorte_master                       filas=   7,696  curp=       0  sin_curp=  7,696
+  att                                  filas=   6,816  curp=       0  sin_curp=  6,816
+  citibanamex_master                   filas=   5,894  curp=       0  sin_curp=  5,894
+  santander_3_master                   filas=   5,240  curp=       0  sin_curp=  5,240
+  santander_6_master                   filas=   5,226  curp=       0  sin_curp=  5,226
+  santander_1_master                   filas=   5,198  curp=       0  sin_curp=  5,198
+  santander_5_master                   filas=   5,198  curp=       0  sin_curp=  5,198
+  hsbc_master                          filas=   5,146  curp=       0  sin_curp=  5,146
+  santander_7_master                   filas=   5,046  curp=       0  sin_curp=  5,046
+  santander_2_master                   filas=   4,707  curp=       0  sin_curp=  4,707
+  telcel1_master                       filas=     616  curp=       0  sin_curp=    616
+  hsbc_2_master                        filas=     170  curp=       0  sin_curp=    170
+  bancomer_master                      filas=      28  curp=       0  sin_curp=     28
+  amex_master                          filas=       7  curp=       0  sin_curp=      7
+
+== POR TIPO ==
+  padron           223,582
+  telco            203,718
+  covid             53,093
+  covid_personas    53,093
+  banco             49,556
+  cfe_titular       29,013
+
+== MULTI-FUENTE (personas por nº de bases) ==
+  2 base(s): 8,713
+  1 base(s): 220,088
+
+== TOP COLONIAS ==
+  CENTRO                                    21,753
+  CENTRO                                    20,035
+  COL CENTRO                                15,585
+  REFORMA                                   11,063
+  REFORMA                                   10,013
+  COL REFORMA                                8,077
+  COL VOLCANES                               7,058
+  OAXACA CENTRO                              5,517
+  COL PUEBLO NUEVO                           4,090
+  VOLCANES                                   3,716
+  FRACC EL ROSARIO                           3,371
+  SAN FELIPE DEL AGUA                        3,353
+  VOLCANES                                   3,177
+  COL CANDIANI                               3,131
+  COL REFORMA AGRARIA                        2,971
+
+== TOP CP ==
+    68000  77,178
+    68020  73,418
+    68140  38,958
+    68050  38,806
+    68010  36,505
+  68000      24,567
+    68120  23,992
+    68030  22,173
+    68150  21,659
+    68040  21,078
+  68020      20,226
+    68100  14,687
+    68274  14,639
+  68050      14,392
+    68130  13,354

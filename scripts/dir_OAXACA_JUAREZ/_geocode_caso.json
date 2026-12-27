@@ -1,0 +1,100 @@
+{
+ "HUERTA LOS PERALES 104, FRACC TRINIDAD DE LAS HUERTAS, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "SIETE DE ENERO, INFONAVIT 1 DE MAYO, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "CAOBA, INFONAVIT 1 DE MAYO, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "MARTIRES DE CHICAGO 711, FOVISSSTE, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0839022,
+  "lon": -96.7114921,
+  "display": "Boulevard Mártires de Chicago, INFONAVIT 1º de Mayo 1ª Etapa, Oaxaca de Juárez, Oaxaca, 68059, México",
+  "tipo": "primary",
+  "precision": "aprox"
+ },
+ "RUFO FIGUEROA, UNIDAD HABITACIONAL ISSSTE, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "ALMENDROS 721, REFORMA, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0724198,
+  "lon": -96.7138475,
+  "display": "Privada de Almendros, Colonia Reforma, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68050, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "HUERTA LOS PERALES 104, Trinidad de las Huertas, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "Trinidad de las Huertas, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0506655,
+  "lon": -96.7153621,
+  "display": "Avenida Trinidad de las Huertas, Oaxaca de Juárez, Oaxaca, 68120, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "SIETE DE ENERO, INFONAVIT 1ro. de Mayo, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "INFONAVIT 1ro. de Mayo, 68027, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0822243,
+  "lon": -96.7080471,
+  "display": "INFONAVIT 1º de Mayo 5ª Etapa, Oaxaca de Juárez, Oaxaca, 68028, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "CAOBA, INFONAVIT 1ro. de Mayo, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0815985,
+  "lon": -96.7086958,
+  "display": "Caoba, INFONAVT 1ro de Mayo 5ta Etapa, Oaxaca de Juárez, Oaxaca, 68050, México",
+  "tipo": "path",
+  "precision": "otra"
+ },
+ "RUFO FIGUEROA, ISSSTE, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "ISSSTE, 68024, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0844185,
+  "lon": -96.7220751,
+  "display": "Hospital ISSSTE, Matías Romero, Oaxaca de Juárez, Oaxaca, 68048, México",
+  "tipo": "bus_stop",
+  "precision": "otra"
+ },
+ "ALMENDROS 721, Reforma, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0724198,
+  "lon": -96.7138475,
+  "display": "Privada de Almendros, Colonia Reforma, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68050, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ }
+}

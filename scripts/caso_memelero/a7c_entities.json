@@ -1,0 +1,218 @@
+{
+ "objeto": "Caso Tuxtepec — verificación de páginas/perfiles",
+ "ts": "2026-10-17T22:33:41",
+ "runs": [
+  {
+   "id": "1381316491723323",
+   "etiqueta": "El Blog del Capo (página del expediente)",
+   "n": 1,
+   "seg": 3.0,
+   "error": [
+    {
+     "url": "https://www.facebook.com/1381316491723323",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.facebook.com/1381316491723323",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ]
+  },
+  {
+   "id": "61594823667553",
+   "etiqueta": "Perfil responsable 61594823667553",
+   "n": 1,
+   "seg": 3.7,
+   "error": [
+    {
+     "url": "https://www.facebook.com/61594823667553",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.facebook.com/61594823667553",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ]
+  },
+  {
+   "id": "100000391389136",
+   "etiqueta": "Perfil/página documentada (OCR)",
+   "n": 1,
+   "seg": 6.0,
+   "error": null,
+   "items": [
+    {
+     "facebookUrl": "https://www.facebook.com/100000391389136",
+     "categories": [],
+     "info": [],
+     "messenger": null,
+     "title": "Uzeir Rustamoff (@RustamoV) • Facebook, Connect with friends",
+     "pageId": "100000391389136",
+     "pageName": "RustamoV",
+     "pageUrl": "https://www.facebook.com/100000391389136",
+     "websites": [],
+     "personalProfile": {
+      "name": "Uzeir Rustamoff",
+      "gender": "MALE",
+      "profilePhoto": null,
+      "profilePicLarge": "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-1/464033216_8778135582209401_1430395164975420834_n.jpg?stp=c79.0.439.439a_dst-jpg_tt6&cstp=mx439x439&ctp=s200x200&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_ohc=uO_PBrd7bpYQ7kNvwETlr_d&_nc_oc=AdrrHP4_ZMmDzm7V2z94BWIQmo50FU-ipNoq95ZCvv6HBTaigsVl7sTp86FMNWUNVsUhORQNHnK_lUofeJFaxU9n&_nc_zt=24&_nc_ht=scontent-mia3-3.xx&_nc_gid=Tcj7Vp7mJQ0_9QExaBTSXw&_nc_ss=70289&oh=00_AQO_tdpQMkl89qIs6BI9r3JUjhbTS4Ot3jgqSo1PKJ3X4g&oe=6ADA326E",
+      "profilePicMedium": "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-1/464033216_8778135582209401_1430395164975420834_n.jpg?stp=c79.0.439.439a_dst-jpg_tt6&cstp=mx439x439&ctp=s148x148&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_ohc=uO_PBrd7bpYQ7kNvwETlr_d&_nc_oc=AdrrHP4_ZMmDzm7V2z94BWIQmo50FU-ipNoq95ZCvv6HBTaigsVl7sTp86FMNWUNVsUhORQNHnK_lUofeJFaxU9n&_nc_zt=24&_nc_ht=scontent-mia3-3.xx&_nc_gid=Tcj7Vp7mJQ0_9QExaBTSXw&_nc_ss=70289&oh=00_AQO_tdpQMkl89qIs6BI9r3JUjhbTS4Ot3jgqSo1PKJ3X4g&oe=6ADA326E",
+      "profilePicSmall": "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-1/464033216_8778135582209401_1430395164975420834_n.jpg?stp=c79.0.439.439a_dst-jpg_tt6&cstp=mx439x439&ctp=s100x100&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_ohc=uO_PBrd7bpYQ7kNvwETlr_d&_nc_oc=AdrrHP4_ZMmDzm7V2z94BWIQmo50FU-ipNoq95ZCvv6HBTaigsVl7sTp86FMNWUNVsUhORQNHnK_lUofeJFaxU9n&_nc_zt=24&_nc_ht=scontent-mia3-3.xx&_nc_gid=Tcj7Vp7mJQ0_9QExaBTSXw&_nc_ss=70289&oh=00_AQO_tdpQMkl89qIs6BI9r3JUjhbTS4Ot3jgqSo1PKJ3X4g&oe=6ADA326E"
+     },
+     "coverPhotoUrl": "https://scontent-mia5-1.xx.fbcdn.net/v/t39.30808-6/571133616_25118082841121416_2864929609789166814_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1280&ctp=s960x960&_nc_cat=104&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=YOTegiyaOE0Q7kNvwFMahRB&_nc_oc=Adou4L6b2k2ZpI0x5Xp3LBv0dp_hGQkvxKWtyXadXzordX49m-K5Zm9BdIZ5R8zAuUlErFaraXvciSDN_jPoDKTz&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&_nc_gid=Tcj7Vp7mJQ0_9QExaBTSXw&_nc_ss=70289&oh=00_AQO6SRQtOGHlQ4Qhu6XCP4ZY58m3Ogg7T45SFcO82tD9JQ&oe=6ADA2FCC",
+     "additionalProperties": {
+      "messenger": null,
+      "coverPhotoUrl": "https://scontent-mia5-1.xx.fbcdn.net/v/t39.30808-6/571133616_25118082841121416_2864929609789166814_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1280&ctp=s960x960&_nc_cat=104&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=YOTegiyaOE0Q7kNvwFMahRB&_nc_oc=Adou4L6b2k2ZpI0x5Xp3LBv0dp_hGQkvxKWtyXadXzordX49m-K5Zm9BdIZ5R8zAuUlErFaraXvciSDN_jPoDKTz&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&_nc_gid=Tcj7Vp7mJQ0_9QExaBTSXw&_nc_ss=70289&oh=00_AQO6SRQtOGHlQ4Qhu6XCP4ZY58m3Ogg7T45SFcO82tD9JQ&oe=6ADA2FCC"
+     },
+     "facebookId": "100000391389136"
+    }
+   ]
+  },
+  {
+   "id": "1383423591510549",
+   "etiqueta": "Perfil/página documentada (OCR)",
+   "n": 1,
+   "seg": 3.5,
+   "error": [
+    {
+     "url": "https://www.facebook.com/1383423591510549",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.facebook.com/1383423591510549",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ]
+  },
+  {
+   "id": "1325966947268771",
+   "etiqueta": "Perfil/página documentada (OCR)",
+   "n": 1,
+   "seg": 12.0,
+   "error": null,
+   "items": [
+    {
+     "facebookUrl": "https://www.facebook.com/1325966947268771",
+     "categories": [
+      "Page",
+      "Media"
+     ],
+     "info": [
+      "La Molienda. 6 followers",
+      "128 talking about this. Media"
+     ],
+     "likes": 0,
+     "messenger": null,
+     "title": "La Molienda",
+     "pageId": "61594764597036",
+     "pageName": "La-Molienda",
+     "pageUrl": "https://www.facebook.com/1325966947268771",
+     "websites": [],
+     "rating": "Not yet rated (0 reviews)",
+     "followers": 6,
+     "followings": 0,
+     "profilePictureUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/820525998_122095287021492153_1096230854737125865_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=FAW7JOSNnKcQ7kNvwFGK-UL&_nc_oc=Adokhh7IEwJbLCXs4bab3M7_jgaOF0ymd41BAKzNWC38eES6RyCAxag0d4YQKg7hBZxOm66JFWJhkQ2XLduAgQXN&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=KjUxhcC8MUCqHCwTtBulzA&_nc_ss=73289&oh=00_AQMgIG8tFjT9IKA3tsSEfMerdrV9VtO9RbISj4IzvP0VsQ&oe=6ADA3A69",
+     "coverPhotoUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/820459079_122095287459492153_3151072599198260632_n.png?stp=dst-png&cstp=mx2056x765&ctp=p720x720&_nc_cat=109&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Fpp2wo7tN2MQ7kNvwE5Uf8t&_nc_oc=Adr9rBA8YZg1qjkVB9o06spkw2B8ypsyIh2pVQ_qH_RR4fG_3TPi6lfirlKjMoKi3gSRlfuRU2TOS4OG7OZUqcj3&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=Ez2Bf_04bDc9LafWLy1cZA&_nc_ss=73289&oh=00_AQO4VlLZ26_PvG916uUX9FYg_UVzQh_OiUup3H97uRVT6A&oe=6ADA10AB",
+     "profilePhoto": "https://www.facebook.com/photo/?fbid=122095287069492153&set=a.122095279611492153",
+     "ratingCount": 0,
+     "category": "Media",
+     "ratings": "Not yet rated (0 reviews)",
+     "creation_date": "September 22",
+     "ad_status": "This Page isn't currently running ads.",
+     "additionalProperties": {
+      "messenger": null,
+      "profilePictureUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/820525998_122095287021492153_1096230854737125865_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=FAW7JOSNnKcQ7kNvwFGK-UL&_nc_oc=Adokhh7IEwJbLCXs4bab3M7_jgaOF0ymd41BAKzNWC38eES6RyCAxag0d4YQKg7hBZxOm66JFWJhkQ2XLduAgQXN&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=KjUxhcC8MUCqHCwTtBulzA&_nc_ss=73289&oh=00_AQMgIG8tFjT9IKA3tsSEfMerdrV9VtO9RbISj4IzvP0VsQ&oe=6ADA3A69",
+      "coverPhotoUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/820459079_122095287459492153_3151072599198260632_n.png?stp=dst-png&cstp=mx2056x765&ctp=p720x720&_nc_cat=109&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Fpp2wo7tN2MQ7kNvwE5Uf8t&_nc_oc=Adr9rBA8YZg1qjkVB9o06spkw2B8ypsyIh2pVQ_qH_RR4fG_3TPi6lfirlKjMoKi3gSRlfuRU2TOS4OG7OZUqcj3&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=Ez2Bf_04bDc9LafWLy1cZA&_nc_ss=73289&oh=00_AQO4VlLZ26_PvG916uUX9FYg_UVzQh_OiUup3H97uRVT6A&oe=6ADA10AB",
+      "category": "Media",
+      "ratings": "Not yet rated (0 reviews)",
+      "ad_status": "This Page isn't currently running ads."
+     },
+     "facebookId": "61594764597036",
+     "pageAdLibrary": {
+      "id": "1325966947268771",
+      "pamv_comms_data": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "1364679346728085",
+   "etiqueta": "Perfil/página documentada (OCR)",
+   "n": 1,
+   "seg": 4.7,
+   "error": [
+    {
+     "url": "https://www.facebook.com/1364679346728085",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.facebook.com/1364679346728085",
+     "error": "not_available",
+     "errorDescription": "This content isn't available because the owner only shared it with a small group of people or changed who can see it, or it's been deleted."
+    }
+   ]
+  },
+  {
+   "id": "100066927231556",
+   "etiqueta": "Perfil/página documentada (OCR)",
+   "n": 1,
+   "seg": 7.8,
+   "error": null,
+   "items": [
+    {
+     "facebookUrl": "https://www.facebook.com/100066927231556",
+     "categories": [
+      "Page",
+      "Community"
+     ],
+     "info": [
+      "Зеленый чай ❶❽+. 543 followers. Секс и виски, кокс карибский"
+     ],
+     "likes": 0,
+     "messenger": null,
+     "title": "Зеленый чай ❶❽+",
+     "pageId": "100066927231556",
+     "pageName": "ZelenyjCaj",
+     "pageUrl": "https://www.facebook.com/100066927231556",
+     "intro": "Секс и виски, кокс карибский",
+     "websites": [],
+     "followers": 543,
+     "followings": 4,
+     "profilePictureUrl": "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-1/308130312_425041549736749_2825335278757959477_n.jpg?stp=dst-jpg_tt6&cstp=mx337x343&ctp=p200x200&_nc_cat=110&ccb=1-7&_nc_sid=f907e8&_nc_ohc=z_MUGTEmotsQ7kNvwHtxMyw&_nc_oc=AdpwvKXS1dtMhPtQwKyFBWlocK-jrKVF1MLchNgkkvzPz8KFf1oAkNXkysV7Ivjghx_NS9HmTiM5ev55JXCSq8fa&_nc_zt=24&_nc_ht=scontent-mia3-1.xx&_nc_gid=QOBZz7SxjpOnnUdwSoQHpQ&_nc_ss=70289&oh=00_AQNKM2suojydypyVThEZ1lOhGdYXmETsif0BVXnRThQjKQ&oe=6ADA2047",
+     "coverPhotoUrl": "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/479642515_949319987308900_2379232840998396683_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x768&ctp=s960x960&_nc_cat=110&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=ladrB2--apUQ7kNvwG0UBj4&_nc_oc=AdrMG9ZTBlwoiIz3WJQNamSsZKrqW8w0UWyLNTrjiCebdxXi8id8SBo6Y-waS2EdSxI7no4tkvixciDE1UU37keK&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=z9HT3ISzR4NZgblITqA3SQ&_nc_ss=70289&oh=00_AQNpl6_mvCW6d_mWk5hHjD89Q80HVk7o-yUqtxD-KgGkGw&oe=6ADA1BAD",
+     "profilePhoto": "https://www.facebook.com/photo/?fbid=425041556403415&set=a.425041516403419",
+     "category": "Community",
+     "creation_date": "December 2, 2012",
+     "ad_status": "This Page isn't currently running ads.",
+     "additionalProperties": {
+      "messenger": null,
+      "profilePictureUrl": "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-1/308130312_425041549736749_2825335278757959477_n.jpg?stp=dst-jpg_tt6&cstp=mx337x343&ctp=p200x200&_nc_cat=110&ccb=1-7&_nc_sid=f907e8&_nc_ohc=z_MUGTEmotsQ7kNvwHtxMyw&_nc_oc=AdpwvKXS1dtMhPtQwKyFBWlocK-jrKVF1MLchNgkkvzPz8KFf1oAkNXkysV7Ivjghx_NS9HmTiM5ev55JXCSq8fa&_nc_zt=24&_nc_ht=scontent-mia3-1.xx&_nc_gid=QOBZz7SxjpOnnUdwSoQHpQ&_nc_ss=70289&oh=00_AQNKM2suojydypyVThEZ1lOhGdYXmETsif0BVXnRThQjKQ&oe=6ADA2047",
+      "coverPhotoUrl": "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/479642515_949319987308900_2379232840998396683_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x768&ctp=s960x960&_nc_cat=110&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=ladrB2--apUQ7kNvwG0UBj4&_nc_oc=AdrMG9ZTBlwoiIz3WJQNamSsZKrqW8w0UWyLNTrjiCebdxXi8id8SBo6Y-waS2EdSxI7no4tkvixciDE1UU37keK&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=z9HT3ISzR4NZgblITqA3SQ&_nc_ss=70289&oh=00_AQNpl6_mvCW6d_mWk5hHjD89Q80HVk7o-yUqtxD-KgGkGw&oe=6ADA1BAD",
+      "category": "Community",
+      "ad_status": "This Page isn't currently running ads."
+     },
+     "facebookId": "100066927231556",
+     "pageAdLibrary": {
+      "id": "356130344483170",
+      "pamv_comms_data": null
+     }
+    }
+   ]
+  }
+ ]
+}

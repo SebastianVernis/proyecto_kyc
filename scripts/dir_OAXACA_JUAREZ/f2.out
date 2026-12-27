@@ -1,0 +1,44 @@
+[CP] 63 CPs objetivo
+-- padron.duckdb [padron]
+  OK padron.duckdb.padron: 223,582 filas -> padron__padron.csv  (16.4s)
+-- covid23_master.duckdb [covid]
+  OK covid23_master.duckdb.covid_clinico: 53,093 filas -> covid23_master__covid_clinico.csv  (13.5s)
+-- covid23_master.duckdb [covid_personas]
+  OK covid23_master.duckdb.personas: 53,093 filas -> covid23_master__personas.csv  (13.6s)
+-- telcel.duckdb [telco]
+  OK telcel.duckdb.telcel: 67,965 filas -> telcel__telcel.csv  (0.3s)
+-- telcel_master_v2.duckdb [telco]
+  OK telcel_master_v2.duckdb.telcel_46m_proc: 67,965 filas -> telcel_master_v2__telcel_46m_proc.csv  (18.7s)
+-- telcel_mexico_master.duckdb [telco]
+  OK telcel_mexico_master.duckdb.personas: 60,356 filas -> telcel_mexico_master__personas.csv  (0.3s)
+-- telcel1_master.duckdb [telco]
+  OK telcel1_master.duckdb.personas: 616 filas -> telcel1_master__personas.csv  (0.2s)
+-- banorte_master.duckdb [banco]
+  OK banorte_master.duckdb.personas: 7,696 filas -> banorte_master__personas.csv  (0.1s)
+-- citibanamex_master.duckdb [banco]
+  OK citibanamex_master.duckdb.personas: 5,894 filas -> citibanamex_master__personas.csv  (1.0s)
+-- hsbc_master.duckdb [banco]
+  OK hsbc_master.duckdb.personas: 5,146 filas -> hsbc_master__personas.csv  (0.1s)
+-- hsbc_2_master.duckdb [banco]
+  OK hsbc_2_master.duckdb.personas: 170 filas -> hsbc_2_master__personas.csv  (0.0s)
+-- bancomer_master.duckdb [banco]
+  OK bancomer_master.duckdb.personas: 28 filas -> bancomer_master__personas.csv  (0.0s)
+-- amex_master.duckdb [banco]
+  OK amex_master.duckdb.personas: 7 filas -> amex_master__personas.csv  (0.0s)
+-- santander_1_master.duckdb [banco]
+  OK santander_1_master.duckdb.personas: 5,198 filas -> santander_1_master__personas.csv  (0.1s)
+-- santander_2_master.duckdb [banco]
+  OK santander_2_master.duckdb.personas: 4,707 filas -> santander_2_master__personas.csv  (0.1s)
+-- santander_3_master.duckdb [banco]
+  OK santander_3_master.duckdb.personas: 5,240 filas -> santander_3_master__personas.csv  (0.4s)
+-- santander_5_master.duckdb [banco]
+  OK santander_5_master.duckdb.personas: 5,198 filas -> santander_5_master__personas.csv  (0.1s)
+-- santander_6_master.duckdb [banco]
+  OK santander_6_master.duckdb.personas: 5,226 filas -> santander_6_master__personas.csv  (0.4s)
+-- santander_7_master.duckdb [banco]
+  OK santander_7_master.duckdb.personas: 5,046 filas -> santander_7_master__personas.csv  (0.1s)
+-- att.duckdb [telco]
+  ?? att.duckdb.att: sin columna de CP -> se omite
+-- cfe.duckdb [cfe_titular]
+  OK cfe.duckdb.medidores: 29,013 filas -> cfe__medidores.csv  (11.5s)
+[FIN extraccion] 77.8s

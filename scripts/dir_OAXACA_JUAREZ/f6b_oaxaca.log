@@ -1,0 +1,54 @@
+=== 1. PADRON — ILIANA HERRERA ===
+   padron ILIANA HERRERA en Oaxaca                     3 filas
+
+=== 2. COVID — ILIANA HERRERA en Oaxaca ===
+   covid ILIANA HERRERA Oaxaca                         1 filas
+
+=== 3. TELCO / BANCA — ILIANA HERRERA con domicilio en 68xxx ===
+   telcel v1 [68xxx]                              ERROR Binder Error: Referenced column "curp" not found in FROM clause!
+Candidate bindings: "ciudad", "cuenta", "numero", "cp", "tc"
+
+LINE 2:           select nombre1,nombre2,rfc,curp,domicilio,numero,interior,colonia,ciudad,edo,cp,telefono...
+                                             ^
+   telcel v1 [Oaxaca-edo]                         ERROR Binder Error: Referenced column "curp" not found in FROM clause!
+Candidate bindings: "ciudad", "cuenta", "numero", "cp", "tc"
+
+LINE 2:           select nombre1,nombre2,rfc,curp,domicilio,numero,interior,colonia,ciudad,edo,cp,telefono...
+                                             ^
+   telcel 46m [68xxx]                             ERROR Binder Error: Referenced column "curp" not found in FROM clause!
+Candidate bindings: "ciudad", "cuenta", "numero", "cp", "tc"
+
+LINE 2:           select nombre1,nombre2,rfc,curp,domicilio,numero,interior,colonia,ciudad,edo,cp,telefono...
+                                             ^
+   telcel 46m [Oaxaca-edo]                        ERROR Binder Error: Referenced column "curp" not found in FROM clause!
+Candidate bindings: "ciudad", "cuenta", "numero", "cp", "tc"
+
+LINE 2:           select nombre1,nombre2,rfc,curp,domicilio,numero,interior,colonia,ciudad,edo,cp,telefono...
+                                             ^
+   telcel mx [68xxx]                                   2 filas
+   telcel mx [Oaxaca-edo]                              2 filas
+   telcel1 [68xxx]                                     0 filas
+   telcel1 [Oaxaca-edo]                                0 filas
+   banorte [68xxx]                                     0 filas
+   banorte [Oaxaca-edo]                                0 filas
+   citibanamex [68xxx]                                 0 filas
+   citibanamex [Oaxaca-edo]                            0 filas
+   hsbc [68xxx]                                        0 filas
+   hsbc [Oaxaca-edo]                                   0 filas
+   bancomer [68xxx]                                    0 filas
+   bancomer [Oaxaca-edo]                               0 filas
+   amex [68xxx]                                        0 filas
+   amex [Oaxaca-edo]                                   0 filas
+
+=== 4. CFE — titular HERRERA ... ILIANA ===
+   cfe titular HERRERA+ILIANA                         88 filas
+
+=== 5. ATT — ILIANA HERRERA ===
+   att ILIANA HERRERA (nacional)                       6 filas
+
+=== 6. RUSTAMOFF / RUSTAMOV ===
+   padron                                              6 filas
+   imss_seg                                            2 filas
+   covid                                               6 filas
+
+[FIN] 76.4s

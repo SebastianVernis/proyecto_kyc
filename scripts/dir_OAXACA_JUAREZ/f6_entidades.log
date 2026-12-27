@@ -1,0 +1,31 @@
+=== A. Nombres en los CP del dossier (68043 / 68050) ===
+   CP 68043: 373 registros | con HERRERA=0 | con ILIANA/LLANA=2
+   CP 68050: 53,198 registros | con HERRERA=352 | con ILIANA/LLANA=224
+
+=== B. Búsqueda 'ILIANA HERRERA' ===
+   padron (CP 68043+68050)                    0
+   padron (todo el pais)                      255
+   -> detalle: 60 filas
+
+=== C. 'HERRERA' + ILIANA en otras fuentes ===
+   covid clinico                              75
+   covid personas                             75
+   telcel 46m                                 140
+   telcel mx                                  27
+   telcel v1                                  33
+   banorte                                    10
+   citibanamex                                9
+   hsbc                                       0
+   att                                        6
+   cfe titulares                              88
+
+=== D. Uzeir Rustamoff / Rustamov ===
+   padron                                     RUSTAM       6
+   imss segmentacion                          RUSTAM       2
+   covid clinico                              RUSTAM       6
+
+=== E. 'MOLIENDA' como titular (CFE / patron) ===
+   cfe titulares                              MOLIENDA     78
+   imss patron                                MOLIENDA     1,510
+
+[FIN] 10.9s

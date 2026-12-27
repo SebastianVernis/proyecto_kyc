@@ -1,0 +1,24 @@
+-> persona: ['Janeth Iliana Herrera Flores', 'llana Herrera']  …
+   persona: 26 item(s) en 147.0s 
+-> pagina: ['El Blog del Capo']  …
+   pagina: 13 item(s) en 61.2s 
+
+JSON -> /mnt/disco2/projects/kyc/proyecto_kyc/scripts/dir_OAXACA_JUAREZ/f13b_apify_social.json
+== persona (26 items)
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "askfm", "socialProfileUrl": null}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "discord", "socialProfileUrl": null}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "facebook", "socialProfileUrl": "https://www.facebook.com/chikititayaz"}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "github", "socialProfileUrl": "https://github.com/jamieherrera"}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "instagram", "socialProfileUrl": "https://www.instagram.com/p"}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "linkedin", "socialProfileUrl": "https://www.linkedin.com/in/janeth-herrera"}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "medium", "socialProfileUrl": null}
+    {"inputProfileName": "Janeth Iliana Herrera Flores", "social": "pinterest", "socialProfileUrl": "https://www.pinterest.com/edithjanethflor/"}
+== pagina (13 items)
+    {"inputProfileName": "El Blog del Capo", "social": "askfm", "socialProfileUrl": null}
+    {"inputProfileName": "El Blog del Capo", "social": "discord", "socialProfileUrl": null}
+    {"inputProfileName": "El Blog del Capo", "social": "facebook", "socialProfileUrl": "https://www.facebook.com/caffe.del.capo.2024"}
+    {"inputProfileName": "El Blog del Capo", "social": "github", "socialProfileUrl": "https://github.com/topics"}
+    {"inputProfileName": "El Blog del Capo", "social": "instagram", "socialProfileUrl": null}
+    {"inputProfileName": "El Blog del Capo", "social": "linkedin", "socialProfileUrl": null}
+    {"inputProfileName": "El Blog del Capo", "social": "medium", "socialProfileUrl": null}
+    {"inputProfileName": "El Blog del Capo", "social": "pinterest", "socialProfileUrl": "https://www.pinterest.com/ilcapo66/"}

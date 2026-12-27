@@ -1,0 +1,63 @@
+{
+ "objeto": "Memelero Oaxaqueño",
+ "consultas": {
+  "FB · búsqueda de la página": {
+   "actor": "facebook-search",
+   "n": 1,
+   "seg": 2.0,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  "FB · perfiles con ese nombre": {
+   "actor": "facebook-user-search",
+   "n": 2,
+   "seg": 117.6,
+   "error": null,
+   "items": [
+    {
+     "name": "Memelero Oaxaqueño",
+     "profileImage": "https://scontent.fdoh6-2.fna.fbcdn.net/v/t39.30808-1/810557201_122098533783480453_4772476558135615742_n.jpg?stp=c0.120.720.720a_dst-jpg_tt6&cstp=mx720x720&ctp=s200x200&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_ohc=j35k1uU59EoQ7kNvwEa5iHU&_nc_oc=AdpaRSbV7BVQV9Mdea-AYmhEVFKH8arZbwBqzBuca2stFt98LQzfywNExdSnVeKCJFDjOVeeoAH-iiK3wZuKP4eA&_nc_zt=24&_nc_ht=scontent.fdoh6-2.fna&_nc_gid=KAqLW-TJCjibg_bkTR_YiA&_nc_ss=78289&oh=00_AQM3JNpMV1HD8Hhn2wA7MwO2P9TTWS5ou9L1E-OXyEFaNA&oe=6ADA0D69&f=.jpg",
+     "images": [],
+     "userId": "61594413600249",
+     "profileUrl": "https://www.facebook.com/profile.php?id=61594413600249",
+     "userData": []
+    },
+    {
+     "name": "Memelero Oaxaqueño  (Memelero)",
+     "profileImage": null,
+     "images": [],
+     "userId": "100087551287379",
+     "profileUrl": "https://www.facebook.com/profile.php?id=100087551287379",
+     "userData": []
+    }
+   ]
+  },
+  "13 redes · Memelero Oaxaqueño": {
+   "actor": "social-media-finder",
+   "n": 1,
+   "seg": 0.1,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.socials.3 must be equal to one of the allowed values: \\\"askfm\\\", \\\"discord\\\", \\\"facebook\\\", \\\"github\\\", \\\"instagram\\\", \\\"linkedin\\\", \\\"medium\\\", \\\"pinterest\\\", \\\"steam\\\", \\\"threads\\\", \\\"tiktok\\\", \\\"twitch\\\", \\\"youtube\\\"\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.socials.3 must be equal to one of the allowed values: \\\"askfm\\\", \\\"discord\\\", \\\"facebook\\\", \\\"github\\\", \\\"instagram\\\", \\\"linkedin\\\", \\\"medium\\\", \\\"pinterest\\\", \\\"steam\\\", \\\"threads\\\", \\\"tiktok\\\", \\\"twitch\\\", \\\"youtube\\\"\"\n  }\n}"
+    }
+   ]
+  }
+ }
+}

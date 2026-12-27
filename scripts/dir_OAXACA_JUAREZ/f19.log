@@ -1,0 +1,26 @@
+gasto Apify antes: $0.1992
+
+-> reel  (apify~facebook-reels-scraper)  límite=5
+   1 item(s) en 3.9s
+
+-> reacciones  (apify~facebook-posts-scraper)  límite=3
+   1 item(s) en 3.2s
+
+-> comentarios  (apify~facebook-comments-scraper)  límite=200
+   77 item(s) en 33.2s
+
+-> pagina  (apify~facebook-posts-scraper)  límite=30
+   10 item(s) en 59.3s
+
+-> ads  (apify~facebook-ads-scraper)  límite=25
+   ERROR en 0.3s: {"error": "HTTPError: HTTP Error 400: Bad Request"}
+
+gasto Apify después: $0.45
+
+=== RESUMEN ===
+  reel            1 items     3.9s  ok
+  reacciones      1 items     3.2s  ok
+  comentarios    77 items    33.2s  ok
+  pagina         10 items    59.3s  ok
+  ads             0 items     0.3s  ERROR: HTTPError: HTTP Error 400: Bad Request
+gastado: 0.2508

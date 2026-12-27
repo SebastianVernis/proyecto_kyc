@@ -1,0 +1,17 @@
+-> leyendo saldo CheckID (no consume créditos) …
+   saldo: {"exitoso": true, "codigoError": null, "error": null, "resultado": 0}
+   créditos interpretados: 1
+-> consultando /Busqueda (CURP + RFC) …
+
+JSON -> /mnt/disco2/projects/kyc/proyecto_kyc/scripts/dir_OAXACA_JUAREZ/f15_fiscal.json
+   exitoso: false
+   codigo_error: "E901"
+   error: "Lo sentimos, tus consultas se han agotado. Actualiza tu plan para realizar más consultas."
+   rfc: null
+   razon_social: null
+   rfc_valido: null
+   nss: null
+   codigo_postal: null
+   regimen_fiscal: null
+   estado_69_69b: {}
+   busqueda_por: "rfc"

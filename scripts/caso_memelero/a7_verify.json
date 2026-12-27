@@ -1,0 +1,861 @@
+{
+ "objeto": "Memelero Oaxaqueño — verificación",
+ "ts": "2026-10-17T22:23:58",
+ "runs": [
+  {
+   "etiqueta": "FB página",
+   "actor": "apify~facebook-pages-scraper",
+   "query": "memelero.oaxaqueno",
+   "n": 1,
+   "seg": 8.8,
+   "error": null,
+   "items": [
+    {
+     "facebookUrl": "https://www.facebook.com/memelero.oaxaqueno/",
+     "categories": [
+      "Profile",
+      "Digital creator"
+     ],
+     "info": [
+      "Memelero Oaxaqueño is on Facebook. Join Facebook to connect with Memelero Oaxaqueño and others you may know. Facebook gives people the power to share and..."
+     ],
+     "likes": 0,
+     "messenger": null,
+     "title": "Memelero Oaxaqueño (@memelero.oaxaqueno) • Facebook, Connect with friends",
+     "pageId": "100087551287379",
+     "pageName": "memelero.oaxaqueno",
+     "pageUrl": "https://www.facebook.com/memelero.oaxaqueno/",
+     "intro": "Información-memes-noticias-publicidad y críticas maquiavélicas a políticos oaxaqueños de los tiempos.",
+     "websites": [
+      "https://www.instagram.com/memelero_oaxaqueno"
+     ],
+     "WORK": "Lavo los baños at Antipsiquiatria",
+     "EDUCATION": "Studied at UABJO",
+     "CURRENT_CITY": "Lives in Oaxaca City",
+     "HOMETOWN": "From Tomatlán",
+     "RELATIONSHIP": "Engaged",
+     "alternativeSocialMedia": "https://www.instagram.com/memelero_oaxaqueno",
+     "followers": 36000,
+     "followings": 367,
+     "coverPhotoUrl": "https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/476652681_603663772561994_3452695545957779907_n.jpg?stp=dst-jpg_tt6&cstp=mx855x444&ctp=s855x444&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=GX7ZnGf_lCUQ7kNvwHvqZGn&_nc_oc=AdrTO0w4Ndr9EGfWyNKHYnL6lcMzyKWllf3CUD41z1vS-QGpou-Wm6m2jeU_W2aJ6oypPbVZRmFFn-Vsyt194liz&_nc_zt=23&_nc_ht=scontent-mia3-2.xx&_nc_gid=2TNS96gfZmAQ4C9KB4FGhA&_nc_ss=7f20f&oh=00_AQNWWMtJQYawZaSkVRToD9Ql5IAru4NJI_WgqPim6LII2g&oe=6ADA0F99",
+     "profilePhoto": "https://www.facebook.com/photo/?fbid=615348938060144&set=a.102880032640373",
+     "work": "Antipsiquiatria and works at Creador y Administrador",
+     "education": "Studied at UABJO",
+     "current_city": "Lives in Oaxaca City",
+     "hometown": "From Tomatlán",
+     "relationship": {
+      "text": "Engaged",
+      "urls": []
+     },
+     "creation_date": null,
+     "ad_status": null,
+     "additionalProperties": {
+      "messenger": null,
+      "WORK": "Lavo los baños at Antipsiquiatria",
+      "EDUCATION": "Studied at UABJO",
+      "CURRENT_CITY": "Lives in Oaxaca City",
+      "HOMETOWN": "From Tomatlán",
+      "RELATIONSHIP": "Engaged",
+      "alternativeSocialMedia": "https://www.instagram.com/memelero_oaxaqueno",
+      "coverPhotoUrl": "https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/476652681_603663772561994_3452695545957779907_n.jpg?stp=dst-jpg_tt6&cstp=mx855x444&ctp=s855x444&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=GX7ZnGf_lCUQ7kNvwHvqZGn&_nc_oc=AdrTO0w4Ndr9EGfWyNKHYnL6lcMzyKWllf3CUD41z1vS-QGpou-Wm6m2jeU_W2aJ6oypPbVZRmFFn-Vsyt194liz&_nc_zt=23&_nc_ht=scontent-mia3-2.xx&_nc_gid=2TNS96gfZmAQ4C9KB4FGhA&_nc_ss=7f20f&oh=00_AQNWWMtJQYawZaSkVRToD9Ql5IAru4NJI_WgqPim6LII2g&oe=6ADA0F99",
+      "work": "Antipsiquiatria and works at Creador y Administrador",
+      "education": "Studied at UABJO",
+      "current_city": "Lives in Oaxaca City",
+      "hometown": "From Tomatlán",
+      "relationship": {
+       "text": "Engaged",
+       "urls": []
+      },
+      "ad_status": null
+     },
+     "facebookId": "100087551287379"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB perfil: René Reyes JR",
+   "actor": "facebook-user-search",
+   "query": "René Reyes JR",
+   "n": 1,
+   "seg": 150.2,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: FLaGcrJNpzjWHZGTl, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: FLaGcrJNpzjWHZGTl, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB perfil: Abigail Torres",
+   "actor": "facebook-user-search",
+   "query": "Abigail Torres",
+   "n": 1,
+   "seg": 150.7,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: hegWEbC0FiCTqbMAu, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: hegWEbC0FiCTqbMAu, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB perfil: Romeo Zúñiga",
+   "actor": "facebook-user-search",
+   "query": "Romeo Zúñiga",
+   "n": 1,
+   "seg": 150.2,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: HxfrXnB5zO0gHZwzY, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: HxfrXnB5zO0gHZwzY, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB perfil: Memelero Oaxaqueño",
+   "actor": "facebook-user-search",
+   "query": "Memelero Oaxaqueño",
+   "n": 0,
+   "seg": 19.0,
+   "error": null,
+   "items": []
+  },
+  {
+   "etiqueta": "FB página/entidad: El Blog del Capo",
+   "actor": "facebook-search",
+   "query": "El Blog del Capo",
+   "n": 1,
+   "seg": 2.4,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Sol Villegas",
+   "actor": "facebook-search",
+   "query": "Sol Villegas",
+   "n": 1,
+   "seg": 1.7,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Cuentos de la Cuarta",
+   "actor": "facebook-search",
+   "query": "Cuentos de la Cuarta",
+   "n": 1,
+   "seg": 2.1,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: La Molienda",
+   "actor": "facebook-search",
+   "query": "La Molienda",
+   "n": 1,
+   "seg": 1.7,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Gaby Delgado",
+   "actor": "facebook-search",
+   "query": "Gaby Delgado",
+   "n": 1,
+   "seg": 1.9,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Fernando Huerta",
+   "actor": "facebook-search",
+   "query": "Fernando Huerta",
+   "n": 1,
+   "seg": 1.8,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Revista El Memelero Oaxaqueño",
+   "actor": "facebook-search",
+   "query": "Revista El Memelero Oaxaqueño",
+   "n": 1,
+   "seg": 1.6,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: clubmemeleros",
+   "actor": "facebook-search",
+   "query": "clubmemeleros",
+   "n": 1,
+   "seg": 1.7,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Salomón Jara",
+   "actor": "facebook-search",
+   "query": "Salomón Jara",
+   "n": 1,
+   "seg": 1.6,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Claudia Sheinbaum",
+   "actor": "facebook-search",
+   "query": "Claudia Sheinbaum",
+   "n": 1,
+   "seg": 1.8,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: Morena Oaxaca",
+   "actor": "facebook-search",
+   "query": "Morena Oaxaca",
+   "n": 1,
+   "seg": 1.7,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "FB página/entidad: INE",
+   "actor": "facebook-search",
+   "query": "INE",
+   "n": 1,
+   "seg": 1.6,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  },
+  {
+   "etiqueta": "13 redes: René Reyes JR",
+   "actor": "social-media-finder",
+   "query": "René Reyes JR",
+   "n": 13,
+   "seg": 74.8,
+   "error": null,
+   "items": [
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/renereyes0203"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "github",
+     "socialProfileUrl": "https://github.com/robertreyesjr"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "instagram",
+     "socialProfileUrl": "https://www.instagram.com/jrreyes7"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "linkedin",
+     "socialProfileUrl": "https://www.linkedin.com/in/rene-reyes-jr-51781476"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "medium",
+     "socialProfileUrl": "https://medium.com/@rene42945"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "pinterest",
+     "socialProfileUrl": "https://www.pinterest.com/renereyes5095/"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "steam",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "tiktok",
+     "socialProfileUrl": "https://www.tiktok.com/@eldoblerre_renereyes"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "twitch",
+     "socialProfileUrl": "https://www.twitch.tv/renee"
+    },
+    {
+     "inputProfileName": "René Reyes JR",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/@renereyes2699"
+    }
+   ]
+  },
+  {
+   "etiqueta": "13 redes: Abigail Torres",
+   "actor": "social-media-finder",
+   "query": "Abigail Torres",
+   "n": 13,
+   "seg": 81.7,
+   "error": null,
+   "items": [
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/abigail.torres.1804109"
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "github",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "instagram",
+     "socialProfileUrl": "https://www.instagram.com/aabigailtorress"
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "linkedin",
+     "socialProfileUrl": "https://www.linkedin.com/in/abigail-torres-674b8083"
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "medium",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "pinterest",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "steam",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "tiktok",
+     "socialProfileUrl": "https://www.tiktok.com/@lifewithabbyk2"
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "twitch",
+     "socialProfileUrl": "https://www.twitch.tv/directory"
+    },
+    {
+     "inputProfileName": "Abigail Torres",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/@abby_digital"
+    }
+   ]
+  },
+  {
+   "etiqueta": "13 redes: Romeo Zúñiga",
+   "actor": "social-media-finder",
+   "query": "Romeo Zúñiga",
+   "n": 13,
+   "seg": 82.5,
+   "error": null,
+   "items": [
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/romeo.zuniga.9275"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "github",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "instagram",
+     "socialProfileUrl": "https://www.instagram.com/jon2zuniga"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "linkedin",
+     "socialProfileUrl": "https://www.linkedin.com/in/miriam-zuniga-9603b9203"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "medium",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "pinterest",
+     "socialProfileUrl": "https://www.pinterest.com/cobrestrong3/"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "steam",
+     "socialProfileUrl": "https://steamcommunity.com/profiles/76561198053731952"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "tiktok",
+     "socialProfileUrl": "https://www.tiktok.com/music"
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "twitch",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Romeo Zúñiga",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/@rockstarromeoL30"
+    }
+   ]
+  },
+  {
+   "etiqueta": "IG perfil retry",
+   "actor": "instagram-profile",
+   "query": "memelero_oaxaqueno",
+   "n": 1,
+   "seg": 6.4,
+   "error": [
+    {
+     "url": "https://www.instagram.com/memelero_oaxaqueno",
+     "username": "memelero_oaxaqueno",
+     "error": "not_found",
+     "errorDescription": "Profile does not exist"
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.instagram.com/memelero_oaxaqueno",
+     "username": "memelero_oaxaqueno",
+     "error": "not_found",
+     "errorDescription": "Profile does not exist"
+    }
+   ]
+  },
+  {
+   "etiqueta": "IG búsqueda",
+   "actor": "instagram-user-search",
+   "query": "Memelero Oaxaqueño",
+   "n": 8,
+   "seg": 70.6,
+   "error": null,
+   "items": [
+    {
+     "userId": "17841449681070764",
+     "username": "el_oaxaqueno",
+     "fullName": "El Oaxaqueño",
+     "profilePictureUrl": "https://scontent-mia3-1.cdninstagram.com/v/t51.2885-19/467796639_1078088893547983_7986827372749053086_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=wmsjLHk-Z2oQ7kNvwEuqTxE&_nc_oc=Adpk8Ns9rzm3LiRASa5lJJ-e8XMF9ygnLcYTj_GHseeJZnTXRIzIMhKU0qHT811ws80&_nc_zt=24&_nc_ht=scontent-mia3-1.cdninstagram.com&_nc_ss=70a8c&oh=00_AQOix5VppoNZBqkModr1o46nLoO2JbwJY2JYfUULz8VEHQ&oe=6ADA03E6",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "Un rinconcito de Oaxaca en San Jose. \nPor que somos de la tierra donde Dios nunca muere 🙌🏼✨         \n📍San jose CA.",
+     "websiteUrl": "https://maps.apple.com/?address=451%2520E%2520Julian%2520St%2C%2520San%2520Jos%25C3%25A9%2C%2520CA%2520%252095112%2C%2520Estados%2520Unidos&ll=37.345263%2C-121.884227&q=451%2520E%2520Julian%2520St&t=r",
+     "followerCount": 93,
+     "followingCount": 100,
+     "postCount": 21,
+     "isBusinessAccount": false,
+     "category": null,
+     "publicEmail": null,
+     "publicPhone": null
+    },
+    {
+     "userId": "17841448147132893",
+     "username": "memelasdonavale",
+     "fullName": "Zarah Pacheco Hernandez",
+     "profilePictureUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/298986114_1030504514313300_7097220488427002891_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=QKMqZGL3Y6IQ7kNvwHW_aV8&_nc_oc=AdplDB5N5QUw4nCCPI6NOQOttFelhiLhqy3vqiEEkPtnUM2RfT0DPeobyrDpUs31X1s&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=70a8c&oh=00_AQMJkVrWnh6h67VQlort3Lry35Sv0taUz8Pd0ChdPiBkzA&oe=6ADA30AC",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "Memelas 100% oaxaqueñas acompañadas de deliciosas salsas de molcajete 🥣\n📍Entrar por la puerta 6 de Central de Abasto , Oaxaca de Juárez.",
+     "websiteUrl": null,
+     "followerCount": 11511,
+     "followingCount": 2594,
+     "postCount": 114,
+     "isBusinessAccount": true,
+     "category": "Restaurant",
+     "publicEmail": null,
+     "publicPhone": null
+    },
+    {
+     "userId": "17841401158870571",
+     "username": "paco.melo",
+     "fullName": "Paco Melo",
+     "profilePictureUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/849098165_18637760170038630_4204822486999528301_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=f3hdTP5S3DgQ7kNvwHI-J1R&_nc_oc=Adonx5sWFoqJ-5PfL1uzGlINHFowgUCjwraJvk5sL54_Hip3KYZdDUqGnrZ29ZvNmYQ&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=dFgd10RUTWXRjR4n7OMGCA&_nc_ss=73a8c&oh=00_AQNgZKifcnvocrpt_5G3pVEjMOkwpzaGXe3FN-kYMdlucw&oe=6ADA370C",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "Afortunado de nacer Oaxaqueño 📍\nCoordinador Estatal de @movciudadanomx en Oaxaca y Secretario del Consejo Nacional para construir el México Nuevo 🍊",
+     "websiteUrl": null,
+     "followerCount": 2874,
+     "followingCount": 1964,
+     "postCount": 2626,
+     "isBusinessAccount": true,
+     "category": null,
+     "publicEmail": null,
+     "publicPhone": null
+    },
+    {
+     "userId": "17841447123926163",
+     "username": "mexcalera",
+     "fullName": "Mexcalera",
+     "profilePictureUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/448708715_473623928686969_4829793902051252621_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDc3LkMzIn0%3D&_nc_ohc=UAbBDLIfmJMQ7kNvwHUJ3EG&_nc_oc=AdpSjrzC88skHJl69dQIWXYw39Z657I-qFJPnhRSXNsy1JST5cdwhqGMcAhqK7VClEI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=70a8c&oh=00_AQMQoAmVD6yIiOsZof-p11F3IPLcJbc1n8pAo5THN-MN-g&oe=6ADA0B19",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "Mexcalera cooks authentic Oaxacan food in the US.\nReal ingredients, real Oaxaca. \nFrom Oaxaca to your table.\n ✉️ contact@mexcalera.com",
+     "websiteUrl": "http://linktr.ee/mexcalera",
+     "followerCount": 91,
+     "followingCount": 154,
+     "postCount": 103,
+     "isBusinessAccount": true,
+     "category": "Artist",
+     "publicEmail": "contact@mexcalera.com",
+     "publicPhone": null
+    },
+    {
+     "userId": "17841464550572468",
+     "username": "elhuaracheoaxaquenooficial",
+     "fullName": "El Huarache Oaxaqueño Oficial",
+     "profilePictureUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/426020241_1368314003815520_817106777530289609_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDc5LkMzIn0%3D&_nc_ohc=VZqrvDUeCBEQ7kNvwEbG8ln&_nc_oc=AdrMEsaaQI5OZZjQ77zNEiyO_fGgFiKXVUPL-Vj-5R1bjK6lJX57IoSxGGVaXv9CTLM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=73a8c&oh=00_AQPGukC8tHH05k8xKQo71KT7DpuGq_9mdXYTvoG_fbpJEg&oe=6ADA212C",
+     "isPrivate": false,
+     "isVerified": true,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": null,
+     "websiteUrl": null,
+     "followerCount": 81055,
+     "followingCount": 0,
+     "postCount": 525,
+     "isBusinessAccount": false,
+     "category": null,
+     "publicEmail": null,
+     "publicPhone": null
+    },
+    {
+     "userId": "17841408469054599",
+     "username": "pro_ve_cho",
+     "fullName": "Chef E.M.R",
+     "profilePictureUrl": "https://scontent-dfw6-1.cdninstagram.com/v/t51.2885-19/334810748_1401092257309029_3243672567819295530_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NDUuQzMifQ%3D%3D&_nc_ohc=HcNcWe4Fog8Q7kNvwGV4waW&_nc_oc=AdqcXAR2O1ErgxhoMet4twmiaw8OVgYcnrrTgMwuzX9kTMCCwH978mhf2Jg14XxHEdo&_nc_zt=24&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_ss=70a8c&oh=00_AQNepHQoVdXY00YaI2tkavcqCcg8-_kCamEbJytBWk0gBA&oe=6ADA32DC",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "small bites + oaxaqueño flavored. artisanal confections.  email for catering info. native powered. West Oakland 🌿",
+     "websiteUrl": "https://linktr.ee/provecho510",
+     "followerCount": 6978,
+     "followingCount": 2139,
+     "postCount": 266,
+     "isBusinessAccount": false,
+     "category": "Restaurant",
+     "publicEmail": null,
+     "publicPhone": null
+    },
+    {
+     "userId": "17841402979762044",
+     "username": "cocinadelirante",
+     "fullName": "Cocina Delirante",
+     "profilePictureUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/658825901_18459287860099326_8848288022316502281_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=aoKl9GFggAYQ7kNvwEcsgAf&_nc_oc=AdreA3nhDqbaCQlZuZchEXcD8Klwg3X5G0envOhGZZ1L3Mu3t9YpAxC21NwP4fDSmLSYN6WISuQTGKxEQvsEPtp1&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=FzkOXIIRVB-cN42gduHH7Q&_nc_ss=70689&oh=00_AQPkTzTdk2FXlzs1dJMv1BWGTDWXEf3I8-o2zy3OiffPMw&oe=6ADA14F9",
+     "isPrivate": false,
+     "isVerified": true,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": "Mexico",
+     "biography": "👩‍🍳Un espacio dedicado a la gastronomía donde encontrarás las mejores recetas.\nÚnico contacto: cocinadelirante@gimm.com.mx",
+     "websiteUrl": null,
+     "followerCount": 215874,
+     "followingCount": 92,
+     "postCount": 6112,
+     "isBusinessAccount": true,
+     "category": "Food & Drink",
+     "publicEmail": "cocinadelirante@gimm.com.mx",
+     "publicPhone": null
+    },
+    {
+     "userId": "17841448899346241",
+     "username": "besooaxaqueno",
+     "fullName": "OAXACA",
+     "profilePictureUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/236884206_538028820846762_5760380029148626051_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=DAWFDkJhfGAQ7kNvwFY1-ns&_nc_oc=Adp2xGxD5yOoqzrhEotcpJVg6vgnQyd04g3bwdnp_ES7d8fun6rLL-ob59RkFcz93Dc&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=70a8c&oh=00_AQMjw2k4dIyKr7JjU8oglMgE0SoV6HdH2zeiYrP6HNEfzw&oe=6ADA1A2B",
+     "isPrivate": false,
+     "isVerified": false,
+     "matchedKeyword": "Memelero Oaxaqueño",
+     "country": null,
+     "biography": "OAXACA",
+     "websiteUrl": null,
+     "followerCount": 186,
+     "followingCount": 115,
+     "postCount": 19,
+     "isBusinessAccount": true,
+     "category": "Product/service",
+     "publicEmail": null,
+     "publicPhone": null
+    }
+   ]
+  },
+  {
+   "etiqueta": "IG search",
+   "actor": "instagram-search-scraper",
+   "query": "Memelero Oaxaqueño",
+   "n": 1,
+   "seg": 113.2,
+   "error": [
+    {
+     "url": "https://www.instagram.com/memelero_oaxaqueno/reels/",
+     "username": "memelero_oaxaqueno",
+     "error": "not_found",
+     "errorDescription": "Profile does not exist"
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.instagram.com/memelero_oaxaqueno/reels/",
+     "username": "memelero_oaxaqueno",
+     "error": "not_found",
+     "errorDescription": "Profile does not exist"
+    }
+   ]
+  },
+  {
+   "etiqueta": "Web dominio",
+   "actor": "contact-info-scraper",
+   "query": "https://memelerooaxaqueno.org/",
+   "n": 1,
+   "seg": 6.0,
+   "error": null,
+   "items": [
+    {
+     "depth": 0,
+     "originalStartUrl": "https://memelerooaxaqueno.org/",
+     "scrapedUrls": [
+      "https://memelerooaxaqueno.org/",
+      "https://memelerooaxaqueno.org/#",
+      "https://memelerooaxaqueno.org/#galeria",
+      "https://memelerooaxaqueno.org/#inicio",
+      "https://memelerooaxaqueno.org/#featured"
+     ],
+     "domain": "memelerooaxaqueno.org",
+     "emails": [],
+     "phones": [],
+     "phonesUncertain": [],
+     "linkedIns": [],
+     "twitters": [],
+     "instagrams": [],
+     "facebooks": [],
+     "youtubes": [],
+     "tiktoks": [],
+     "pinterests": [],
+     "discords": [],
+     "snapchats": [],
+     "threads": [],
+     "telegrams": [],
+     "reddits": [],
+     "whatsapps": [],
+     "leadsEnrichment": []
+    }
+   ]
+  },
+  {
+   "etiqueta": "Google",
+   "actor": "google-search",
+   "query": "Memelero Oaxaqueño",
+   "n": 1,
+   "seg": 0.1,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.queries must be string\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.queries must be string\"\n  }\n}"
+    }
+   ]
+  }
+ ]
+}

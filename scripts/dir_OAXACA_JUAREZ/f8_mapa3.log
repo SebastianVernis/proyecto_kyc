@@ -1,0 +1,9 @@
+puntos: 8 -> en el mapa 8 | excluidos por geocodificacion fuera del municipio: 0
+bbox: S=17.0565 N=17.1501 W=-96.7553 E=-96.6945
+tiles a descargar: 411
+PIL disponible: True
+   30/411 tiles  (12s)
+tiles embebidos: 411 (nuevos 39, cacheados 372)  (16s)
+descargando leaflet ...
+
+HTML -> /mnt/disco2/projects/kyc/proyecto_kyc/reportes/OAXACA_JUAREZ_MAPA_TERRITORIAL.html  (5.3 MB)

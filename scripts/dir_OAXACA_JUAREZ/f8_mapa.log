@@ -1,0 +1,21 @@
+puntos: 168 -> en el mapa 167 | excluidos por geocodificacion fuera del municipio: 1
+   excluido: EJIDAL CP 68140 -> 17.910,-97.907 (Camino Ejidal, Guadalupe de Benito Juárez, Santiag)
+bbox: S=16.9800 N=17.2000 W=-96.8600 E=-96.6000
+tiles a descargar: 388
+PIL disponible: True
+   30/388 tiles  (12s)
+   60/388 tiles  (24s)
+   90/388 tiles  (37s)
+   120/388 tiles  (49s)
+   150/388 tiles  (61s)
+   180/388 tiles  (73s)
+   210/388 tiles  (85s)
+   240/388 tiles  (97s)
+   270/388 tiles  (109s)
+   300/388 tiles  (122s)
+   330/388 tiles  (134s)
+   360/388 tiles  (146s)
+tiles embebidos: 388  (158s)
+descargando leaflet ...
+
+HTML -> /mnt/disco2/projects/kyc/proyecto_kyc/reportes/OAXACA_JUAREZ_MAPA_TERRITORIAL.html  (4.8 MB)

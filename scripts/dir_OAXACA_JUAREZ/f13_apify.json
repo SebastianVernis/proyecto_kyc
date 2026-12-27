@@ -1,0 +1,57 @@
+{
+ "sujeto": "JANETH ILIANA HERRERA FLORES / «llana Herrera»",
+ "objeto": "página \"El Blog del Capo\"",
+ "consultas": {
+  "13 redes · nombre completo": {
+   "actor": "social-media-finder",
+   "n": 1,
+   "seg": 0.3,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.socials.4 must be equal to one of the allowed values: \\\"askfm\\\", \\\"discord\\\", \\\"facebook\\\", \\\"github\\\", \\\"instagram\\\", \\\"linkedin\\\", \\\"medium\\\", \\\"pinterest\\\", \\\"steam\\\", \\\"threads\\\", \\\"tiktok\\\", \\\"twitch\\\", \\\"youtube\\\"\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.socials.4 must be equal to one of the allowed values: \\\"askfm\\\", \\\"discord\\\", \\\"facebook\\\", \\\"github\\\", \\\"instagram\\\", \\\"linkedin\\\", \\\"medium\\\", \\\"pinterest\\\", \\\"steam\\\", \\\"threads\\\", \\\"tiktok\\\", \\\"twitch\\\", \\\"youtube\\\"\"\n  }\n}"
+    }
+   ]
+  },
+  "Facebook · búsqueda de persona": {
+   "actor": "facebook-user-search",
+   "n": 1,
+   "seg": 180.2,
+   "error": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: 6b8fAd86c6hihuODn, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ],
+   "items": [
+    {
+     "error": "HTTP 400",
+     "body": "{\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: 6b8fAd86c6hihuODn, status: TIMED-OUT).\"\n  }\n}"
+    }
+   ]
+  },
+  "Facebook · página del caso": {
+   "actor": "facebook-search",
+   "n": 1,
+   "seg": 2.1,
+   "error": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ],
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  }
+ }
+}

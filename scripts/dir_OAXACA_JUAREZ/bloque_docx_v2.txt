@@ -1,0 +1,184 @@
+    h1("1. Datos generales de la cuenta")
+    tabla(["Campo", "Valor"], [
+        ["Nombre", "El Blog del Capo"],
+        ["Facebook", "facebook.com/profile.php?id=61594823667553"],
+        ["Instagram", "No identificado"],
+        ["ID de página", "1381316491723323"],
+        ["Tipo de página", "EntProfileDelegatePage (perfil personal operado como página)"],
+        ["Antigüedad", "Creada 24/09/2026 09:24 · renombrada 25/09/2026 00:24 (a las ~15 h)"],
+        ["Seguidores / Amigos", "30 seguidores · 0 amigos"],
+        ["Public Mode", "PUBLISHED · Is Feature Limited: false (sin restricción)"],
+        ["Zero Trust Home", "México (MX) · Predicted location CP 68043"],
+        ["Strike History", "0 / 0 / 0 / 0 — sin sanciones registradas"],
+        ["Correos electrónicos", "Sin contenido en el expediente"],
+    ], [5.5, 12.0], head=False)
+    h2("Línea editorial")
+    para("La cuenta publica campaña política local con cinco frentes: nexos personales de funcionarios, una "
+         "candidatura señalada por acoso sexual archivado y uso de oficinas públicas, aspiraciones municipales en "
+         "Tuxtepec, gasto público en el C5 Oaxaca y la inseguridad en el estado. Textos largos en español, con "
+         "gancho y emojis, cerrados siempre en hashtags, con la traducción automática al inglés de Facebook.")
+    para("Hashtags recurrentes: #Tuxtepec · #LaFábricaDeChapulines · #Oaxaca · #FiscalizaciónCiudadana · "
+         "#Corrupción · #XimenezDeSandoval · #AcosoEnLaSSP · #ElCostoDelC5 · #BastaDeImpunidad · #DineroPúblico.")
+
+    h1("2. Administrador")
+    para("Una sola administradora con control visible sobre las tres páginas — figura como Page Owner y Admin:")
+    tabla(["Campo", "Valor"], [
+        ["Nombre", "JANETH ILIANA HERRERA FLORES"],
+        ["Perfil en Facebook", "llana Herrera · ID 61593443505482 (Age of Facebook 45)"],
+        ["Fecha de nacimiento", _c1["fecnac"] if _c1 else "1967-03-14"],
+        ["RFC", "HEFJ670314"],
+        ["CURP", _c1["curp"] if _c1 else "HEFJ670314MOCRLN01"],
+        ["Domicilio (padrón)", (_c1["calle"] + " " + (_c1["ext"] or "").replace(".0", "") + ", " + (_c1["colonia"] or "") + ", CP " + _c1["cp"] + ", OAXACA DE JUÁREZ") if _c1 else "—"],
+        ["Domicilio declarado en la plataforma", "Oaxaca de Juárez, CP 68050"],
+        ["Coincidencia", "Nombre y domicilio idénticos en padrón electoral y telefonía, con RFC propio"],
+    ], [5.5, 12.0], head=False)
+    h2("Teléfonos registrados")
+    tabla(["Teléfono", "RFC", "Domicilio declarado", "Colonia"],
+          [[t, (r.get("rfc") or "—").strip(), (r.get("domicilio") or "—").strip(), (r.get("colonia") or "—").strip()]
+           for t, r in _tel.items()], [3.0, 2.8, 5.8, 4.6])
+    h2("Suministros eléctricos a su nombre")
+    tabla(["Dirección", "Colonia", "Nº de servicio", "Zona"],
+          [[(r["direccion"] or "").replace(" CP 00000", "").replace("CP 00000", "").strip(),
+            r["colonia"] or "—", r["numero_servicio"], r["zona_nombre"]] for r in _cfe], [6.2, 4.2, 3.4, 2.4])
+    para(f"Son {len(_cfe)} suministros de CFE registrados a su nombre en Oaxaca: el primero corresponde a su "
+         "domicilio del padrón; los otros tres se ubican en unidades habitacionales (INFONAVIT 1ro. de Mayo y "
+         "FOVISSSTE), todas en Oaxaca de Juárez.")
+
+    h1("3. Otras páginas que administra")
+    para("La misma operadora administra tres páginas. Dos de ellas comparten marca con la principal:")
+    tabla(["Página", "ID", "Relación"], [
+        ["El Blog del Capo", "1381316491723323", "Página principal del caso"],
+        ["La Molienda", "1325966947268771", "Administrada por la misma cuenta, sin relación de marca"],
+        ["El blog del Capo (variante)", "1383423591510549", "Duplicado de marca con ID distinto"],
+    ], [5.6, 4.0, 6.6])
+    h2("Entidad responsable")
+    tabla(["Perfil", "ID", "Datos"],
+          [["El Blog del Capo (perfil)", "61594823667553",
+            "EntMultiAdminAdditionalProfileWithBizTools · Age of Facebook 15 días · CP 68043"]], [4.6, 3.4, 9.6])
+
+    h1("4. Ubicaciones que se registran en cada publicación")
+    para("El expediente conserva siete entradas de actividad, cada una con la dirección IP y el código postal desde "
+         "el que se registró la publicación. Las siete caen en Oaxaca de Juárez; varían tres códigos postales:")
+    tabla(["Fecha y hora (PDT)", "Dirección IP", "Operador", "CP registrado"], [
+        ["10/07/2026, 22:27", "189.150.222.122", "Uninet (Telmex/Infinitum)", "68043"],
+        ["10/06/2026, 22:19", "189.150.222.122", "Uninet (Telmex/Infinitum)", "68043"],
+        ["10/05/2026, 10:57", "177.238.21.119", "Cablemas (Izzi)", "68044"],
+        ["10/02/2026, 08:17", "189.129.69.52", "Uninet (Telmex/Infinitum)", "68043"],
+        ["09/29/2026, 06:18", "189.150.221.79", "Uninet (Telmex/Infinitum)", "68043"],
+        ["09/24/2026, 15:26", "177.238.18.253", "Cablemas (Izzi)", "68050"],
+        ["09/24/2026, 11:51", "189.150.221.79", "Uninet (Telmex/Infinitum)", "68043"],
+    ], [4.4, 4.0, 4.6, 4.5])
+    para("La alternancia entre dos operadores (Telmex y Cablemas) dentro de la misma ventana de fechas indica "
+         "conexiones desde redes domésticas distintas, no desde un centro de datos ni mediante VPN.")
+    pm = d.add_paragraph(); pm.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    pm.add_run().add_picture(MAPA_PUB, width=Cm(13.5))
+    cm_ = d.add_paragraph(); cm_.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    rr = cm_.add_run("Ubicaciones registradas al momento de cada publicación (CP 68043, 68044 y 68050). El código "
+                     "postal delimita zona postal, no un domicilio.")
+    rr.font.size = Pt(8.5); rr.italic = True; rr.font.color.rgb = RGBColor(0x6E, 0x76, 0x84)
+    h2("Coordenada declarada en el expediente")
+    para("Las siete entradas comparten además la misma coordenada, 17.0606, -96.7254. La geocodificación inversa la "
+         "sitúa en el Zócalo de Oaxaca:")
+    tabla(["Punto de referencia", "Distancia", "Coordenada"], [
+        ["Plaza de la Constitución (Zócalo)", "6.0 m", "17.06060, -96.72534"],
+        ["Portal de Palacio", "49.4 m", "17.06016, -96.72543"],
+        ["Palacio de Gobierno", "91.3 m", "17.05992, -96.72587"],
+        ["Catedral de Oaxaca", "105.1 m", "17.06150, -96.72508"],
+    ], [7.2, 3.4, 5.6])
+    para("Es el centro geográfico de la ciudad, no una finca: aporta precisión de municipio y ninguna de dirección. "
+         "Los códigos postales que la herramienta muestra junto a ella provienen del dato declarado en cada cuenta.")
+
+    h1("5. Otros perfiles que se vinculan entre sí")
+    tabla(["Perfil / cuenta", "ID", "Vínculo identificado"], [
+        ["El Blog del Capo (página)", "1381316491723323", "Página principal; Child Object y Admined Pages apuntan al perfil responsable"],
+        ["El Blog del Capo (perfil responsable)", "61594823667553", "Entidad AP+/PP+ que opera la página; 0 amigos, 30 seguidores, 15 días"],
+        ["llana Herrera (perfil personal)", "61593443505482", "Page Owner y Admin de las tres páginas; fichas comparten CP 68043/68050"],
+        ["La Molienda", "1325966947268771", "Administrada por la misma cuenta"],
+        ["El blog del Capo (variante)", "1383423591510549", "Duplicado de marca con ID distinto, misma red de administración"],
+    ], [5.6, 4.0, 7.8])
+    para("Los tres perfiles se enlazan por coincidencia de administrador, de códigos postales (68043 y 68050) y de "
+         "nodos de red. El expediente incluye además fichas ajenas a este caso — la cuenta Uzeir Rustamoff "
+         "(ID 100000391389136), un perfil asociado (100066927231556) y una cuenta publicitaria (6002568122741) — "
+         "que pertenecen a un caso distinto, de mercado CEI, y no se vinculan con la red de Oaxaca: se listan sólo "
+         "para constatar que compartían la misma instancia de la herramienta.")
+    pq = d.add_paragraph(); pq.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    pq.add_run().add_picture(DIAG, width=Cm(16.5))
+    lg = d.add_paragraph(); lg.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    rr2 = lg.add_run("Rojo: página principal · Dorado: administradora y propietaria · Gris oscuro: páginas y "
+                     "entidades relacionadas · Azul: direcciones IP del dossier")
+    rr2.font.size = Pt(8.5); rr2.italic = True; rr2.font.color.rgb = RGBColor(0x6E, 0x76, 0x84)
+
+    h1("6. Sospechosos de personas reales")
+    para("Cruces entre los perfiles y registros públicos de personas físicas. Se indica el nivel de sustento de "
+         "cada identificación:")
+    tabla(["Persona", "Datos que la sostienen", "Nivel"], [
+        ["Janeth Iliana Herrera Flores",
+         "Aparece en el padrón electoral y en tres bases de telefonía con el mismo domicilio y RFC propio; 4 suministros de CFE a su nombre; administra las tres páginas",
+         "Identificada"],
+        ["Liliana Herrera Martínez",
+         "RFC HEML890402; domicilio en la colonia Reforma (CP 68050). Sin registros en banca, telefonía ATT ni COVID",
+         "No confirmada"],
+        ["Alejandrina Montaño Sánchez",
+         "RFC MOSA481201; contacto de una de las líneas de la administradora, en la zona de unidades FOVISSSTE/ISSSTE donde ésta tiene otro suministro",
+         "Vínculo de contacto"],
+    ], [4.6, 8.8, 4.2])
+    para("Lo que acredita y lo que no: la coincidencia de nombre, domicilio y RFC entre fuentes independientes es "
+         "sólida para la primera persona, pero no prueba por sí sola quién opera materialmente las cuentas. En la "
+         "segunda, la coincidencia es de apellidos y colonia, no de identidad. En la tercera sólo hay un vínculo de "
+         "contacto telefónico, que se reporta como tal y no como parentesco.")
+
+    h2("Por qué pueden ser: coincidencias y contradicciones")
+    para("El perfil se identifica sólo como «llana Herrera» y declara vivir en Oaxaca de Juárez, CP 68050. Dos "
+         "personas reales compiten por corresponder a él, y cada una coincide en una parte distinta del mismo dato:")
+    para("a) Janeth Iliana Herrera Flores — coincide por nombre:")
+    tabla(["Elemento del perfil", "Janeth Iliana Herrera Flores", "¿Coincide?"], [
+        ["Nombre", "Janeth Iliana Herrera Flores", "Parcial: «Iliana Herrera» son 2 de sus 4 componentes"],
+        ["Municipio", "Oaxaca de Juárez (padrón y telefonía)", "Sí"],
+        ["CP declarado (68050)", "68120 — Fracc. Trinidad de las Huertas, su domicilio del padrón", "No"],
+        ["Identidad verificable", "CURP HEFJ670314MOCRLN01 en padrón; RFC HEFJ670314 en 3 bases de telefonía", "Sí: identidad plena"],
+        ["Teléfonos", "9515579981 y 9512273474, cada uno con un contacto distinto", "Aportan rastro"],
+        ["Patrimonio", "4 suministros de CFE a su nombre, en 3 zonas del municipio", "Aporta rastro"],
+    ], [4.4, 8.6, 4.4])
+    para("b) Liliana Herrera Martínez — coincide por domicilio:")
+    tabla(["Elemento del perfil", "Liliana Herrera Martínez", "¿Coincide?"], [
+        ["Nombre", "Liliana Herrera Martínez", "Parcial: sólo el apellido Herrera"],
+        ["Municipio", "Oaxaca de Juárez", "Sí"],
+        ["CP declarado (68050)", "68050 — Col. Reforma, calle Almendros 721", "Sí, exacto"],
+        ["Identidad verificable", "RFC HEML890402 (nacida en 1989) en la base de telefonía", "Parcial: sólo telefonía"],
+        ["Padrón electoral", "No localizada en el padrón del municipio", "No"],
+        ["Otros registros", "Banca 0 · ATT 0 · COVID 0: sin rastro administrativo", "Rastro mínimo"],
+    ], [4.4, 8.6, 4.4])
+    para("Cómo se lee: la primera coincide en el nombre y es la única de las dos con identidad plena —padrón, tres "
+         "bases de telefonía con el mismo RFC y cuatro suministros a su nombre—; la segunda coincide en el código "
+         "postal, que es justamente el dato que la plataforma declara. Una diferencia de código postal se explica "
+         "con facilidad (una dirección anterior, la casa de un familiar); un segundo apellido distinto, no.")
+    para("Por eso la primera se reporta como identificada y la segunda como no confirmada, y no al revés. Lo que "
+         "resolvería el punto es el teléfono o el correo asociado a la cuenta, o el registro de inicio de sesión "
+         "desde el que se administró: ninguno de los tres está en el expediente.")
+    para("Alejandrina Montaño Sánchez no compite por el perfil: es el contacto telefónico de una de las líneas de la "
+         "primera candidata. Su domicilio (Rufo Figueroa, unidades FOVISSSTE/ISSSTE, CP 68020) cae en la misma zona "
+         "donde la administradora tiene un cuarto suministro. Se reporta como vínculo de contacto, no como identidad "
+         "ni como parentesco.")
+
+    h1("Metodología y fuentes")
+    for t in ["Lectura de las capturas del expediente (páginas, perfiles, entidades responsables, historial de "
+              "direcciones IP y fichas de persona).",
+              "Extracción por OCR y verificación carácter por carácter de los identificadores sobre el panel "
+              "ampliado — el OCR altera dígitos finales de las IP y de los IDs.",
+              "Cruce de identidad contra padrón electoral y bases de telefonía por nombre, domicilio y RFC.",
+              "Comprobación de suministros eléctricos a nombre de la administradora en el registro de CFE.",
+              "Geolocalización de las IP con dos proveedores independientes, RDAP del bloque en LACNIC y DNS inverso.",
+              "Geocodificación de domicilios contra OpenStreetMap, con la precisión derivada del tipo devuelto."]:
+        bul(t)
+
+    h1("Nota de uso")
+    h2("Alcance y limitaciones")
+    para("Documento de análisis de comunicación digital y caracterización de una red de páginas. No debe emplearse "
+         "para localizar, contactar o exponer a las personas mencionadas fuera de su actividad pública en dichas "
+         "plataformas.")
+    bul("Los códigos postales y coordenadas de las entradas de actividad describen zonas, no domicilios: la "
+        "coordenada compartida es el centro de la ciudad.")
+    bul("Las direcciones IP son líneas residenciales dinámicas: acreditan el área de conmutación del operador, no "
+        "una casa.")
+    bul("Las fichas de Uzeir Rustamoff y sus perfiles asociados pertenecen a otro expediente y no forman parte de "
+        "esta red.")

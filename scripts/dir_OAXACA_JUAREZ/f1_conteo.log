@@ -1,0 +1,297 @@
+[CP] municipio 'Oaxaca de Juárez': 63 CPs distintos, 296 pares CP-colonia
+[CP] rango: 68000 .. 68284
+[CP] lista: 68000,68010,68013,68016,68018,68020,68023,68024,68025,68026,68027,68028,68030,68033,68034,68039,68040,68043,68044,68045,68050,68060,68067,68068,68070,68075,68080,68083,68090,68100,68103,68104,68110,68115,68120,68125,68126,68127,68128,68130,68133,68134,68140,68143,68144,68146,68148,68149,68150,68153,68154,68155,68156,68157,68159,68274,68275,68276,68277,68278,68280,68283,68284
+
+[INV] 62 archivos duckdb/db (sin symlinks)
+
+== amex_master.duckdb: 1 tabla(s)
+   main.personas: total=2,054  domicilio=7  (por cp)  0.0s
+
+== amex_v1.duckdb: 1 tabla(s)
+   main.personas: total=2,054  domicilio=7  (por cp)  0.0s
+
+== att.duckdb: 1 tabla(s)
+   main.att: total=1,048,575  'OAXACA'=28,098  (cols ['colonia', 'municipio', 'estado', 'estado_origen'])  0.0s
+
+== att_v1.duckdb: 1 tabla(s)
+   main.att: total=1,048,575  'OAXACA'=28,098  (cols ['colonia', 'municipio', 'estado', 'estado_origen'])  0.0s
+
+== auth.db: 19 tabla(s)
+   main.users: total=6  sin columnas de dirección
+   main.sqlite_sequence: total=7  sin columnas de dirección
+   main.credentials: total=5  sin columnas de dirección
+   main.challenges: total=27  sin columnas de dirección
+   main.sessions: total=525  sin columnas de dirección
+   main.activity_log: total=1,245  sin columnas de dirección
+   main.user_provider_keys: total=2  sin columnas de dirección
+   main.tenants: total=1  sin columnas de dirección
+   main.tenants_users: total=17  sin columnas de dirección
+   main.subscriptions: total=7  sin columnas de dirección
+   main.transactions: total=15  sin columnas de dirección
+   main.onboarding: total=7  sin columnas de dirección
+   main.usage_counters: total=3  sin columnas de dirección
+   main.search_history: total=2  sin columnas de dirección
+   main.saved_reports: total=0  sin columnas de dirección
+   main.kyc_verifications: total=0  sin columnas de dirección
+   main.user_approvals: total=3  sin columnas de dirección
+   main.payment_tokens: total=9  sin columnas de dirección
+   main.actas_submissions: total=15  sin columnas de dirección
+
+== bancomer_master.duckdb: 1 tabla(s)
+   main.personas: total=9,993  domicilio=28  (por cp)  0.0s
+
+== bancomer_v1.duckdb: 1 tabla(s)
+   main.personas: total=9,993  domicilio=28  (por cp)  0.0s
+
+== bancoppel_master.duckdb: 1 tabla(s)
+   main.personas: total=10,000  domicilio=0  (por cp)  0.0s
+
+== bancoppel_v1.duckdb: 1 tabla(s)
+   main.personas: total=10,000  domicilio=0  (por cp)  0.0s
+
+== banorte_master.duckdb: 1 tabla(s)
+   main.personas: total=1,924,172  domicilio=7,696  (por cp)  0.0s
+
+== banorte_v1.duckdb: 1 tabla(s)
+   main.personas: total=1,924,172  domicilio=7,696  (por cp)  0.1s
+
+== cfe.duckdb: 1 tabla(s)
+   main.medidores: total=66,003,291  domicilio=29,013  (por cp)  0.2s
+
+== cfe_SIN_ESTADO-003.duckdb: SIN TABLAS (duckdb_tables vacío)
+
+== citibanamex_master.duckdb: 1 tabla(s)
+   main.personas: total=2,627,930  domicilio=5,894  (por cp)  0.2s
+
+== citibanamex_v1.duckdb: 1 tabla(s)
+   main.personas: total=2,627,930  domicilio=5,894  (por cp)  0.2s
+
+== clavijero_master.duckdb: 1 tabla(s)
+   main.personas: total=13,444  domicilio=0  (por cp)  0.0s
+
+== clavijero_v1.duckdb: 1 tabla(s)
+   main.personas: total=13,444  domicilio=0  (por cp)  0.0s
+
+== covid23_master.duckdb: 2 tabla(s)
+   main.covid_clinico: total=19,609,795  domicilio=53,093  (por CP)  0.7s
+   main.personas: total=19,609,795  domicilio=53,093  (por cp)  0.2s
+
+== covid_v1.duckdb: 2 tabla(s)
+   main.covid_clinico: total=19,609,795  domicilio=53,093  (por CP)  0.1s
+   main.personas: total=19,609,795  domicilio=53,093  (por cp)  0.1s
+
+== docentes_master.duckdb: 1 tabla(s)
+   main.personas: total=51,538  domicilio=0  (por cp)  0.0s
+
+== docentes_v1.duckdb: 1 tabla(s)
+   main.personas: total=51,538  domicilio=0  (por cp)  0.0s
+
+== empleadores.duckdb: 1 tabla(s)
+   main.empleadores: total=161,933  'OAXACA'=834  (cols ['otraUbicacion.colonia', 'otraUbicacion.domicilioRef', 'otraUbicacion.id_colonia', 'otraUbicacion.id_municipio', 'otraUbicacion.municipio', 'redOtro', 'ubicacion.colonia', 'ubicacion.domicilioRef', 'ubicacion.municipio'])  0.0s
+
+== empleadores_v1.duckdb: 1 tabla(s)
+   main.empleadores: total=161,933  'OAXACA'=834  (cols ['otraUbicacion.colonia', 'otraUbicacion.domicilioRef', 'otraUbicacion.id_colonia', 'otraUbicacion.id_municipio', 'otraUbicacion.municipio', 'redOtro', 'ubicacion.colonia', 'ubicacion.domicilioRef', 'ubicacion.municipio'])  0.0s
+
+== fotos.duckdb: 2 tabla(s)
+   main.fotos: total=14,942  sin columnas de dirección
+   main.resumen: total=1  sin columnas de dirección
+
+== fotos_v1.duckdb: 2 tabla(s)
+   main.fotos: total=14,942  sin columnas de dirección
+   main.resumen: total=1  sin columnas de dirección
+
+== geo.db: 5 tabla(s)
+   main.cp: total=155,040  domicilio=296  (por cp)  0.0s
+   main.manzanas: total=160,100  sin columnas de dirección
+   main.sqlite_sequence: total=1  sin columnas de dirección
+   main.municipios: total=125  sin columnas de dirección
+   main.ageb_urbana: total=4,320  sin columnas de dirección
+
+== hospital_angeles_master.duckdb: 1 tabla(s)
+   main.personas: total=23,331  domicilio=0  (por cp)  0.0s
+
+== hospital_angeles_v1.duckdb: 1 tabla(s)
+   main.personas: total=23,331  domicilio=0  (por cp)  0.0s
+
+== hsbc_2_master.duckdb: 1 tabla(s)
+   main.personas: total=35,340  domicilio=170  (por cp)  0.0s
+
+== hsbc_master.duckdb: 1 tabla(s)
+   main.personas: total=999,267  domicilio=5,146  (por cp)  0.0s
+
+== hsbc_v1.duckdb: 1 tabla(s)
+   main.personas: total=999,267  domicilio=5,146  (por cp)  0.0s
+
+== hsbc_v2.duckdb: 1 tabla(s)
+   main.personas: total=35,340  domicilio=170  (por cp)  0.0s
+
+== imss_asegurados.duckdb: 1 tabla(s)
+   main.imss_2025: total=57,760,242  domicilio=254,299  (por codigo_postal)  0.2s
+
+== imss_segmentacion.duckdb: 1 tabla(s)
+   main.imss_personas: total=23,803,445  sin columnas de dirección
+
+== ine_2018.duckdb: 68 tabla(s)
+   AGS.Ags: total=1,904,392  domicilio=0  (por cp)  0.0s
+   AGS.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   BCN.BCN: total=5,503,704  domicilio=0  (por cp)  0.1s
+   BCN.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   BCS.BCS: total=1,039,034  domicilio=0  (por cp)  0.0s
+   BCS.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   CAM.Camp: total=1,290,444  domicilio=0  (por cp)  0.0s
+   CAM.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   CHIH.Chih: total=5,548,668  domicilio=0  (por cp)  0.1s
+   CHIH.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   COA.Coa: total=4,346,408  domicilio=0  (por cp)  0.0s
+   COA.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   COL.Col: total=1,075,266  domicilio=0  (por cp)  0.0s
+   COL.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   Chis1.Chis1: total=4,726,464  domicilio=0  (por cp)  0.0s
+   Chis1.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   Chis2.Chis2: total=2,414,937  domicilio=0  (por cp)  0.0s
+   Chis2.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   DF1.Df1: total=4,587,184  domicilio=0  (por cp)  0.0s
+   DF1.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   DF2.Df2: total=4,610,873  domicilio=0  (por cp)  0.0s
+   DF2.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   DF3.Df3: total=4,583,389  domicilio=0  (por cp)  0.1s
+   DF3.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   DF4.Df4: total=1,691,140  domicilio=0  (por cp)  0.0s
+   DF4.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   DGO.Dgo: total=2,607,588  domicilio=0  (por cp)  0.0s
+   DGO.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM1.Edm1: total=4,500,773  domicilio=0  (por cp)  0.1s
+   EDM1.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM2.Edm2: total=4,482,357  domicilio=0  (por cp)  0.2s
+   EDM2.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM3.Edm3: total=4,515,102  domicilio=0  (por cp)  0.2s
+   EDM3.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM4.Edm4: total=4,493,383  domicilio=0  (por cp)  0.3s
+   EDM4.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM5.Edm5: total=4,488,560  domicilio=0  (por cp)  0.2s
+   EDM5.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   EDM6.Edm6: total=1,342,938  domicilio=0  (por cp)  0.1s
+   EDM6.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   NAY.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   NAY.Nay: total=1,719,538  domicilio=0  (por cp)  0.1s
+   NL1.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   NL1.Nl1: total=4,630,976  domicilio=0  (por cp)  0.2s
+   NL2.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   NL2.Nl2: total=3,239,773  domicilio=0  (por cp)  0.2s
+   SIN.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   SIN.Sin: total=4,308,096  domicilio=0  (por cp)  0.2s
+   SLP.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   SLP.Slp: total=4,012,014  domicilio=0  (por cp)  0.2s
+   SON.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   SON.Son: total=4,239,776  domicilio=0  (por cp)  0.2s
+   TAB.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   TAB.Tab: total=3,398,952  domicilio=0  (por cp)  0.2s
+   TAM.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   TAM.Tam: total=5,313,320  domicilio=0  (por cp)  0.2s
+   TLX.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   TLX.TLX: total=1,858,256  domicilio=0  (por cp)  0.1s
+   VER1.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   VER1.Ver1: total=4,741,467  domicilio=0  (por cp)  0.3s
+   VER2.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   VER2.Ver2: total=4,749,309  domicilio=0  (por cp)  0.3s
+   VER3.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   VER3.Ver3: total=2,152,793  domicilio=0  (por cp)  0.1s
+   YUC.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   YUC.Yuc: total=3,105,032  domicilio=0  (por cp)  0.2s
+   ZAC.Municipios: total=2,457  'OAXACA'=1  (cols ['MUNICIPIO', 'NOMBRE MUNICIPIO'])  0.0s
+   ZAC.Zac: total=2,380,292  domicilio=0  (por cp)  0.1s
+
+== issste.duckdb: 6 tabla(s)
+   main.cat_entidades: total=33  sin columnas de dirección
+   main.cat_estados: total=32  'OAXACA'=1  (cols ['estado'])  0.0s
+   main.cat_modalidades: total=20  sin columnas de dirección
+   main.cat_ramos: total=453  sin columnas de dirección
+   main.cat_sectores: total=12  sin columnas de dirección
+   main.empleados: total=2,706,651  'OAXACA'=0  (cols ['estado_id'])  0.0s
+
+== oraculo_audit.db: 3 tabla(s)
+   main.queries: total=47  sin columnas de dirección
+   main.sqlite_sequence: total=2  sin columnas de dirección
+   main.tool_calls: total=157  sin columnas de dirección
+
+== oraculo_mem_1.db: 5 tabla(s)
+   main.preferencias: total=0  sin columnas de dirección
+   main.aliases: total=0  sin columnas de dirección
+   main.sujetos_investigados: total=2  sin columnas de dirección
+   main.feedback: total=0  sin columnas de dirección
+   main.sqlite_sequence: total=0  sin columnas de dirección
+
+== padron.duckdb: 1 tabla(s)
+   main.padron: total=88,402,547  domicilio=223,582  (por cp)  0.7s
+
+== perfil_completo.duckdb: 1 tabla(s)
+   main.perfil_completo: total=9  'OAXACA'=0  (cols ['estado'])  0.0s
+
+== repuve.duckdb: 1 tabla(s)
+   main.repuve: total=1,745,627  sin columnas de dirección
+
+== santander_1_master.duckdb: 1 tabla(s)
+   main.personas: total=999,236  domicilio=5,198  (por cp)  0.0s
+
+== santander_2_master.duckdb: 1 tabla(s)
+   main.personas: total=917,270  domicilio=4,707  (por cp)  0.0s
+
+== santander_3_master.duckdb: 1 tabla(s)
+   main.personas: total=999,276  domicilio=5,240  (por cp)  0.1s
+
+== santander_5_master.duckdb: 1 tabla(s)
+   main.personas: total=999,262  domicilio=5,198  (por cp)  0.0s
+
+== santander_6_master.duckdb: 1 tabla(s)
+   main.personas: total=999,254  domicilio=5,226  (por cp)  0.1s
+
+== santander_7_master.duckdb: 1 tabla(s)
+   main.personas: total=999,255  domicilio=5,046  (por cp)  0.0s
+
+== santander_v1.duckdb: 1 tabla(s)
+   main.personas: total=999,236  domicilio=5,198  (por cp)  0.1s
+
+== santander_v2.duckdb: 1 tabla(s)
+   main.personas: total=917,270  domicilio=4,707  (por cp)  0.1s
+
+== santander_v3.duckdb: 1 tabla(s)
+   main.personas: total=999,276  domicilio=5,240  (por cp)  0.1s
+
+== santander_v5.duckdb: 1 tabla(s)
+   main.personas: total=999,262  domicilio=5,198  (por cp)  0.1s
+
+== santander_v6.duckdb: 1 tabla(s)
+   main.personas: total=999,254  domicilio=5,226  (por cp)  0.1s
+
+== santander_v7.duckdb: 1 tabla(s)
+   main.personas: total=999,255  domicilio=5,046  (por cp)  0.0s
+
+== sepomex.db: 1 tabla(s)
+   main.cp: total=155,040  domicilio=296  (por cp)  0.0s
+
+== singula_cache.db: 1 tabla(s)
+   main.customers: total=89  sin columnas de dirección
+
+== telcel.duckdb: 1 tabla(s)
+   main.telcel: total=9,709,461  domicilio=67,965  (por cp)  0.1s
+
+== telcel1_master.duckdb: 1 tabla(s)
+   main.personas: total=6,819,832  domicilio=616  (por cp)  0.1s
+
+== telcel_master_v2.duckdb: 1 tabla(s)
+   main.telcel_46m_proc: total=44,649,922  domicilio=67,965  (por cp)  2.3s
+
+== telcel_mexico_master.duckdb: 1 tabla(s)
+   main.personas: total=8,610,455  domicilio=60,356  (por cp)  0.1s
+
+== telcel_v2.duckdb: 1 tabla(s)
+   main.personas: total=6,819,832  domicilio=616  (por cp)  0.2s
+
+== telcel_v3.duckdb: 2 tabla(s)
+   main.personas: total=44,649,922  domicilio=67,965  (por cp)  2.9s
+   main.telcel_46m_proc: total=44,649,922  domicilio=67,965  (por cp)  2.4s
+
+== telcel_v4.duckdb: 1 tabla(s)
+   main.personas: total=8,610,455  domicilio=60,356  (por cp)  0.3s
+
+[FIN] 18.1s -> /mnt/disco2/projects/kyc/proyecto_kyc/scripts/dir_OAXACA_JUAREZ/f1_conteo.json

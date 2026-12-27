@@ -1,0 +1,29 @@
+gasto antes: $0.455
+
+-> pagina_blog_del_capo__active  (1381316491723323, active)
+   1 item(s) en 6.8s
+
+-> pagina_blog_del_capo__inactive  (1381316491723323, inactive)
+   1 item(s) en 4.5s
+
+-> perfil_responsable__active  (61594823667553, active)
+   1 item(s) en 8.9s
+
+-> perfil_responsable__inactive  (61594823667553, inactive)
+   1 item(s) en 5.1s
+
+-> la_molienda__active  (1325966947268771, active)
+   1 item(s) en 6.8s
+
+-> la_molienda__inactive  (1325966947268771, inactive)
+   1 item(s) en 18.7s
+
+gasto después: $0.4841
+
+=== RESUMEN ADS ===
+  pagina_blog_del_capo__active           1 anuncio(s)     6.8s  ok
+  pagina_blog_del_capo__inactive         1 anuncio(s)     4.5s  ok
+  perfil_responsable__active             1 anuncio(s)     8.9s  ok
+  perfil_responsable__inactive           1 anuncio(s)     5.1s  ok
+  la_molienda__active                    1 anuncio(s)     6.8s  ok
+  la_molienda__inactive                  1 anuncio(s)    18.7s  ok

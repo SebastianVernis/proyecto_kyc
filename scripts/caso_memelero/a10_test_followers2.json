@@ -1,0 +1,15 @@
+{
+ "parseforge": [
+  {
+   "error": "HTTP 400",
+   "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.followType must be equal to one of the allowed values: \\\"both\\\", \\\"followers\\\", \\\"following\\\"\"\n  }\n}"
+  }
+ ],
+ "alpha": [],
+ "thenetaji": [
+  {
+   "error": "HTTP 400",
+   "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.page is required\"\n  }\n}"
+  }
+ ]
+}

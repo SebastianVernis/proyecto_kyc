@@ -1,0 +1,78 @@
+Identity Info
+
+Name
+19
+
+status
+
+is Confirmed
+
+P+ Migrated
+AP + Migrated
+
+Predicted Location
+
+Profile Location
+Current Location
+
+Ent Type
+
+Name
+1»
+
+status
+
+ts Confirmed
+Pre Migrated
+Abt Migrated
+
+Predicted Location
+
+Profile Location
+Current Location
+
+Ent Type
+
+ana Herrera
+etseaaaasosse2
+Active
+
+true
+
+false
+
+false
+
+Oaxaca de Juárez, Oaxaca, Mexico
+(MX), 68050, (17.060600,
+-96.725400)
+
+There iso content in ts section,
+Unknown
+
+EntFacebookPerson
+
+ana Herrera
+erss3aaas0s4e2
+active
+
+vue
+
+false
+
+false
+
+Oaxaca de Juárez, Oaxaca, Mexico
+(M0, 68050, (17.060600,
+-96.725400)
+
+There ls no content inthis section
+Unknown
+
+EntFacebookPerson
+
+‘SOAP Associated (Max: 20)
+
+Data Not Found
+
+AP+ Associated (Max: 20)

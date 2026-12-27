@@ -1,0 +1,11 @@
+-> 13 redes · nombre completo (social-media-finder) …
+   13 redes · nombre completo: 1 item(s) en 0.3s  ERRORES: 1
+-> Facebook · búsqueda de persona (facebook-user-search) …
+   Facebook · búsqueda de persona: 1 item(s) en 180.2s  ERRORES: 1
+-> Facebook · página del caso (facebook-search) …
+   Facebook · página del caso: 1 item(s) en 2.1s  ERRORES: 1
+
+JSON -> /mnt/disco2/projects/kyc/proyecto_kyc/scripts/dir_OAXACA_JUAREZ/f13_apify.json
+  13 redes · nombre completo           1 items     0.3s  ERROR
+  Facebook · búsqueda de persona       1 items   180.2s  ERROR
+  Facebook · página del caso           1 items     2.1s  ERROR

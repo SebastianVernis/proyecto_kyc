@@ -1,0 +1,164 @@
+[*] corpus: 69 archivos en /mnt/disco2/projects/kyc/proyecto_kyc/bases
+[*] inventario parcial en caché; faltan 4 bases
+[*] inventario: 149 tablas en 65 bases
+
+[*] barriendo 3 identificador(es)
+  -- amex_master.duckdb recorrida en 0.0s
+  -- amex_v1.duckdb recorrida en 0.0s
+  -- att.duckdb recorrida en 0.3s
+  -- att_v1.duckdb recorrida en 0.9s
+  -- bancomer_master.duckdb recorrida en 0.0s
+  -- bancomer_v1.duckdb recorrida en 0.0s
+  -- bancoppel_master.duckdb recorrida en 0.0s
+  -- bancoppel_v1.duckdb recorrida en 0.0s
+  -- banorte_master.duckdb recorrida en 0.0s
+  -- banorte_v1.duckdb recorrida en 0.3s
+  -- cfe.duckdb recorrida en 0.0s
+  -- cfe_v1.duckdb recorrida en 0.0s
+  -- citibanamex_master.duckdb recorrida en 0.0s
+  -- citibanamex_v1.duckdb recorrida en 0.3s
+  -- clavijero_master.duckdb recorrida en 0.0s
+  -- clavijero_v1.duckdb recorrida en 0.0s
+  -- covid23_master.duckdb recorrida en 0.6s
+  -- covid_v1.duckdb recorrida en 3.2s
+  -- docentes_master.duckdb recorrida en 0.0s
+  -- docentes_v1.duckdb recorrida en 0.0s
+  -- empleadores.duckdb recorrida en 0.4s
+  -- empleadores_v1.duckdb recorrida en 0.5s
+  -- fotos.duckdb recorrida en 0.0s
+  -- fotos_v1.duckdb recorrida en 0.0s
+  -- geo.db recorrida en 0.0s
+  -- hospital_angeles_master.duckdb recorrida en 0.0s
+  -- hospital_angeles_v1.duckdb recorrida en 0.0s
+  -- hsbc_2_master.duckdb recorrida en 0.1s
+  -- hsbc_master.duckdb recorrida en 0.0s
+  -- hsbc_v1.duckdb recorrida en 0.2s
+  -- hsbc_v2.duckdb recorrida en 0.0s
+  [HIT] imss_asegurados.duckdb           imss_2025          curp=HEFJ670314MOCRLN01 n=2     27.35s
+         {'registro_patron': 'D689705710', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+         {'registro_patron': 'D689702110', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+  [HIT] imss_asegurados.duckdb           imss_2025          nss=78876721578        n=2     3.57s
+         {'registro_patron': 'D689705710', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+         {'registro_patron': 'D689702110', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+  -- imss_asegurados.duckdb recorrida en 31.0s
+  [HIT] imss_asegurados_v1.duckdb        imss_2025          curp=HEFJ670314MOCRLN01 n=2     24.6s
+         {'registro_patron': 'D689705710', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+         {'registro_patron': 'D689702110', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+  [HIT] imss_asegurados_v1.duckdb        imss_2025          nss=78876721578        n=2     3.25s
+         {'registro_patron': 'D689705710', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+         {'registro_patron': 'D689702110', 'nss': '78876721578', 'nombre': 'JANETH ILIANA HERRERA FLORES', 'sueldo_raw': '027880', 'curp': 'HEFJ670314MOCRLN01', 'nombre_patron': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORA', 'domicilio_patron': 'OAXACA DE JUAREZ', 'ciudad_estado': 'OAXACA DE JUAREZ OAXACA', 'codigo_postal': '00000', 'empresa_giro': 'ESQUEMA INTEGRAL DE SEGURIDAD SOCIAL', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'cp5': '00000', 'nss_clean': '78876721578'}
+  -- imss_asegurados_v1.duckdb recorrida en 27.9s
+  [HIT] imss_segmentacion.duckdb         imss_personas      curp=HEFJ670314MOCRLN01 n=1     1.08s
+         {'region': 'Sureste', '100': '1', 'agregado_medico': '1F1967OR', 'apellido_materno': 'FLORES', 'apellido_paterno': 'HERRERA', 'curp': 'HEFJ670314MOCRLN01', 'cve_delegacion': '21', 'cve_modalidad': '10', 'cve_nivel_atencion': '1', 'cve_region': '2', 'cve_unidadmedica': '210226252110', 'desc_enfermedad_cama': 'Cáncer de Mama', 'desc_enfermedad_diabetes': 'Diabetes Mellitus', 'desc_enfermedad_hipertension': 'Hipertensión', 'desc_nivel_atencion': 'Primer Nivel', 'edad': '58', 'genero': 'Femenino', 'id_persona': '788767215721967', 'id_calidad': '1', 'id_segmento': '1', 'id_segmento_cama': '16', 'id_segmento_ht': '9', 'id_tipo_derechohabiente': '1', 'modalidad': 'TRABAJADORES PERMANENTES Y TEMPORALES DE LA CIUDAD/ASALARIADOS PERMANENTES', 'nombre': 'JANETH ILIANA', 'nss': '78876721578', 'personas': '1', 'personas_2': '1', 'prioridad': '1', 'prioridad_cama': '1', 'prioridad_ht': '1', 'rango_de_edad': '55 - 59', 'razon_social': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORAS INDEPENDIENTES', 'registro_patronal': 'D6897021', 'rfc': 'IMS421231I45', 'segmentacion_cancer_de_mama': 'Sin información para segmentar', 'segmentacion_diabetes_mellitus': 'Sin informacion para segmentar', 'segmento_hipertension': 'Sin Información para Segmentar', 'tipo_de_derechohabiente': 'TRABAJADOR', 'unidad_medica': 'UMF 65 Sta Lucía del', 'ooad': 'OAXACA', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'nss_clean': '78876721578', 'rfc_clean': 'IMS421231I45', 'rfc_kind': 'PM12'}
+  [HIT] imss_segmentacion.duckdb         imss_personas      nss=78876721578        n=1     0.75s
+         {'region': 'Sureste', '100': '1', 'agregado_medico': '1F1967OR', 'apellido_materno': 'FLORES', 'apellido_paterno': 'HERRERA', 'curp': 'HEFJ670314MOCRLN01', 'cve_delegacion': '21', 'cve_modalidad': '10', 'cve_nivel_atencion': '1', 'cve_region': '2', 'cve_unidadmedica': '210226252110', 'desc_enfermedad_cama': 'Cáncer de Mama', 'desc_enfermedad_diabetes': 'Diabetes Mellitus', 'desc_enfermedad_hipertension': 'Hipertensión', 'desc_nivel_atencion': 'Primer Nivel', 'edad': '58', 'genero': 'Femenino', 'id_persona': '788767215721967', 'id_calidad': '1', 'id_segmento': '1', 'id_segmento_cama': '16', 'id_segmento_ht': '9', 'id_tipo_derechohabiente': '1', 'modalidad': 'TRABAJADORES PERMANENTES Y TEMPORALES DE LA CIUDAD/ASALARIADOS PERMANENTES', 'nombre': 'JANETH ILIANA', 'nss': '78876721578', 'personas': '1', 'personas_2': '1', 'prioridad': '1', 'prioridad_cama': '1', 'prioridad_ht': '1', 'rango_de_edad': '55 - 59', 'razon_social': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORAS INDEPENDIENTES', 'registro_patronal': 'D6897021', 'rfc': 'IMS421231I45', 'segmentacion_cancer_de_mama': 'Sin información para segmentar', 'segmentacion_diabetes_mellitus': 'Sin informacion para segmentar', 'segmento_hipertension': 'Sin Información para Segmentar', 'tipo_de_derechohabiente': 'TRABAJADOR', 'unidad_medica': 'UMF 65 Sta Lucía del', 'ooad': 'OAXACA', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'nss_clean': '78876721578', 'rfc_clean': 'IMS421231I45', 'rfc_kind': 'PM12'}
+  -- imss_segmentacion.duckdb recorrida en 16.5s
+  [HIT] imss_segmentacion_v1.duckdb      imss_personas      curp=HEFJ670314MOCRLN01 n=1     1.03s
+         {'region': 'Sureste', '100': '1', 'agregado_medico': '1F1967OR', 'apellido_materno': 'FLORES', 'apellido_paterno': 'HERRERA', 'curp': 'HEFJ670314MOCRLN01', 'cve_delegacion': '21', 'cve_modalidad': '10', 'cve_nivel_atencion': '1', 'cve_region': '2', 'cve_unidadmedica': '210226252110', 'desc_enfermedad_cama': 'Cáncer de Mama', 'desc_enfermedad_diabetes': 'Diabetes Mellitus', 'desc_enfermedad_hipertension': 'Hipertensión', 'desc_nivel_atencion': 'Primer Nivel', 'edad': '58', 'genero': 'Femenino', 'id_persona': '788767215721967', 'id_calidad': '1', 'id_segmento': '1', 'id_segmento_cama': '16', 'id_segmento_ht': '9', 'id_tipo_derechohabiente': '1', 'modalidad': 'TRABAJADORES PERMANENTES Y TEMPORALES DE LA CIUDAD/ASALARIADOS PERMANENTES', 'nombre': 'JANETH ILIANA', 'nss': '78876721578', 'personas': '1', 'personas_2': '1', 'prioridad': '1', 'prioridad_cama': '1', 'prioridad_ht': '1', 'rango_de_edad': '55 - 59', 'razon_social': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORAS INDEPENDIENTES', 'registro_patronal': 'D6897021', 'rfc': 'IMS421231I45', 'segmentacion_cancer_de_mama': 'Sin información para segmentar', 'segmentacion_diabetes_mellitus': 'Sin informacion para segmentar', 'segmento_hipertension': 'Sin Información para Segmentar', 'tipo_de_derechohabiente': 'TRABAJADOR', 'unidad_medica': 'UMF 65 Sta Lucía del', 'ooad': 'OAXACA', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'nss_clean': '78876721578', 'rfc_clean': 'IMS421231I45', 'rfc_kind': 'PM12'}
+  [HIT] imss_segmentacion_v1.duckdb      imss_personas      nss=78876721578        n=1     0.76s
+         {'region': 'Sureste', '100': '1', 'agregado_medico': '1F1967OR', 'apellido_materno': 'FLORES', 'apellido_paterno': 'HERRERA', 'curp': 'HEFJ670314MOCRLN01', 'cve_delegacion': '21', 'cve_modalidad': '10', 'cve_nivel_atencion': '1', 'cve_region': '2', 'cve_unidadmedica': '210226252110', 'desc_enfermedad_cama': 'Cáncer de Mama', 'desc_enfermedad_diabetes': 'Diabetes Mellitus', 'desc_enfermedad_hipertension': 'Hipertensión', 'desc_nivel_atencion': 'Primer Nivel', 'edad': '58', 'genero': 'Femenino', 'id_persona': '788767215721967', 'id_calidad': '1', 'id_segmento': '1', 'id_segmento_cama': '16', 'id_segmento_ht': '9', 'id_tipo_derechohabiente': '1', 'modalidad': 'TRABAJADORES PERMANENTES Y TEMPORALES DE LA CIUDAD/ASALARIADOS PERMANENTES', 'nombre': 'JANETH ILIANA', 'nss': '78876721578', 'personas': '1', 'personas_2': '1', 'prioridad': '1', 'prioridad_cama': '1', 'prioridad_ht': '1', 'rango_de_edad': '55 - 59', 'razon_social': 'INCORPORACION VOLUNTARIA PARA PERSONAS TRABAJADORAS INDEPENDIENTES', 'registro_patronal': 'D6897021', 'rfc': 'IMS421231I45', 'segmentacion_cancer_de_mama': 'Sin información para segmentar', 'segmentacion_diabetes_mellitus': 'Sin informacion para segmentar', 'segmento_hipertension': 'Sin Información para Segmentar', 'tipo_de_derechohabiente': 'TRABAJADOR', 'unidad_medica': 'UMF 65 Sta Lucía del', 'ooad': 'OAXACA', 'curp_clean': 'HEFJ670314MOCRLN01', 'curp_len': '18', 'curp_kind': 'PF18', 'nss_clean': '78876721578', 'rfc_clean': 'IMS421231I45', 'rfc_kind': 'PM12'}
+  -- imss_segmentacion_v1.duckdb recorrida en 2.7s
+  -- ine_2018.duckdb recorrida en 9.5s
+  -- issste.duckdb recorrida en 0.0s
+  -- issste_v1.duckdb recorrida en 0.0s
+  [HIT] padron.duckdb                    padron             curp=HEFJ670314MOCRLN01 n=1     0.97s
+         {'id': '57764909', 'cve': 'HRFLJN67031420M500', 'edad': '59', 'nombre': 'JANETH ILIANA', 'paterno': 'HERRERA', 'materno': 'FLORES', 'fecnac': '1967-03-14', 'sexo': 'M', 'calle': 'C HUERTA LOS PERALES', 'ext': '104.0', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'cp': '68120', 'e': '20', 'd': '8', 'm': '66', 's': '603', 'l': '1', 'mza': '7', 'consec': '26850472', 'cred': '4', 'folio': '36504519', 'nac': '20', 'curp': 'HEFJ670314MOCRLN01', 'fuente': 'ine'}
+  -- padron.duckdb recorrida en 1.0s
+  [HIT] padron_v1.duckdb                 padron             curp=HEFJ670314MOCRLN01 n=1     0.96s
+         {'id': '57764909', 'cve': 'HRFLJN67031420M500', 'edad': '59', 'nombre': 'JANETH ILIANA', 'paterno': 'HERRERA', 'materno': 'FLORES', 'fecnac': '1967-03-14', 'sexo': 'M', 'calle': 'C HUERTA LOS PERALES', 'ext': '104.0', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'cp': '68120', 'e': '20', 'd': '8', 'm': '66', 's': '603', 'l': '1', 'mza': '7', 'consec': '26850472', 'cred': '4', 'folio': '36504519', 'nac': '20', 'curp': 'HEFJ670314MOCRLN01', 'fuente': 'ine'}
+  -- padron_v1.duckdb recorrida en 1.0s
+  -- repuve.duckdb recorrida en 2.3s
+  -- repuve_v1.duckdb recorrida en 0.1s
+  -- santander_1_master.duckdb recorrida en 0.0s
+  -- santander_2_master.duckdb recorrida en 0.0s
+  -- santander_3_master.duckdb recorrida en 0.0s
+  -- santander_5_master.duckdb recorrida en 0.1s
+  -- santander_6_master.duckdb recorrida en 0.1s
+  -- santander_7_master.duckdb recorrida en 0.1s
+  -- santander_v1.duckdb recorrida en 0.2s
+  -- santander_v2.duckdb recorrida en 0.1s
+  -- santander_v3.duckdb recorrida en 0.2s
+  -- santander_v5.duckdb recorrida en 0.1s
+  -- santander_v6.duckdb recorrida en 0.1s
+  -- santander_v7.duckdb recorrida en 0.2s
+  -- sepomex.db recorrida en 0.0s
+  [HIT] telcel.duckdb                    telcel             rfc=HEFJ670314         n=2     8.81s
+         {'cuenta': '71526005   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BH  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2111009   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'CSL59 ', 'telefono': '9515579981   ', 'st_tel': 'AC    ', 'motivo': 'CAMGR  ', 'fecha_cel': '2160618   ', 'gsm_ind': '1  ', 'marca': 'LG         ', 'modelo': 'X180G        ', 'dat_orig': 'TOX    ', 'dat_actual': 'TOX    ', 'adendum': '2160527   ', 'plazo': '18   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9511447540   ', 'esn': '00000000000   ', 'imei': '354597074306025   ', 'iccid': '8952020216370054001  ', 'fecha_plan': '2160527   ', 'fecha_eq': '2160618   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': 'LYDIA FLORES-9511447539     ', 'contacto2': 'SOREL YESCAS-9515153266     ', 'plan_orig': 'TX271 ', 'renaut': 'NM   ', 'archivo_origen': 'TELCEL 7.txt', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+         {'cuenta': '72165168   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BN  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2130831   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'PRD02 ', 'telefono': '9512273474   ', 'st_tel': 'AC    ', 'motivo': 'MISRA  ', 'fecha_cel': '2151008   ', 'gsm_ind': '1  ', 'marca': 'SAM         ', 'modelo': 'G900M        ', 'dat_orig': 'CAO49172  ', 'dat_actual': 'CAO49172  ', 'adendum': '2150523   ', 'plazo': '21   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9512051612   ', 'esn': '00000000000   ', 'imei': '353111067490555   ', 'iccid': '8952020314370252087  ', 'fecha_plan': '2151008   ', 'fecha_eq': '2150523   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': '9511797091 ANAHI PEREZ SANTAEL ', 'contacto2': '9515153266 SOREL YESCAS ABASCA ', 'plan_orig': 'JG074 ', 'renaut': 'NC   ', 'archivo_origen': 'TELCEL 7.txt', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+  -- telcel.duckdb recorrida en 8.9s
+  -- telcel1_master.duckdb recorrida en 0.1s
+  [HIT] telcel_master_v2.duckdb          telcel_46m_proc    rfc=HEFJ670314         n=2     6.63s
+         {'cuenta': '71526005', 'plan_actual': 'CSL59', 'telefono': '9515579981', 'marca': 'LG', 'modelo': 'X180G', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '354597074306025', 'iccid': '8952020216370054001', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+         {'cuenta': '72165168', 'plan_actual': 'PRD02', 'telefono': '9512273474', 'marca': 'SAM', 'modelo': 'G900M', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '353111067490555', 'iccid': '8952020314370252087', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+  -- telcel_master_v2.duckdb recorrida en 6.7s
+  [HIT] telcel_mexico_master.duckdb      personas           rfc=HEFJ670314         n=2     0.13s
+         {'cuenta': '71526005   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BH  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2111009   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'CSL59 ', 'telefono': '9515579981   ', 'st_tel': 'AC    ', 'motivo': 'CAMGR  ', 'fecha_cel': '2160618   ', 'gsm_ind': '1  ', 'marca': 'LG         ', 'modelo': 'X180G        ', 'dat_orig': 'TOX    ', 'dat_actual': 'TOX    ', 'adendum': '2160527   ', 'plazo': '18   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9511447540   ', 'esn': '00000000000   ', 'imei': '354597074306025   ', 'iccid': '8952020216370054001  ', 'fecha_plan': '2160527   ', 'fecha_eq': '2160618   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': 'LYDIA FLORES-9511447539     ', 'contacto2': 'SOREL YESCAS-9515153266     ', 'plan_orig': 'TX271 ', 'renaut': 'NM   '}
+         {'cuenta': '72165168   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BN  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2130831   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'PRD02 ', 'telefono': '9512273474   ', 'st_tel': 'AC    ', 'motivo': 'MISRA  ', 'fecha_cel': '2151008   ', 'gsm_ind': '1  ', 'marca': 'SAM         ', 'modelo': 'G900M        ', 'dat_orig': 'CAO49172  ', 'dat_actual': 'CAO49172  ', 'adendum': '2150523   ', 'plazo': '21   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9512051612   ', 'esn': '00000000000   ', 'imei': '353111067490555   ', 'iccid': '8952020314370252087  ', 'fecha_plan': '2151008   ', 'fecha_eq': '2150523   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': '9511797091 ANAHI PEREZ SANTAEL ', 'contacto2': '9515153266 SOREL YESCAS ABASCA ', 'plan_orig': 'JG074 ', 'renaut': 'NC   '}
+  -- telcel_mexico_master.duckdb recorrida en 0.2s
+  [HIT] telcel_v1.duckdb                 telcel             rfc=HEFJ670314         n=2     0.6s
+         {'cuenta': '71526005   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BH  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2111009   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'CSL59 ', 'telefono': '9515579981   ', 'st_tel': 'AC    ', 'motivo': 'CAMGR  ', 'fecha_cel': '2160618   ', 'gsm_ind': '1  ', 'marca': 'LG         ', 'modelo': 'X180G        ', 'dat_orig': 'TOX    ', 'dat_actual': 'TOX    ', 'adendum': '2160527   ', 'plazo': '18   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9511447540   ', 'esn': '00000000000   ', 'imei': '354597074306025   ', 'iccid': '8952020216370054001  ', 'fecha_plan': '2160527   ', 'fecha_eq': '2160618   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': 'LYDIA FLORES-9511447539     ', 'contacto2': 'SOREL YESCAS-9515153266     ', 'plan_orig': 'TX271 ', 'renaut': 'NM   ', 'archivo_origen': 'TELCEL 7.txt', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+         {'cuenta': '72165168   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BN  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2130831   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'PRD02 ', 'telefono': '9512273474   ', 'st_tel': 'AC    ', 'motivo': 'MISRA  ', 'fecha_cel': '2151008   ', 'gsm_ind': '1  ', 'marca': 'SAM         ', 'modelo': 'G900M        ', 'dat_orig': 'CAO49172  ', 'dat_actual': 'CAO49172  ', 'adendum': '2150523   ', 'plazo': '21   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9512051612   ', 'esn': '00000000000   ', 'imei': '353111067490555   ', 'iccid': '8952020314370252087  ', 'fecha_plan': '2151008   ', 'fecha_eq': '2150523   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': '9511797091 ANAHI PEREZ SANTAEL ', 'contacto2': '9515153266 SOREL YESCAS ABASCA ', 'plan_orig': 'JG074 ', 'renaut': 'NC   ', 'archivo_origen': 'TELCEL 7.txt', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10'}
+  -- telcel_v1.duckdb recorrida en 0.6s
+  -- telcel_v2.duckdb recorrida en 0.5s
+  [HIT] telcel_v3.duckdb                 personas           rfc=HEFJ670314         n=2     29.24s
+         {'cuenta': '71526005', 'plan_actual': 'CSL59', 'telefono': '9515579981', 'marca': 'LG', 'modelo': 'X180G', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '354597074306025', 'iccid': '8952020216370054001', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10', 'telefono_clean': '9515579981'}
+         {'cuenta': '72165168', 'plan_actual': 'PRD02', 'telefono': '9512273474', 'marca': 'SAM', 'modelo': 'G900M', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '353111067490555', 'iccid': '8952020314370252087', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10', 'telefono_clean': '9512273474'}
+  [HIT] telcel_v3.duckdb                 telcel_46m_proc    rfc=HEFJ670314         n=2     29.24s
+         {'cuenta': '71526005', 'plan_actual': 'CSL59', 'telefono': '9515579981', 'marca': 'LG', 'modelo': 'X180G', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '354597074306025', 'iccid': '8952020216370054001', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10', 'telefono_clean': '9515579981'}
+         {'cuenta': '72165168', 'plan_actual': 'PRD02', 'telefono': '9512273474', 'marca': 'SAM', 'modelo': 'G900M', 'nombre1': 'JANETH ILIANA', 'nombre2': 'HERRERA FLORES', 'rfc': 'HEFJ670314', 'domicilio': 'HUERTA LOS PERALES', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS', 'ciudad': 'OAXACA DE JREZ', 'edo': 'OAX', 'cp': '68120', 'imei': '353111067490555', 'iccid': '8952020314370252087', 'archivo_origen': 'telcel_46M', 'rfc_clean': 'HEFJ670314', 'rfc_len': '10', 'rfc_kind': 'PF10', 'telefono_clean': '9512273474'}
+  -- telcel_v3.duckdb recorrida en 58.6s
+  [HIT] telcel_v4.duckdb                 personas           rfc=HEFJ670314         n=2     1.38s
+         {'cuenta': '71526005   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BH  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2111009   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'CSL59 ', 'telefono': '9515579981   ', 'st_tel': 'AC    ', 'motivo': 'CAMGR  ', 'fecha_cel': '2160618   ', 'gsm_ind': '1  ', 'marca': 'LG         ', 'modelo': 'X180G        ', 'dat_orig': 'TOX    ', 'dat_actual': 'TOX    ', 'adendum': '2160527   ', 'plazo': '18   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9511447540   ', 'esn': '00000000000   ', 'imei': '354597074306025   ', 'iccid': '8952020216370054001  ', 'fecha_plan': '2160527   ', 'fecha_eq': '2160618   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': 'LYDIA FLORES-9511447539     ', 'contacto2': 'SOREL YESCAS-9515153266     ', 'plan_orig': 'TX271 ', 'renaut': 'NM   ', 'telefono_clean': '9515579981'}
+         {'cuenta': '72165168   ', 'padre': '0       ', 'st_cta': 'AC   ', 'st_cob': 'BN  ', 'cls_crd': 'BU    ', 'tipo': 'IN  ', 'ciclo': '12   ', 'fecha_activ': '2130831   ', 'fecha_cancel': '0      ', 'fecha_term': '0      ', 'plan_actual': 'PRD02 ', 'telefono': '9512273474   ', 'st_tel': 'AC    ', 'motivo': 'MISRA  ', 'fecha_cel': '2151008   ', 'gsm_ind': '1  ', 'marca': 'SAM         ', 'modelo': 'G900M        ', 'dat_orig': 'CAO49172  ', 'dat_actual': 'CAO49172  ', 'adendum': '2150523   ', 'plazo': '21   ', 'nombre1': 'JANETH ILIANA          ', 'nombre2': 'HERRERA FLORES         ', 'rfc': 'HEFJ670314     ', 'domicilio': 'HUERTA LOS PERALES       ', 'numero': '104   ', 'colonia': 'FRACC TRINIDAD DE LAS HUERTAS  ', 'ciudad': 'OAXACA DE JREZ  ', 'edo': 'OAX   ', 'cp': '68120    ', 'tel_contacto': '9512051612   ', 'esn': '00000000000   ', 'imei': '353111067490555   ', 'iccid': '8952020314370252087  ', 'fecha_plan': '2151008   ', 'fecha_eq': '2150523   ', 'tp_rfc': 'F   ', 'tp_pago': 'EF    ', 'contacto1': '9511797091 ANAHI PEREZ SANTAEL ', 'contacto2': '9515153266 SOREL YESCAS ABASCA ', 'plan_orig': 'JG074 ', 'renaut': 'NC   ', 'telefono_clean': '9512273474'}
+  -- telcel_v4.duckdb recorrida en 1.6s
+
+[*] barrido terminado en 178.1s
+
+==============================================================================
+RESUMEN DEL BARRIDO
+==============================================================================
+
+rfc=HEFJ670314: 7 tabla(s) con coincidencia, 14 fila(s)
+   telcel.duckdb                    telcel             n=2
+   telcel_master_v2.duckdb          telcel_46m_proc    n=2
+   telcel_mexico_master.duckdb      personas           n=2
+   telcel_v1.duckdb                 telcel             n=2
+   telcel_v3.duckdb                 personas           n=2
+   telcel_v3.duckdb                 telcel_46m_proc    n=2
+   telcel_v4.duckdb                 personas           n=2
+
+curp=HEFJ670314MOCRLN01: 6 tabla(s) con coincidencia, 8 fila(s)
+   imss_asegurados.duckdb           imss_2025          n=2
+   imss_asegurados_v1.duckdb        imss_2025          n=2
+   imss_segmentacion.duckdb         imss_personas      n=1
+   imss_segmentacion_v1.duckdb      imss_personas      n=1
+   padron.duckdb                    padron             n=1
+   padron_v1.duckdb                 padron             n=1
+
+nss=78876721578: 4 tabla(s) con coincidencia, 6 fila(s)
+   imss_asegurados.duckdb           imss_2025          n=2
+   imss_asegurados_v1.duckdb        imss_2025          n=2
+   imss_segmentacion.duckdb         imss_personas      n=1
+   imss_segmentacion_v1.duckdb      imss_personas      n=1
+
+TWINS de contenido (mismo corpus; no sumar dos veces):
+   att_v1.duckdb  ==  att.duckdb
+   repuve_v1.duckdb  ==  repuve.duckdb
+   empleadores_v1.duckdb  ==  empleadores.duckdb
+   telcel_v2.duckdb  ==  telcel1_master.duckdb
+   telcel_v3.duckdb  ==  telcel_master_v2.duckdb
+   telcel_v4.duckdb  ==  telcel_mexico_master.duckdb
+   covid_v1.duckdb  ==  covid23_master.duckdb
+   banorte_v1.duckdb  ==  banorte_master.duckdb
+   hsbc_v1.duckdb  ==  hsbc_master.duckdb
+   citibanamex_v1.duckdb  ==  citibanamex_master.duckdb
+   bancomer_v1.duckdb  ==  bancomer_master.duckdb
+   bancoppel_v1.duckdb  ==  bancoppel_master.duckdb
+   amex_v1.duckdb  ==  amex_master.duckdb
+   clavijero_v1.duckdb  ==  clavijero_master.duckdb
+   docentes_v1.duckdb  ==  docentes_master.duckdb
+   hospital_angeles_v1.duckdb  ==  hospital_angeles_master.duckdb
+
+Bases excluidas / con problemas:
+   cfe_SIN_ESTADO-003.duckdb: sin tablas en duckdb_tables()
+   perfil_completo.duckdb: IOException: IO Error: Could not set lock on file "/mnt/disco2/projects/kyc/proyecto_kyc/bases/perfil_completo.duckdb": Conflicting l

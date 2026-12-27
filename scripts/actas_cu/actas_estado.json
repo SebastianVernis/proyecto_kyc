@@ -1,0 +1,20 @@
+{
+ "nacimiento:DESA860222MSLLSN09": {
+  "uuid": "",
+  "status": "failed",
+  "error": "No fue posible completar la consulta, favor de reintentar más tarde",
+  "ultimo_intento": "2026-10-12 14:30:28"
+ },
+ "nacimiento:HUCF790103HOCRRR08": {
+  "uuid": "",
+  "status": "failed",
+  "error": "No fue posible completar la consulta, favor de reintentar más tarde",
+  "ultimo_intento": "2026-10-12 14:30:49"
+ },
+ "matrimonio:DESA860222MSLLSN09": {
+  "uuid": "",
+  "status": "failed",
+  "error": "No fue posible completar la consulta, favor de reintentar más tarde",
+  "ultimo_intento": "2026-10-12 14:31:11"
+ }
+}

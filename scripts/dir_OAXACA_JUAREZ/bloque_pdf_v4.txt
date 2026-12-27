@@ -1,0 +1,271 @@
+    H1("1. Hallazgo: los responsables del atentado digital")
+    P("El ataque contra Eduardo «Lalo» Ximénez de Sandoval no es una página suelta ni un arrebato: es una red "
+      "montada con antelación, operada desde un perfil sin identidad verificable y orientada en una sola "
+      "dirección política — San Juan Bautista Tuxtepec, a favor de Gaby Delgado y de Fernando Huerta Cerecedo. "
+      "Lo que sigue es el reparto de responsabilidades que sostienen los datos, con el grado de sustento de cada "
+      "línea a la vista.")
+    TABLE(["Quién", "Papel en el atentado", "Nivel de sustento"],
+          [["Perfil responsable 61594823667553", "Único nodo que publica: materializa todo el contenido del ataque", "Evidencia directa"],
+           ["«Iliana Herrera» — alias", "Administra y es propietaria de las tres páginas; sin identidad real establecida", "Evidencia indirecta"],
+           ["Sol Villegas — página creada el 17-ago-2026", "Puente entre las páginas de la red; existe cinco semanas antes del ataque", "Evidencia estructural"],
+           ["Cuentos de la Cuarta", "Emula el comportamiento de la cabecera", "Evidencia estructural"],
+           ["69 autores · 1,385 reacciones · 293 compartidos, sin pauta", "Capa de amplificación ejecutada a mano", "Evidencia de comportamiento"],
+           ["Gaby Delgado (Ana Gabriela Delgado) y Fernando Huerta Cerecedo", "Dirección política a la que converge toda la red, en el municipio del atacado", "Hipótesis de autoría intelectual"]],
+          [44, 88, 44])
+    P("La lectura de conjunto: hay una operación, hay quien la ejecuta y hay una dirección que la explica. Los dos "
+      "primeros renglones son la maquinaria; los dos siguientes, la infraestructura que la sostiene; el quinto, la "
+      "mano que amplifica; el último, la dirección a la que todo apunta.")
+    H2("a) El nodo de publicación — evidencia directa")
+    P("El contenido se materializa desde el perfil responsable `61594823667553`, creado el 24 de septiembre de "
+      "2026 y con 15 días de antigüedad al momento del análisis. Es la única entidad que publica: las tres "
+      "páginas de la red sirven de fachada, y las variantes de marca existen para repetir el nombre. Quien "
+      "controla ese perfil controla el ataque.")
+    H2("b) El alias administrativo — evidencia indirecta")
+    P("Sobre el perfil responsable se sitúa la cuenta «Iliana Herrera», Page Owner de las tres páginas, sin "
+      "identidad real establecida. El alias administra, pero no firma: no hay un dato de contacto verificable "
+      "atribuible a una persona física. El detalle del descarte está en la sección 3.")
+    H2("c) La infraestructura previa — evidencia estructural")
+    P("Sol Villegas existe como página desde el 17 de agosto de 2026 y enlaza las dos páginas del expediente; "
+      "Cuentos de la Cuarta replica el comportamiento de la cabecera. Son activos que existían antes del ataque y "
+      "que no se explican como reacción a una noticia: la estructura se montó y después se lanzó.")
+    H2("d) La capa de amplificación — evidencia de comportamiento")
+    P("1,385 reacciones, 293 compartidos y 77 comentarios sin pauta publicitaria, sobre una página que no sigue a "
+      "nadie y con cinco semanas de vida. La amplificación es manual. Los 69 autores de los comentarios "
+      "constituyen la capa visible de esa operación, aunque ninguno de ellos aparece entre los seguidores "
+      "capturados: son dos anillos distintos de la misma estructura.")
+    H2("e) LOS ORQUESTADORES — la dirección política")
+    P("Los orquestadores no se identifican por un nombre en un registro, sino por la dirección en la que toda la "
+      "maquinaria empuja. La red entera —las tres páginas, los seguidores capturados, los 69 comentaristas— sigue "
+      "a Gaby Delgado y a Fernando Huerta Cerecedo; y el ataque se dirige contra Lalo Ximénez de Sandoval, en el "
+      "mismo municipio y por la misma Presidencia Municipal de San Juan Bautista Tuxtepec.")
+    P("Es el indicio más fuerte del expediente: no hay una sola pieza de la red que no apunte en esa dirección. "
+      "Gaby Delgado aparece por partida doble entre los seguidos —«Soy Gaby Delgado» y la cuenta verificada «Ana "
+      "Gabriela Delgado», ambas de San Juan Bautista Tuxtepec— y Fernando Huerta Cerecedo figura en la misma "
+      "lista, junto a las páginas institucionales del municipio. La coincidencia entre a quién sirve la red y a "
+      "quién golpea no es una lectura de contexto: está en las capturas.")
+    P("El límite, dicho sin adornos: la convergencia acredita a quién beneficia el ataque y quién está en el "
+      "extremo receptor de la operación; no acredita quién la pagó ni quién la ordenó. Sin pauta publicitaria no "
+      "hay rastro de facturación, y sin los registros de administración del perfil no hay una firma. Por eso esta "
+      "línea se sostiene como hipótesis de autoría intelectual y no como hecho probado.")
+    H2("Qué cerraría el caso")
+    BUL("El correo o el teléfono con que se registró el perfil 61594823667553, o su registro de inicio de sesión: "
+        "es el paso de la dirección política a la persona que ordena.", 9.5)
+    BUL("La identidad de quien creó la página Sol Villegas el 17 de agosto de 2026, cinco semanas antes del "
+        "ataque: es el nodo que ata la infraestructura a la operación.", 9.5)
+    BUL("Los administradores de las páginas institucionales de Tuxtepec que la red sigue: permitiría confirmar o "
+        "descartar un vínculo orgánico con la administración municipal.", 9.5)
+
+    H1("2. Punto de partida: la cuenta «Iliana Herrera»")
+    P("El expediente arranca en un perfil, no en una persona. La cuenta que administra y es propietaria de las "
+      "tres páginas de la red se presenta como «llana Herrera». Todo lo que sigue —las páginas, los seguidores, "
+      "los comentarios, la línea editorial— cuelga de ese identificador.")
+    KV([("Nombre mostrado en la cuenta", "«llana Herrera»", None),
+        ("ID del perfil", "61593443505482", None),
+        ("Rol", "Page Owner y Admin de las tres páginas · Age of Facebook 45", None),
+        ("Domicilio declarado por la plataforma", "Oaxaca de Juárez, Oaxaca · CP 68050", None),
+        ("Correos", "«correos redactados» — sin dirección visible en la ficha", None),
+        ("Páginas que administra", "El Blog del Capo · La Molienda · El blog del Capo (variante)", None),
+        ("Ventana de actividad registrada", "24-sep-2026 a 10-oct-2026 · 7 entradas con IP y código postal", None)])
+    P("Las siete entradas de actividad del expediente —cada una con su dirección IP y el código postal desde el "
+      "que se registró la publicación— comparten una sola coordenada, 17.0606, -96.7254, que la geocodificación "
+      "inversa sitúa en el Zócalo de Oaxaca. Es el centro geográfico de la ciudad, no una finca: aporta precisión "
+      "de municipio y ninguna de dirección. Los códigos postales que las entradas declaran (68043 en cinco de "
+      "ellas, 68044 y 68050 en las restantes) pertenecen al dato declarado por la cuenta, no al punto.")
+    TABLE(["Fecha y hora (PDT)", "Dirección IP", "Operador", "CP declarado"],
+          [["10/07/2026, 22:27", "189.150.222.122", "Uninet (Telmex/Infinitum)", "68043"],
+           ["10/06/2026, 22:19", "189.150.222.122", "Uninet (Telmex/Infinitum)", "68043"],
+           ["10/05/2026, 10:57", "177.238.21.119", "Cablemas (Izzi)", "68044"],
+           ["10/02/2026, 08:17", "189.129.69.52", "Uninet (Telmex/Infinitum)", "68043"],
+           ["09/29/2026, 06:18", "189.150.221.79", "Uninet (Telmex/Infinitum)", "68043"],
+           ["09/24/2026, 15:26", "177.238.18.253", "Cablemas (Izzi)", "68050"],
+           ["09/24/2026, 11:51", "189.150.221.79", "Uninet (Telmex/Infinitum)", "68043"]],
+          [44, 40, 46, 45])
+
+    H1("3. La identidad real de la cuenta: por qué se asume alias o nombre falso")
+    P("Se buscó a la persona detrás del perfil por nombre, en el padrón electoral, en las bases de telefonía, en "
+      "el registro federal de contribuyentes, en el IMSS y en el patrimonio a nombre de cada candidata. El "
+      "resultado es concluyente en un solo sentido: no hay ninguna coincidencia certera que ate la cuenta a una "
+      "persona identificada. Por eso el nombre mostrado se trata como alias, y la identidad de quien opera queda "
+      "sin atribuir.")
+    P("Dos personas reales compiten por corresponder al perfil, y cada una coincide en un elemento distinto:")
+    TABLE(["Elemento", "Janeth Iliana Herrera Flores", "Liliana Herrera Martínez", "Veredicto"],
+          [["Nombre", "Contiene «Iliana Herrera»: 2 de sus 4 componentes", "Sólo comparte el apellido Herrera", "Parcial en ambas"],
+           ["Municipio", "Oaxaca de Juárez (padrón y telefonía)", "Oaxaca de Juárez", "Ambas"],
+           ["CP declarado 68050", "Vive en 68120 (Trinidad de las Huertas)", "Vive en 68050 (Reforma, Almendros 721)", "Sólo Liliana"],
+           ["Padrón electoral", "Sí · CURP HEFJ670314MOCRLN01", "No localizada", "Sólo Janeth"],
+           ["RFC ante el SAT", "HEFJ670314MA0 · válido", "HEML890402 · sólo en telefonía", "Ambas"],
+           ["Seguridad social", "IMSS · NSS 78876721578 · UMF 65 Santa Lucía del Camino · AFORE INVERCAP", "Sin registro", "Sólo Janeth"],
+           ["Huella financiera", "Cero registros bancarios; sólo el volcado telefónico", "Cero banca, cero ATT, cero COVID", "Ninguna"]],
+          [34, 56, 46, 38])
+    P("Cómo se lee: una coincide por nombre y es la única con identidad plena; la otra coincide por código postal, "
+      "que es justamente el dato que la plataforma declara. Una diferencia de código postal se explica con "
+      "facilidad —una dirección anterior, la casa de un familiar—, pero eso no convierte ninguna de las dos en "
+      "la operadora de la cuenta. Y la asimetría inversa tampoco cierra: el parecido de nombre es de dos "
+      "componentes sobre cuatro, y falta «Janeth» y «Flores».")
+    P("La cuenta, además, declara vivir en el CP 68050 mientras la candidata que coincide por nombre vive en el "
+      "68120. Ninguno de los tres datos de contacto que el perfil expone —correo, teléfono, dirección— pertenece "
+      "a ninguna de las dos de forma verificable. El correo «iliana_flores67@hotmail.com» que aparece en el "
+      "registro de AFORE pertenece a la candidata, no a la cuenta: es el dato de una persona real, no la "
+      "prueba de que esa persona opere el perfil.")
+    H2("Conclusión de la sección")
+    P("El nombre «Iliana Herrera» se asume como alias o nombre falso. La identidad real de quien administra "
+      "las páginas no queda establecida por el nombre, el domicilio ni los contactos. Se establece —si acaso— por "
+      "el comportamiento de la red, que es lo que documentan las secciones siguientes. Todo dato de persona física "
+      "que aparezca en este expediente se refiere a una candidata, nunca a la operadora confirmada.")
+
+    H1("4. La página atacante y su línea editorial")
+    KV([("Nombre", "El Blog del Capo", None),
+        ("ID de página", "1381316491723323", None),
+        ("Tipo", "EntProfileDelegatePage (perfil operado como página)", None),
+        ("Creada", "24/09/2026 09:24 · renombrada el 25/09/2026 a las ~15 h", None),
+        ("Seguidores / seguidos", "769 seguidores · 0 seguidos (medición del 10-oct-2026)", None),
+        ("Categoría declarada", "Medios de comunicación", None),
+        ("Perfil responsable", "61594823667553 · Age of Facebook 15 días", None),
+        ("Zero Trust Home", "México (MX) · CP predicho 68043", None),
+        ("Strike History", "0 / 0 / 0 / 0 — sin sanciones", None)])
+    P("La página no informa: ataca. En diecisiete días publicó diez piezas, todas contra el mismo blanco. "
+      "«El Blog del Capo» no es un medio de comunicación, como declara su categoría: es un nodo de publicación "
+      "política con una sola línea.")
+    TABLE(["Fecha", "Titular o arranque de la pieza", "Formato"],
+          [["10/10", "¡PACTO DE TERROR Y CAFÉ! ¡LALO JIMÉNEZ Y EMILIO MONTERO EXPORTAN LA VIOLENCIA DEL ISTMO A TUXTEPEC!", "Reel"],
+           ["10/08", "Mientras Lalo Ximénez sueña con ser presidente municipal de Tuxtepec y juega con el futuro de todos…", "Reel"],
+           ["10/07", "¡EL «FINO» PROTEGIDO DE LA CUARTA TRANSFORMACIÓN! …anda Eduardo X…", "Reel"],
+           ["10/05", "El pésame ya salió. La seguridad, no. Jara posteó el sentimiento. Lalo se quedó en la silla.", "Post"],
+           ["10/02", "¡EL NEGOCIO DEL SIGLO… A COSTILLA DE LA SEGURIDAD! …el mill…", "Post"],
+           ["09/29", "¿De qué platican los intocables? Mientras a algunos se les cae el teatrito…", "Post"],
+           ["09/24", "¿Creyeron que se iban a librar tan fácil? El eterno suspirante de la Cuenca vuelve a la carga…", "Reel"]],
+          [20, 118, 24])
+    P("El blanco es uno solo y está nombrado: Eduardo «Lalo» Ximénez de Sandoval, señalado como aspirante a la "
+      "presidencia municipal de San Juan Bautista Tuxtepec, y Emilio Montero, ex titular de la AEPO, que "
+      "aparece en las piezas como su acompañante. Dos piezas más de la misma página, sin texto recuperable, se "
+      "publicaron el mismo día de su creación.")
+    P("Nota de verificación: el apellido del blanco aparece como «Ximénez» en unas piezas y como «Jiménez» en el "
+      "reel más reciente. Se conserva cada grafía tal como está publicada; ambas señalan al mismo perfil público.")
+
+    H1("5. El reel del 10 de octubre: alcance sin pauta")
+    P("La pieza más reciente es un video de diez segundos. Se extrajo con los actores oficiales de Apify —el "
+      "scraper de reels devolvió «empty or private data», y fue el scraper de posts el que abrió el contenido— y "
+      "sus métricas son las siguientes:")
+    TABLE(["Métrica", "Valor"],
+          [["Likes y reacciones", "1,385"],
+           ["Comentarios", "77"],
+           ["Compartidos", "293"],
+           ["Duración", "10 s"],
+           ["Privacidad", "Pública"],
+           ["Anuncios asociados", "Ninguno — Facebook marca el post con should_display_ad_info: false"]],
+          [62, 100])
+    P("Ese texto es el del reel, íntegro:")
+    P("«¡PACTO DE TERROR Y CAFÉ! ¡LALO JIMÉNEZ Y EMILIO MONTERO EXPORTAN LA VIOLENCIA DEL ISTMO A TUXTEPEC! "
+      "¡Alianzas oscuras al descubierto! El oficial mayor de la Secretaría de Seguridad Pública, Lalo Jiménez, y "
+      "el ex titular de la AEPO, Emilio Montero, fueron capturados muy sonrientes tejiendo redes con la escuela de "
+      "Juchitán y el grupo de Los Cromos. ¡A por Tuxtepec! El plan del «oficial» es claro y cínico: llevar toda la "
+      "inseguridad, los nexos con el crimen organizado y la violencia del Istmo directamente a gobernar San Juan "
+      "Bautista Tuxtepec. ¡El pueblo no tolerará que utilicen la estructura oficial para sembrar terror y "
+      "chapulinear al poder!»")
+    P("Se consultó la biblioteca de anuncios de Meta por los tres objetos de la red —la página, el perfil "
+      "responsable y La Molienda— en los dos estados posibles, activos e inactivos. Seis consultas, cero "
+      "anuncios, todas con la consulta marcada como completa y el sistema sin incidencias:")
+    TABLE(["Objeto consultado", "ID", "Anuncios activos", "Anuncios inactivos"],
+          [["El Blog del Capo (página)", "1381316491723323", "0", "0"],
+           ["Perfil responsable", "61594823667553", "0", "0"],
+           ["La Molienda", "1325966947268771", "0", "0"]],
+          [62, 40, 37, 37])
+    P("La consecuencia es la más útil de esta sección: 1,385 reacciones y 293 compartidos sin un solo peso "
+      "de pauta publicitaria. En una página creada el 24 de septiembre y que no sigue a nadie, ese alcance no "
+      "proviene de una audiencia: proviene de amplificación ejecutada a mano. La ausencia de anuncios no es un "
+      "hueco en la investigación, es un hallazgo.")
+    H2("Los comentarios")
+    P("Los 77 comentarios provienen de 69 autores distintos: casi nadie comenta dos veces, y entre todos "
+      "suman apenas 74 «me gusta». De las 77 voces, tres dicen más que el resto:")
+    TABLE(["Autor", "Likes", "Comentario"],
+          [["Jose Luis Jimenez Luis", "13", "«Ahhh que tiempos aquellos cuando te gustaban cafés caros y ahora ni el café familiar puedes…»"],
+           ["Adán Reyes Hernández", "12", "«Deben regular la Inteligencia Artificial o Facebook debe prohibir este tipo de publicación»"],
+           ["Jesus Felipe", "8", "«No sé burlen Lalo el amigo de los tux Oaxaca ánimo Lalo tux y dios contigo»"],
+           ["Keneth Miguel Sanchez Zurita", "3", "«Dicen que el miedo no anda en burro. Ya se dieron cuenta que Lalo es el puntero…»"],
+           ["Luis Terán", "2", "«pinche guerra sucia !»"]],
+          [50, 18, 94])
+    P("Los dos comentarios más votados no discuten el contenido: uno se burla del blanco en lo personal y el otro "
+      "acusa a la publicación de ser generada. Y entre los mejor votados hay dos que la defienden a él. Es decir, "
+      "el público no está comprando el marco de la página; está reaccionando contra ella, a favor del atacado o "
+      "señalándola como campaña sucia.")
+    P("Dato operativo: ninguno de los ocho seguidores capturados aparece comentando este reel. Seguidores y "
+      "comentaristas son dos poblaciones distintas y no deben tratarse como una sola red.")
+
+    H1("6. La red descubierta")
+    P("Alrededor de la página atacante hay un conjunto de cuentas que no publican: sostienen. Su forma se repite y "
+      "es lo que permite describirla como red y no como coincidencia.")
+    TABLE(["Cuenta", "Tipo", "Papel"],
+          [["El Blog del Capo", "Página · 769 seguidores · 0 seguidos", "Nodo atacante. Cabecera del expediente"],
+           ["La Molienda", "Página · 3 seguidores · 0 seguidos", "Página hermana, del mismo dueño"],
+           ["El blog del Capo (variante)", "Página", "Duplicado de marca con ID distinto"],
+           ["Cuentos de la Cuarta", "Página", "Emula el comportamiento de la cabecera"],
+           ["Sol Villegas", "Página · «Blog personal» · 1 seguidor", "Puente: único seguidor común a las dos páginas del expediente. Creada el 17-ago-2026, cinco semanas antes que la atacante"],
+           ["Rosaura Ramírez", "Cuenta", "Sigue a la cabecera, a la que emula y a Gaby Delgado, siempre"],
+           ["Dxandi 2.0 · Vicky de la Parra · Isabel Medina · Alejandra Álvarez del Castillo · Abigall Gutiérrez · Relleno de puerco doña Camí", "Cuentas", "Seguidores visibles de la página atacante"],
+           ["69 autores", "Cuentas", "Capa de comentarios: 77 comentarios sobre el reel del 10 de octubre"]],
+          [52, 40, 84])
+    if p.get_y() + 122 > BOT(): p.add_page()
+    y = p.get_y(); iw = EPW * 0.94; ih = iw * 1020 / 1560
+    p.image(DIAG, x=(p.w - iw) / 2, y=y, w=iw); p.set_y(y + ih + 1.5)
+    p.set_font("S", "", 8.2); p.set_text_color(*GRIS)
+    p.multi_cell(EPW, 4.0, "Dorado: alias operador · Rojo: página atacante y dirección del ataque · Gris: páginas "
+                           "de la red (Sol Villegas es el puente) · Azul: capa de amplificación · Verde: polos "
+                           "políticos a los que converge",
+                 new_x=XPos.LMARGIN, new_y=YPos.NEXT, align="C")
+    p.set_text_color(*TEXTO); p.ln(2)
+
+    P("Los rasgos que la identifican como red:")
+    BUL("Las dos páginas del expediente tienen 0 seguidos. No consumen contenido: sólo emiten. Una cuenta "
+        "orgánica sigue a alguien; un nodo de publicación no sigue a nadie.", 9.5)
+    BUL("Hay un nodo puente. Sol Villegas es una página —no un perfil personal— creada el 17 de agosto de "
+        "2026, cinco semanas antes que la página atacante, y es el único seguidor que aparece a la vez en El Blog "
+        "del Capo y en La Molienda. La infraestructura existe antes que el ataque.", 9.5)
+    BUL("El sufijo «2.0» en «Dxandi 2.0» y la grafía anómala «Abigall» (con doble L) en un nombre de "
+        "seguidora son las marcas típicas de cuentas rehechas o duplicadas.", 9.5)
+    BUL("El patrón de seguimiento converge. Rosaura Ramírez sigue, en una sola pantalla, a la página del "
+        "expediente, a la que emula su comportamiento y a Gaby Delgado por partida doble: «Soy Gaby Delgado» y la "
+        "cuenta verificada «Ana Gabriela Delgado».", 9.5)
+    BUL("El ecosistema es de un solo municipio. Todo lo que sigue Rosaura Ramírez pertenece a San Juan "
+        "Bautista Tuxtepec: el Gobierno Municipal 2025-2027, el DIF municipal, Las Margaritas y las dos cuentas de "
+        "Gaby Delgado. No es una red de Oaxaca en general.", 9.5)
+
+    H1("7. Convergencia política: los dos polos")
+    P("Toda la red —páginas, seguidores y comentaristas— converge en el mismo municipio y en las mismas dos "
+      "figuras, ambas de San Juan Bautista Tuxtepec:")
+    TABLE(["Polo", "Dato en el expediente"],
+          [["Gaby Delgado", "Aparece por partida doble en los seguidos de la red: «Soy Gaby Delgado» y la cuenta verificada «Ana Gabriela Delgado»"],
+           ["Fernando Huerta Cerecedo", "Figura entre los seguidos de la red, junto a las páginas institucionales de Tuxtepec"]],
+          [48, 128])
+    P("Y en el extremo opuesto, el blanco declarado del ataque: Eduardo «Lalo» Ximénez de Sandoval, "
+      "presentado por las piezas como aspirante a la presidencia municipal de Tuxtepec, con Emilio Montero "
+      "como acompañante en los señalamientos.")
+    P("El mapa queda así: el ataque no es genérico ni es de Oaxaca de Juárez, donde la cuenta declara vivir. Es "
+      "un ataque de Tuxtepec, contra un aspirante de Tuxtepec, y la red que lo sostiene sigue a los dos polos "
+      "políticos de Tuxtepec.")
+
+    H1("Metodología y fuentes")
+    for t in ["Lectura de las capturas del expediente y OCR con verificación visual a resolución completa de "
+              "cada nombre, código postal e identificador — el OCR altera dígitos finales y cambia grafías.",
+              "Barrido de identificadores (RFC, CURP, NSS) sobre las 68 bases del corpus local, con conteo por "
+              "base y control de bases gemelas para no sumar dos veces el mismo corpus.",
+              "Validación fiscal y de seguridad social ante el proveedor del proyecto: RFC completo ante el SAT, "
+              "NSS, unidad médica y AFORE.",
+              "Extracción del reel y de sus comentarios con los actores oficiales de Apify; consulta de la "
+              "biblioteca de anuncios de Meta por los tres objetos de la red, en los dos estados.",
+              "Geocodificación inversa de la coordenada compartida contra puntos de referencia medidos.",
+              "Atribución de red: los vínculos se reportan como identificados cuando constan en una captura o en "
+              "una respuesta de plataforma, y como hipótesis cuando sólo se sostienen por convergencia."]:
+        BUL(t, 9.5)
+
+    H1("Nota de uso")
+    H2("Alcance y limitaciones")
+    P("Documento de análisis de una red de páginas y de su operación de desprestigio digital. No debe emplearse "
+      "para localizar, contactar o exponer a las personas mencionadas fuera de su actividad pública.")
+    BUL("El nombre «Iliana Herrera» se trata como alias: ninguna de las dos candidatas queda establecida como "
+        "operadora de la cuenta. Los datos personales que figuran en el expediente pertenecen a las candidatas, "
+        "no a la cuenta.", 9.5)
+    BUL("La convergencia política indica a quién beneficia el ataque; no acredita autoría ni financiamiento.", 9.5)
+    BUL("Las direcciones IP son líneas residenciales dinámicas: acreditan área de conmutación, no domicilio. La "
+        "coordenada compartida es el centro de la ciudad.", 9.5)
+    BUL("Las métricas del reel son las que devolvieron las plataformas en la fecha del análisis y cambian con el "
+        "tiempo.", 9.5)

@@ -1,0 +1,1122 @@
+{
+ "CENTRO, 68000, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0612309,
+  "lon": -96.7256138,
+  "display": "Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 68001, México",
+  "tipo": "quarter",
+  "precision": "aprox"
+ },
+ "REFORMA, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0681525,
+  "lon": -96.7213417,
+  "display": "Calle de la Reforma, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68080, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "68000, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0606459,
+  "lon": -96.7236288,
+  "display": "68000, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0917667,
+  "lon": -96.7080722,
+  "display": "68020, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "VOLCANES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0916142,
+  "lon": -96.7086019,
+  "display": "Recicladora \"Volcanes\", Calle Zempoaltépetl, INFONAVIT 1º de Mayo 9ª Etapa, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "recycling",
+  "precision": "otra"
+ },
+ "SAN FELIPE DEL AGUA, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1087522,
+  "lon": -96.7114382,
+  "display": "San Felipe del Agua, Oaxaca de Juárez, Oaxaca, 68280, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0771054,
+  "lon": -96.7144092,
+  "display": "68050, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0639,
+  "lon": -96.7476225,
+  "display": "68140, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "PUEBLO NUEVO, 68274, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1125,
+  "lon": -96.7525,
+  "display": "Pueblo Nuevo Parte Alta, Oaxaca de Juárez, Oaxaca, 68274, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0954818,
+  "lon": -96.7467425,
+  "display": "68010, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "REFORMA AGRARIA, 68130, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0521307,
+  "lon": -96.7115629,
+  "display": "Avenida Reforma Agraria, Oaxaca de Juárez, Oaxaca, 68131, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "EL ROSARIO, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0529007,
+  "lon": -96.7132886,
+  "display": "El Rosario, Calle el Rosario, Oaxaca de Juárez, Oaxaca, 68120, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "OAXACA CENTRO, 68000, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0518303,
+  "lon": -96.7245264,
+  "display": "Mariachi Mexico De La Tierra Del Mezcal, Calle de Manuel Fernández Fiallo, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 68000, México",
+  "tipo": "arts_centre",
+  "precision": "otra"
+ },
+ "CANDIANI, 68130, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68130, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0427369,
+  "lon": -96.7174562,
+  "display": "68130, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0802834,
+  "lon": -96.7416975,
+  "display": "68030, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.05088,
+  "lon": -96.7170839,
+  "display": "68120, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "DEL MAESTRO, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1008951,
+  "lon": -96.7513939,
+  "display": "Col. del Maestro, Abraham castellanos, Oaxaca de Juárez, Oaxaca, 68013, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0779389,
+  "lon": -96.7255545,
+  "display": "68040, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "DOLORES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0610495,
+  "lon": -96.733386,
+  "display": "Dolores, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 68091, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LA CASCADA, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0774781,
+  "lon": -96.7240524,
+  "display": "La Cascada, 204, Calle Río Grijalva, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68040, México",
+  "tipo": "hotel",
+  "precision": "aprox"
+ },
+ "JARDIN, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0817245,
+  "lon": -96.7256418,
+  "display": "Calle Jardín, Oaxaca de Juárez, Oaxaca, 68040, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "BUGAMBILIAS, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.09778,
+  "lon": -96.75001,
+  "display": "Bugambilias, Carretera Panamericana, Oaxaca de Juárez, Oaxaca, 68013, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "LAS FLORES, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0810088,
+  "lon": -96.7195464,
+  "display": "Las Flores, Oaxaca de Juárez, Oaxaca, 69050, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "TRINIDAD DE LAS HUERTAS, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0506655,
+  "lon": -96.7153621,
+  "display": "Avenida Trinidad de las Huertas, Oaxaca de Juárez, Oaxaca, 68120, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "AB RICARDO FLORES MAGON, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0860409,
+  "lon": -96.7009654,
+  "display": "Ricardo Flores Magón, Unidad Habitacional Ricardo Flores Magon 1ª Etapa, Oaxaca de Juárez, Oaxaca, 68025, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "68274, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1200056,
+  "lon": -96.7599856,
+  "display": "68274, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "MONTE ALBAN, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.060155,
+  "lon": -96.7448693,
+  "display": "Monte Albán, Avenida Monte Albán, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68140, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "MIGUEL ALEMAN, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0904884,
+  "lon": -96.7083,
+  "display": "Instituto Miguel Alemán primaria, Calle Cofre de Perote, INFONAVIT 1º de Mayo 9ª Etapa, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "school",
+  "precision": "aprox"
+ },
+ "CUAUHTEMOC, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0509454,
+  "lon": -96.7339776,
+  "display": "Cuauhtemoc, Antigua Carretera a Monte Albán, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68155, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "JALATLACO, 68080, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0674601,
+  "lon": -96.7175264,
+  "display": "Jalatlaco, Calle de Miguel Hidalgo, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68080, México",
+  "tipo": "attraction",
+  "precision": "otra"
+ },
+ "ELISEO JIMENEZ RUIZ, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0640144,
+  "lon": -96.7542204,
+  "display": "Calle Elíseo Jiménez Ruiz, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68154, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LIBERTAD, 68090, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0586439,
+  "lon": -96.7418505,
+  "display": "Libertad, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68214, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "68023, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0872969,
+  "lon": -96.6949241,
+  "display": "68023, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "SANTA ANITA, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0488709,
+  "lon": -96.7308344,
+  "display": "Centro De Acondicionamiento Fisico Santa Anita, Carretera Oaxaca-Zimatlán de Álvarez, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68150, México",
+  "tipo": "fitness_centre",
+  "precision": "otra"
+ },
+ "NETZAHUALCOYOTL, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0581162,
+  "lon": -96.7563673,
+  "display": "Netzahualcóyotl, Avenida Nezahualcóyotl, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68146, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0415415,
+  "lon": -96.7134801,
+  "display": "Oaxaca Mexico Temple, Avenida Universidad, Oaxaca de Juárez, Oaxaca, 68125, México",
+  "tipo": "place_of_worship",
+  "precision": "aprox"
+ },
+ "ADOLFO LOPEZ MATEOS, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0661128,
+  "lon": -96.7513034,
+  "display": "Adolfo López Mateos, Avenida Montoya, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68148, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "CINCO SEÑORES, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0536984,
+  "lon": -96.7092837,
+  "display": "Cetis 103 Extension Cinco Señores, Prolongación de la Noria, Oaxaca de Juárez, Oaxaca, 68120, México",
+  "tipo": "school",
+  "precision": "aprox"
+ },
+ "SAN JUAN CHAPULTEPEC, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0530469,
+  "lon": -96.7397504,
+  "display": "Plazuela de San Juan Chapultepec, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "square",
+  "precision": "aprox"
+ },
+ "VISTA HERMOSA, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1065777,
+  "lon": -96.7463586,
+  "display": "Vista Hermosa, Calle Quetzalcóatl, Colonia Buena Vista, Oaxaca de Juárez, Oaxaca, 68016, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "LOMAS DE SANTA ROSA, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "SAN JOSE LA NORIA, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "SANTA MARIA, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0769165,
+  "lon": -96.7260431,
+  "display": "Santa María, Avenida Venus, Oaxaca de Juárez, Oaxaca, 68040, México",
+  "tipo": "laundry",
+  "precision": "otra"
+ },
+ "VICTOR BRAVO AHUJA, 68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0752648,
+  "lon": -96.7343791,
+  "display": "Calle Licenciado Víctor Bravo Ahuja, Oaxaca de Juárez, Oaxaca, 68034, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "AMERICA NORTE, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0715542,
+  "lon": -96.7087599,
+  "display": "Colonia América Norte, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68104, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "MONTOYA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0667618,
+  "lon": -96.7525747,
+  "display": "Montoya, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68148, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "AMERICA SUR, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "LINDA VISTA, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0513525,
+  "lon": -96.7359668,
+  "display": "68150, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "MOCTEZUMA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0618582,
+  "lon": -96.7482568,
+  "display": "Moctezuma, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68140, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "SANTA ROSA PANZACOLA, 68039, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0931296,
+  "lon": -96.747918,
+  "display": "Correos De Mexico C.a.p. Santa Rosa Panzacola, Santa Carolina, Oaxaca de Juárez, Oaxaca, 68039, México",
+  "tipo": "post_depot",
+  "precision": "otra"
+ },
+ "AURORA, 68045, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0821118,
+  "lon": -96.7268982,
+  "display": "Mercado Aurora, Calle Mártires de Río Blanco, Oaxaca de Juárez, Oaxaca, 68045, México",
+  "tipo": "marketplace",
+  "precision": "otra"
+ },
+ "SANTA MARIA IXCOTEL, 68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "JOSE VASCONCELOS, 68115, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0897709,
+  "lon": -96.7529106,
+  "display": "José Vasconcelos, Avenida José Vasconcelos, Oaxaca de Juárez, Oaxaca, 68039, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "SIETE REGIONES, 68023, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "ESTRELLA, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0614532,
+  "lon": -96.7246087,
+  "display": "Estancia infantil Mi estrella, Calle de Doctor Aurelio Valdivieso, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 68000, México",
+  "tipo": "kindergarten",
+  "precision": "otra"
+ },
+ "AB INFONAVIT 1RO DE MAYO, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "DONAJI, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1076205,
+  "lon": -96.6960542,
+  "display": "Donaji, Privada de Prolongación de Periferico, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "pitch",
+  "precision": "otra"
+ },
+ "CASA BLANCA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.066003,
+  "lon": -96.7434242,
+  "display": "Fracc. Real Casa Blanca, Oaxaca de Juárez, Oaxaca, 68140, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "MORELOS, 68110, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0612178,
+  "lon": -96.7161037,
+  "display": "Avenida de José María Morelos, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68103, México",
+  "tipo": "secondary",
+  "precision": "otra"
+ },
+ "DEL BOSQUE, 68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0549794,
+  "lon": -96.7270763,
+  "display": "Marimba Perla del sur, Miguel Cabrera, Colonia La Ascencion, Residencial Del Bosque, Oaxaca de Juárez, Santa Cruz Xoxocotlán, Oaxaca, 68000, México",
+  "tipo": "arts_centre",
+  "precision": "otra"
+ },
+ "MIGUEL HIDALGO, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0616323,
+  "lon": -96.7285952,
+  "display": "Miguel Hidalgo, Calle de Gustavo Díaz Ordáz, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 71224, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "SIETE REGIONES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "ANTIGUO AEROPUERTO, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68276, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1274141,
+  "lon": -96.7606821,
+  "display": "68276, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "SAN LUIS BELTRAN, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0929329,
+  "lon": -96.7003837,
+  "display": "Carretera a San Luis Beltrán, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "tertiary",
+  "precision": "otra"
+ },
+ "OLIMPICA, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.09036,
+  "lon": -96.71766,
+  "display": "OLIMPICA, Calle La Soledad, INFONAVIT 1º de Mayo 3ª Etapa, Oaxaca de Juárez, Oaxaca, 68024, México",
+  "tipo": "tower",
+  "precision": "otra"
+ },
+ "68045, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0846347,
+  "lon": -96.7303427,
+  "display": "68045, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "SAN MARTIN MEXICAPAN, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "DEL VALLE, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0397988,
+  "lon": -96.7137488,
+  "display": "Privada de Plaza del Valle, Oaxaca de Juárez, Oaxaca, 68133, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "ELSA, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "AZUCENAS, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0725951,
+  "lon": -96.7350473,
+  "display": "Azucenas, Oaxaca de Juárez, Oaxaca, 68034, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "EL RETIRO, 68044, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0847899,
+  "lon": -96.7190858,
+  "display": "Privada El Retiro, Oaxaca de Juárez, Oaxaca, 68048, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "EJ GUADALUPE VICTORIA, 68026, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68026, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0954386,
+  "lon": -96.7192283,
+  "display": "68026, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68080, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0713614,
+  "lon": -96.7193218,
+  "display": "68080, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "VICENTE SUAREZ, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0721979,
+  "lon": -96.7385605,
+  "display": "Vicente Suárez, Calle Vicente Suárez, Oaxaca de Juárez, Oaxaca, 68034, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "GUADALUPE VICTORIA, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.102778,
+  "lon": -96.723056,
+  "display": "Guadalupe Victoria, Oaxaca de Juárez, Oaxaca, 68280, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "LAZARO CARDENAS, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0482804,
+  "lon": -96.7247159,
+  "display": "Lázaro Cárdenas, Avenida Símbolos Patrios, Oaxaca de Juárez, Oaxaca, 68083, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "BARR JALATLACO, 68080, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "SANTA ROSA PANZACOLA, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "COLINAS DE MONTE ALBAN, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "EJIDAL, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.9098728,
+  "lon": -97.9067648,
+  "display": "Camino Ejidal, Guadalupe de Benito Juárez, Santiago Ayuquililla, Oaxaca, México",
+  "tipo": "unclassified",
+  "precision": "otra"
+ },
+ "EUCALIPTOS, 68274, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1197868,
+  "lon": -96.7644665,
+  "display": "Calle Eucaliptos, Viguera, Oaxaca de Juárez, Oaxaca, 68018, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "ESTADO DE OAXACA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0519754,
+  "lon": -96.7396291,
+  "display": "Union De Transportistas De Carga Ligera Del Estado De Oaxaca, Antigua Carretera a Monte Albán, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68150, México",
+  "tipo": "moving_company",
+  "precision": "otra"
+ },
+ "MANUEL SABINO CRESPO, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0627625,
+  "lon": -96.7285064,
+  "display": "Manuel Sabino Crespo, Avenida de la Independencia, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 68000, México",
+  "tipo": "laboratory",
+  "precision": "otra"
+ },
+ "68027, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "XOCHIMILCO, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1226674,
+  "lon": -96.7591115,
+  "display": "Xochimilco, Avenida Lago de Xochimilco, Mza. 48-B, Los Ángeles Uno, Viguera, Oaxaca de Juárez, Oaxaca, 68274, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "MARTIRES DE RIO BLANCO, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0826799,
+  "lon": -96.7273645,
+  "display": "Calle Mártires de Río Blanco, Oaxaca de Juárez, Oaxaca, 68045, México",
+  "tipo": "secondary",
+  "precision": "otra"
+ },
+ "PRIMERO DE MAYO INFONAVIT, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "LOMAS DEL CRESTON, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68025, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0840944,
+  "lon": -96.70064,
+  "display": "68025, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "68143, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0728957,
+  "lon": -96.7590856,
+  "display": "68143, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "PUEBLO NUEVO, 68018, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1125,
+  "lon": -96.7525,
+  "display": "Pueblo Nuevo Parte Alta, Oaxaca de Juárez, Oaxaca, 68274, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "MANUEL AVILA CAMACHO, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.083651,
+  "lon": -96.749457,
+  "display": "Manuel Ávila Camacho, Avenida Constituyentes, Oaxaca de Juárez, Oaxaca, 68033, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "LOS RIOS, 68028, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68028, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0827886,
+  "lon": -96.7009079,
+  "display": "68028, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "SAN MARTIN MEXICAPAM, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0722075,
+  "lon": -96.7483752,
+  "display": "San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "FIGUEROA, 68070, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.084425,
+  "lon": -96.7127563,
+  "display": "Calle Ruffo Figueroa, FOVISSSTE, Oaxaca de Juárez, Oaxaca, 68059, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "COSIJOEZA, 68090, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0526576,
+  "lon": -96.7504144,
+  "display": "Calle Cosijoeza, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68159, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "SAUCES, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0820542,
+  "lon": -96.7167941,
+  "display": "Sauces, FOVISSSTE, Oaxaca de Juárez, Oaxaca, 68059, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LOMA LINDA, 68024, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0819539,
+  "lon": -96.7243644,
+  "display": "Calle Loma Linda, Oaxaca de Juárez, Oaxaca, 68040, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "7 REGIONES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0852749,
+  "lon": -96.7630434,
+  "display": "7 Regiones, Avenida Libertad, San Martin Mexicapam, fraccionamiento Vista Bella, Santa María Atzompa, Oaxaca, 71222, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "UNION, 68060, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0802803,
+  "lon": -96.7075802,
+  "display": "Colonia Union y Progreso, Oaxaca de Juárez, Oaxaca, 71245, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "EMILIANO ZAPATA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0562406,
+  "lon": -96.7159543,
+  "display": "Calle de Emiliano Zapata, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68115, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "MARGARITA MAZA DE JUAREZ, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0489839,
+  "lon": -96.7274548,
+  "display": "Privada Margarita Maza de Juárez, Oaxaca de Juárez, Oaxaca, 68155, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "68090, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.057681,
+  "lon": -96.7340598,
+  "display": "68090, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "INFONAVIT 1RO DE MAYO, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0864701,
+  "lon": -96.7109372,
+  "display": "INFONAVIT 1º de Mayo 8ª Etapa, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "AURORA, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0821118,
+  "lon": -96.7268982,
+  "display": "Mercado Aurora, Calle Mártires de Río Blanco, Oaxaca de Juárez, Oaxaca, 68045, México",
+  "tipo": "marketplace",
+  "precision": "otra"
+ },
+ "EX MARQUEZADO, 68000, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0827075,
+  "lon": -96.7430421,
+  "display": "Calle Marquezado, Oaxaca de Juárez, Oaxaca, 68030, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "EDUCACION, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0650331,
+  "lon": -96.7433928,
+  "display": "Educacion, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68140, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "68024, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0920377,
+  "lon": -96.7193546,
+  "display": "68024, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "LOMAS DE SAN JACINTO, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "AMPLIACION VOLCANES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "LA JOYA, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0680535,
+  "lon": -96.7530733,
+  "display": "Ferreteria La Joya San Martin, Avenida Montoya, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68140, México",
+  "tipo": "hardware",
+  "precision": "otra"
+ },
+ "SOLIDARIDAD, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.109167,
+  "lon": -96.7375,
+  "display": "Solidaridad, Oaxaca de Juárez, Oaxaca, 68016, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "68115, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0571182,
+  "lon": -96.7122416,
+  "display": "68115, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "AMPLIACION DOLORES, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "ARTICULO 123, 68090, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.10637,
+  "lon": -96.761527,
+  "display": "Artículo 123, Calle Riveras del Atoyac, San Jacinto Amilpas, Oaxaca, 68144, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "68016, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1019779,
+  "lon": -96.7439935,
+  "display": "68016, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "VOLCANES Y AMPL, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "AB ISSSTE, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "YALALAG, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1325332,
+  "lon": -96.7516367,
+  "display": "Calle Yalalag, Paraje el Cerrito, Viguera, Oaxaca de Juárez, Oaxaca, 68276, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "5 SE¥ORES, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68039, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0899464,
+  "lon": -96.7471531,
+  "display": "68039, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "PRESIDENTE JUAREZ, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0474667,
+  "lon": -96.7253747,
+  "display": "Calle Presidente Licenciado Benito Juárez, Oaxaca de Juárez, Oaxaca, 68155, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LOMAS DE SAN JUAN, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0548601,
+  "lon": -96.7427492,
+  "display": "Privada Lomas de San Juan, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68157, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LOS SAUCES, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "BARR XOCHIMILCO, 68040, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "LOS ANGELES, 68274, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.122222,
+  "lon": -96.749167,
+  "display": "Los Ángeles Uno, Viguera, Oaxaca de Juárez, Oaxaca, 68274, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "RICARDO FLORES MAGON, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0860409,
+  "lon": -96.7009654,
+  "display": "Ricardo Flores Magón, Unidad Habitacional Ricardo Flores Magon 1ª Etapa, Oaxaca de Juárez, Oaxaca, 68025, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "AB FOVISSSTE, 68020, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0841607,
+  "lon": -96.7126627,
+  "display": "FOVISSSTE, Oaxaca de Juárez, Oaxaca, 68059, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "BENITO JUAREZ, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.067584,
+  "lon": -96.7399301,
+  "display": "Benito Juárez, Fracc. Real Casa Blanca, Oaxaca de Juárez, Oaxaca, 68060, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "LA SOLEDAD, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0628583,
+  "lon": -96.7295102,
+  "display": "La Soledad, Avenida de la Independencia, Centro Histórico de Oaxaca, Oaxaca de Juárez, Oaxaca, 71224, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "JACARANDAS, 68140, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.083755,
+  "lon": -96.71997,
+  "display": "Jacarandas, Oaxaca de Juárez, Oaxaca, 68048, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "7 REGIONES, 68023, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0852749,
+  "lon": -96.7630434,
+  "display": "7 Regiones, Avenida Libertad, San Martin Mexicapam, fraccionamiento Vista Bella, Santa María Atzompa, Oaxaca, 71222, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "HELADIO RAMIREZ LOPEZ, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "NEZA CUBI, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0890828,
+  "lon": -96.709195,
+  "display": "Neza-cubi, Calle Cofre de Perote, INFONAVIT 1º de Mayo 9ª Etapa, Oaxaca de Juárez, Oaxaca, 68020, México",
+  "tipo": "arts_centre",
+  "precision": "otra"
+ },
+ "68153, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0526264,
+  "lon": -96.7325505,
+  "display": "68153, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "postcode",
+  "precision": "cp"
+ },
+ "CINCO SE¥ORES, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "AZUCENAS, 68070, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0725951,
+  "lon": -96.7350473,
+  "display": "Azucenas, Oaxaca de Juárez, Oaxaca, 68034, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "EL ROSARIO IVO, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "68044, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0604663,
+  "lon": -96.7253575,
+  "display": "Oaxaca de Juárez, Oaxaca, 68000, México",
+  "tipo": "city",
+  "precision": "cp"
+ },
+ "5 SENORES, 68120, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0506981,
+  "lon": -96.7054657,
+  "display": "Llenado De Pipas Pozo 5 Señores, Privada 16 de Septiembre, Oaxaca de Juárez, Oaxaca, 68120, México",
+  "tipo": "rental",
+  "precision": "otra"
+ },
+ "LOMAS PANORAMICAS, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.11,
+  "lon": -96.751944,
+  "display": "Lomas Panorámicas, Oaxaca de Juárez, Oaxaca, 68016, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "ESTADO DE OAXACA, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0910236,
+  "lon": -96.7470972,
+  "display": "Union De Camioneros Materialistas Y Varios Del Estado De Oaxaca, Calle Santa Magdalena, Oaxaca de Juárez, Oaxaca, 68010, México",
+  "tipo": "rental",
+  "precision": "otra"
+ },
+ "CUAUHTEMOC, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0509454,
+  "lon": -96.7339776,
+  "display": "Cuauhtemoc, Antigua Carretera a Monte Albán, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, 68155, México",
+  "tipo": "bus_stop",
+  "precision": "aprox"
+ },
+ "PUEBLO NUEVO, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1125,
+  "lon": -96.7525,
+  "display": "Pueblo Nuevo Parte Alta, Oaxaca de Juárez, Oaxaca, 68274, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "SAN JUAN CHAPULTEPEC, 68157, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0530469,
+  "lon": -96.7397504,
+  "display": "Plazuela de San Juan Chapultepec, San Martin Mexicapam, Oaxaca de Juárez, Oaxaca, México",
+  "tipo": "square",
+  "precision": "aprox"
+ },
+ "SAN FRANCISCO, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1206503,
+  "lon": -96.7708458,
+  "display": "San Francisco, Oaxaca de Juárez, Oaxaca, 68275, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "TRINIDAD DE VIGUERA, 68276, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1260436,
+  "lon": -96.7540653,
+  "display": "Privada La Trinidad, Mza. 48-B, Los Ángeles Uno, Viguera, Oaxaca de Juárez, Oaxaca, 68276, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "UNION Y PROGRESO, 68050, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0802803,
+  "lon": -96.7075802,
+  "display": "Colonia Union y Progreso, Oaxaca de Juárez, Oaxaca, 71245, México",
+  "tipo": "neighbourhood",
+  "precision": "aprox"
+ },
+ "EJIDO GUADALUPE VICTORIA, 68026, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.106389,
+  "lon": -96.725278,
+  "display": "Ejido Guadalupe Victoria, Oaxaca de Juárez, Oaxaca, 68280, México",
+  "tipo": "hamlet",
+  "precision": "aprox"
+ },
+ "68110, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0415415,
+  "lon": -96.7134801,
+  "display": "Oaxaca Mexico Temple, Avenida Universidad, Oaxaca de Juárez, Oaxaca, 68125, México",
+  "tipo": "place_of_worship",
+  "precision": "aprox"
+ },
+ "JACARANDAS, 68010, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.083755,
+  "lon": -96.71997,
+  "display": "Jacarandas, Oaxaca de Juárez, Oaxaca, 68048, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "CUAHUTEMOC, 68030, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.1053855,
+  "lon": -96.7453009,
+  "display": "Privada de Cuahutemoc, Colonia Buena Vista, Oaxaca de Juárez, Oaxaca, 68016, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ },
+ "DEL BOSQUE SUR, 68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "BARR EL COQUITO, 68150, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "tipo": null,
+  "precision": "sin_geo"
+ },
+ "NACIONAL, 68100, Oaxaca de Juárez, Oaxaca, México": {
+  "lat": 17.0611705,
+  "lon": -96.7117441,
+  "display": "Segunda Privada Camino Nacional, Barrio Mágico de Jalatlaco, Oaxaca de Juárez, Oaxaca, 68110, México",
+  "tipo": "residential",
+  "precision": "aprox"
+ }
+}

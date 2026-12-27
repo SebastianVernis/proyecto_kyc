@@ -1,0 +1,32 @@
+{
+ "archivos": 28,
+ "unicos": 27,
+ "candidatas": 2,
+ "ips": {
+  "189.150.222.122": {
+   "n": 2,
+   "apariciones": [
+    {
+     "imagen": "WhatsApp Image 2026-10-10 at 12.24.44.jpeg",
+     "linea": "189.150.222.122",
+     "crudo": "189.150.222.122"
+    },
+    {
+     "imagen": "WhatsApp Image 2026-10-10 at 12.24.44.jpeg",
+     "linea": "189.150.222.122",
+     "crudo": "189.150.222.122"
+    }
+   ]
+  },
+  "189.129.69.52": {
+   "n": 1,
+   "apariciones": [
+    {
+     "imagen": "WhatsApp Image 2026-10-10 at 12.24.44.jpeg",
+     "linea": "189.129.69:52",
+     "crudo": "189.129.69:52"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "coordenada": "17.0606,-96.7254",
+ "municipio": "Oaxaca de Juárez, Oaxaca",
+ "registros_totales": 612055,
+ "curp_validos": 266069,
+ "curp_distintos": 228801,
+ "curp_malformados": 58766,
+ "curp_vacios": 287220,
+ "personas_consolidadas": 228801,
+ "por_base": [
+  {
+   "base": "padron",
+   "filas": 223582,
+   "curp": 218639,
+   "sin_curp": 4935
+  },
+  {
+   "base": "covid23_master",
+   "filas": 106186,
+   "curp": 18875,
+   "sin_curp": 58764
+  },
+  {
+   "base": "telcel_master_v2",
+   "filas": 67965,
+   "curp": 0,
+   "sin_curp": 67965
+  },
+  {
+   "base": "telcel",
+   "filas": 67965,
+   "curp": 0,
+   "sin_curp": 67965
+  },
+  {
+   "base": "telcel_mexico_master",
+   "filas": 60356,
+   "curp": 0,
+   "sin_curp": 60356
+  },
+  {
+   "base": "cfe",
+   "filas": 29013,
+   "curp": 0,
+   "sin_curp": 29013
+  },
+  {
+   "base": "banorte_master",
+   "filas": 7696,
+   "curp": 0,
+   "sin_curp": 7696
+  },
+  {
+   "base": "att",
+   "filas": 6816,
+   "curp": 0,
+   "sin_curp": 6816
+  },
+  {
+   "base": "citibanamex_master",
+   "filas": 5894,
+   "curp": 0,
+   "sin_curp": 5894
+  },
+  {
+   "base": "santander_3_master",
+   "filas": 5240,
+   "curp": 0,
+   "sin_curp": 5240
+  },
+  {
+   "base": "santander_6_master",
+   "filas": 5226,
+   "curp": 0,
+   "sin_curp": 5226
+  },
+  {
+   "base": "santander_1_master",
+   "filas": 5198,
+   "curp": 0,
+   "sin_curp": 5198
+  },
+  {
+   "base": "santander_5_master",
+   "filas": 5198,
+   "curp": 0,
+   "sin_curp": 5198
+  },
+  {
+   "base": "hsbc_master",
+   "filas": 5146,
+   "curp": 0,
+   "sin_curp": 5146
+  },
+  {
+   "base": "santander_7_master",
+   "filas": 5046,
+   "curp": 0,
+   "sin_curp": 5046
+  },
+  {
+   "base": "santander_2_master",
+   "filas": 4707,
+   "curp": 0,
+   "sin_curp": 4707
+  },
+  {
+   "base": "telcel1_master",
+   "filas": 616,
+   "curp": 0,
+   "sin_curp": 616
+  },
+  {
+   "base": "hsbc_2_master",
+   "filas": 170,
+   "curp": 0,
+   "sin_curp": 170
+  },
+  {
+   "base": "bancomer_master",
+   "filas": 28,
+   "curp": 0,
+   "sin_curp": 28
+  },
+  {
+   "base": "amex_master",
+   "filas": 7,
+   "curp": 0,
+   "sin_curp": 7
+  }
+ ],
+ "por_tipo": [
+  [
+   "padron",
+   223582
+  ],
+  [
+   "telco",
+   203718
+  ],
+  [
+   "covid",
+   53093
+  ],
+  [
+   "covid_personas",
+   53093
+  ],
+  [
+   "banco",
+   49556
+  ],
+  [
+   "cfe_titular",
+   29013
+  ]
+ ],
+ "top_colonias": [
+  [
+   "CENTRO",
+   21753
+  ],
+  [
+   "CENTRO             ",
+   20035
+  ],
+  [
+   "COL CENTRO",
+   15585
+  ],
+  [
+   "REFORMA",
+   11063
+  ],
+  [
+   "REFORMA             ",
+   10013
+  ],
+  [
+   "COL REFORMA",
+   8077
+  ],
+  [
+   "COL VOLCANES",
+   7058
+  ],
+  [
+   "OAXACA CENTRO",
+   5517
+  ],
+  [
+   "COL PUEBLO NUEVO",
+   4090
+  ],
+  [
+   "VOLCANES            ",
+   3716
+  ],
+  [
+   "FRACC EL ROSARIO",
+   3371
+  ],
+  [
+   "SAN FELIPE DEL AGUA",
+   3353
+  ],
+  [
+   "VOLCANES",
+   3177
+  ],
+  [
+   "COL CANDIANI",
+   3131
+  ],
+  [
+   "COL REFORMA AGRARIA",
+   2971
+  ],
+  [
+   "U HAB RICARDO FLORES MAGON",
+   2966
+  ],
+  [
+   "COL MONTE ALBAN",
+   2951
+  ],
+  [
+   "COL SAN FELIPE DEL AGUA",
+   2893
+  ],
+  [
+   "COL SIETE REGIONES",
+   2781
+  ],
+  [
+   "COL CINCO SEÑORES",
+   2776
+  ],
+  [
+   "COL JARDIN",
+   2737
+  ],
+  [
+   "COL DOLORES",
+   2649
+  ],
+  [
+   "SAN FELIPE DEL AGUA       ",
+   2490
+  ],
+  [
+   "COL DEL MAESTRO",
+   2458
+  ],
+  [
+   "COL BUGAMBILIAS",
+   2331
+  ]
+ ],
+ "top_cp": [
+  [
+   "68000",
+   77178
+  ],
+  [
+   "68020",
+   73418
+  ],
+  [
+   "68140",
+   38958
+  ],
+  [
+   "68050",
+   38806
+  ],
+  [
+   "68010",
+   36505
+  ],
+  [
+   "68000    ",
+   24567
+  ],
+  [
+   "68120",
+   23992
+  ],
+  [
+   "68030",
+   22173
+  ],
+  [
+   "68150",
+   21659
+  ],
+  [
+   "68040",
+   21078
+  ],
+  [
+   "68020    ",
+   20226
+  ],
+  [
+   "68100",
+   14687
+  ],
+  [
+   "68274",
+   14639
+  ],
+  [
+   "68050    ",
+   14392
+  ],
+  [
+   "68130",
+   13354
+  ],
+  [
+   "68140    ",
+   9092
+  ],
+  [
+   "68010    ",
+   7730
+  ],
+  [
+   "68080",
+   7681
+  ],
+  [
+   "68090",
+   6502
+  ],
+  [
+   "68120    ",
+   6457
+  ],
+  [
+   "68040    ",
+   6270
+  ],
+  [
+   "68023",
+   5998
+  ],
+  [
+   "68030    ",
+   5967
+  ],
+  [
+   "68150    ",
+   5892
+  ],
+  [
+   "68018",
+   5185
+  ]
+ ],
+ "multi_fuente": [
+  [
+   2,
+   8713
+  ],
+  [
+   1,
+   220088
+  ]
+ ],
+ "segundos": 1.5
+}

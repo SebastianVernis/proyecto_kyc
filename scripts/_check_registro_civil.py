@@ -32,8 +32,8 @@ for base, v in INV.items():
 
 # ¿el padrón o alguna base traen estado civil? se prueba el padrón y una bancaria
 print("\n=== prueba directa: ¿existe algún campo de estado civil en padrón o en un banco?")
-for base, tab in (("padron.duckdb", "padron"), ("banorte_master.duckdb", "personas"),
-                  ("telcel_master_v2.duckdb", "telcel_46m_proc")):
+for base, tab in (("padron.duckdb", "padron"), ("banorte_v1.duckdb", "personas"),
+                  ("telcel_v3.duckdb", "telcel_46m_proc")):
     try:
         con = duckdb.connect(f"/mnt/disco2/projects/kyc/proyecto_kyc/bases/{base}", read_only=True)
         cols = [r[0] for r in con.execute(f'describe "{tab}"').fetchall()]

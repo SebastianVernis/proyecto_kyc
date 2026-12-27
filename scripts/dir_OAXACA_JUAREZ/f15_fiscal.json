@@ -1,0 +1,19 @@
+{
+ "sujeto": {
+  "curp": "HEFJ670314MOCRLN01",
+  "rfc": "HEFJ670314",
+  "nombre": "JANETH ILIANA HERRERA FLORES"
+ },
+ "proveedor": "CheckID (Canicalabs) — consulta fiscal mexicana",
+ "checkid_enabled_en_config": "false",
+ "pasos": {
+  "saldo": {
+   "exitoso": false,
+   "codigoError": "E900",
+   "error": "Usted tiene bloqueado este servicio hasta: 10/10/2026 20:53:00",
+   "resultado": null
+  },
+  "consulta": "NO EJECUTADA: sin créditos legibles o saldo en cero"
+ },
+ "creditos_leidos": null
+}

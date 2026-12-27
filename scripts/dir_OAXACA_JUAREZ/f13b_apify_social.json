@@ -1,0 +1,234 @@
+{
+ "actor": "tri_angle~social-media-finder",
+ "socials": [
+  "facebook",
+  "instagram",
+  "linkedin",
+  "tiktok",
+  "youtube",
+  "twitch",
+  "medium",
+  "pinterest",
+  "github",
+  "threads",
+  "discord",
+  "steam",
+  "askfm"
+ ],
+ "consultas": {
+  "persona": {
+   "nombres": [
+    "Janeth Iliana Herrera Flores",
+    "llana Herrera"
+   ],
+   "n": 26,
+   "seg": 147.0,
+   "items": [
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/chikititayaz"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "github",
+     "socialProfileUrl": "https://github.com/jamieherrera"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "instagram",
+     "socialProfileUrl": "https://www.instagram.com/p"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "linkedin",
+     "socialProfileUrl": "https://www.linkedin.com/in/janeth-herrera"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "medium",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "pinterest",
+     "socialProfileUrl": "https://www.pinterest.com/edithjanethflor/"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "steam",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "tiktok",
+     "socialProfileUrl": "https://www.tiktok.com/@janethherrera195"
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "twitch",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "Janeth Iliana Herrera Flores",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/channel/UCLW810p3YZ5zKp-d4ROb1tw"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/lana.herrera.7"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "github",
+     "socialProfileUrl": "https://github.com/klerith"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "instagram",
+     "socialProfileUrl": "https://www.instagram.com/lanarra01"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "linkedin",
+     "socialProfileUrl": "https://www.linkedin.com/in/herrerajc"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "medium",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "pinterest",
+     "socialProfileUrl": "https://www.pinterest.com/loanaxherrera/"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "steam",
+     "socialProfileUrl": "https://steamcommunity.com/id/gibson_herrera"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "tiktok",
+     "socialProfileUrl": "https://www.tiktok.com/@lana.herrera69"
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "twitch",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "llana Herrera",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/@lsh26"
+    }
+   ]
+  },
+  "pagina": {
+   "nombres": [
+    "El Blog del Capo"
+   ],
+   "n": 13,
+   "seg": 61.2,
+   "items": [
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "askfm",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "discord",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "facebook",
+     "socialProfileUrl": "https://www.facebook.com/caffe.del.capo.2024"
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "github",
+     "socialProfileUrl": "https://github.com/topics"
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "instagram",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "linkedin",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "medium",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "pinterest",
+     "socialProfileUrl": "https://www.pinterest.com/ilcapo66/"
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "steam",
+     "socialProfileUrl": "https://steamcommunity.com/id/evilafm"
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "threads",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "tiktok",
+     "socialProfileUrl": null
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "twitch",
+     "socialProfileUrl": "https://www.twitch.tv/alexelcapo"
+    },
+    {
+     "inputProfileName": "El Blog del Capo",
+     "social": "youtube",
+     "socialProfileUrl": "https://www.youtube.com/channel/UCgshjx7s6xTXmIBU08J7ifg"
+    }
+   ]
+  }
+ }
+}

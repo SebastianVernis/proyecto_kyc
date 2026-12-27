@@ -1,0 +1,252 @@
+[
+ {
+  "facebookUrl": "https://www.facebook.com/reel/961583560339072",
+  "likers": {
+   "count": 1385
+  },
+  "unified_reactors": {
+   "count": 1385
+  },
+  "total_comment_count": 77,
+  "if_viewer_can_see_comments": {
+   "id": "ZmVlZGJhY2s6MTIyMTA4MzQ2ODc5NDk0MTIy"
+  },
+  "id": "UzpfSTYxNTk0ODIzNjY3NTUzOlZLOjk2MTU4MzU2MDMzOTA3Mg==",
+  "cross_universe_feedback_info": {
+   "ig_comment_count": null
+  },
+  "share_count_reduced": "293",
+  "tracking": "{\"top_level_post_id\":\"961583560339072\",\"content_owner_id_new\":\"61594823667553\",\"page_id\":\"1381316491723323\",\"story_location\":12,\"story_attachment_style\":\"video_autoplay\",\"video_id\":\"961583560339072\",\"ent_attachement_type\":\"VideoAttachment\",\"app_id\":\"2392950137\",\"page_insights\":{\"61594823667553\":{\"page_id\":\"61594823667553\",\"page_id_type\":\"page\",\"actor_id\":\"61594823667553\",\"dm\":{\"isShare\":0,\"originalPostOwnerID\":0,\"sharedMediaID\":0,\"sharedMediaOwnerID\":0},\"psn\":\"EntVideoCreationStory\",\"post_context\":{\"object_fbtype\":1,\"publish_time\":1791608779,\"story_name\":\"EntVideoCreationStory\",\"story_fbid\":[\"961583560339072\"]},\"role\":1,\"sl\":12,\"targets\":[{\"actor_id\":\"61594823667553\",\"page_id\":\"61594823667553\",\"post_id\":\"961583560339072\",\"role\":1,\"share_id\":0}]}},\"profile_id\":\"61594823667553\",\"actrs\":\"61594823667553\",\"tds_flgs\":3}",
+  "short_form_video_context": {
+   "self_view_boost": null,
+   "video": {
+    "id": "961583560339072",
+    "first_frame_thumbnail": "https://scontent-lga3-3.xx.fbcdn.net/v/t15.5256-10/843265916_1420210730293310_7316260560466387110_n.jpg?stp=dst-jpg_tt6&cstp=mx416x752&ctp=s416x752&_nc_cat=106&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2SY62GplYJ4Q7kNvwHgolV7&_nc_oc=Adof-_AC_SVie6vUakisQqculib43UjPY6TKFO3btaGugwPPN7y5TePcHV8FzWN4xoM&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQMBHyXkNlyrVAU47ZohhJHib4CmFphyne4iJGxLdd-yVg&oe=6AD0C660",
+    "__typename": "Video",
+    "playable_duration_in_ms": 10041,
+    "embeddable": true,
+    "owner": {
+     "__typename": "User",
+     "id": "61594823667553"
+    },
+    "audio_availability": "AVAILABLE",
+    "seo_llm_content": null
+   },
+   "if_should_change_url_for_reels": null,
+   "shareable_url": "https://www.facebook.com/reel/961583560339072",
+   "playback_video": {
+    "aspect_ratio": 0.5531914893617,
+    "height": 752,
+    "width": 416,
+    "length_in_second": 10.041,
+    "id": "961583560339072",
+    "dubbed_track_mapping": [],
+    "thumbnailImage": {
+     "uri": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/841603826_2293814691396774_772871174513895717_n.jpg?stp=dst-jpg_tt6&cstp=mx416x752&ctp=s416x752&_nc_cat=110&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mqcpqWTcWFUQ7kNvwEzUEGR&_nc_oc=AdrLU7BnO2K5XIs47iB_K8ezMrdzWtCZ8tuji040soxk0kbE-I1rqSrxnxEkzOYe_-4&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQOfounGH7wGg2B_xV_8cOtMiAvt5kwMgs6MwqNdX9Z2Hg&oe=6AD0F9AC"
+    },
+    "animated_image_caption": null,
+    "broadcaster_origin": null,
+    "broadcast_id": null,
+    "broadcast_status": null,
+    "is_live_streaming": false,
+    "is_live_trace_enabled": false,
+    "is_looping": true,
+    "is_video_broadcast": false,
+    "is_podcast_video": false,
+    "loop_count": 8,
+    "is_spherical": false,
+    "is_spherical_enabled": true,
+    "unsupported_browser_message": null,
+    "pmv_metadata": null,
+    "latency_sensitive_config": null,
+    "live_playback_instrumentation_configs": null,
+    "is_ncsr": false,
+    "permalink_url": "https://www.facebook.com/reel/961583560339072/",
+    "captions_url": null,
+    "seo_web_crawler_lookaside_url": null,
+    "dash_prefetch_experimental": [
+     "1055079040900491v",
+     "1054631830945212a"
+    ],
+    "video_available_captions_locales": [
+     {
+      "localized_creation_method": "Automático",
+      "captions_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.2093-6/841087811_961584570338971_1302368400193117316_n.srt?_nc_cat=108&ccb=1-7&_nc_sid=c211c2&_nc_ohc=Mgin-d3vtxkQ7kNvwF-MiIh&_nc_oc=AdozcnGoSMJrCUvjFaSo1K6zUou7_bnrOV29KaoI3hzB1Ic_q-hGWN5euZ4iPPP8W0Q&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQP_zdAjI3xqI7-0SgrdJ2c3fn55Q2wMVPHJd-evTIu3zw&oe=6AD0C755",
+      "locale": "es_CL",
+      "localized_unambiguous_language": "Español"
+     }
+    ],
+    "video_status_type": "OK",
+    "can_use_oz": true,
+    "min_quality_preference": null,
+    "spherical_video_fallback_urls": null,
+    "comet_video_player_nextgendash_availability": "AVAILABLE",
+    "videoDeliveryLegacyFields": {
+     "dash_manifest_xml_string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MPD xmlns=\"urn:mpeg:dash:schema:mpd:2011\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd\" profiles=\"urn:mpeg:dash:profile:isoff-on-demand:2011\" minBufferTime=\"PT2S\" type=\"static\" mediaPresentationDuration=\"PT10.041667S\" FBTagsetUsed=\"edsr_r2av1-r1gen2vp9_unified\" FBManifestIdentifier=\"FgAYHGVkc3JfcjJhdjEtcjFnZW4ydnA5X3VuaWZpZWQZhvj2t7rTy98DmJzGrdfl3wPsgvSz1+XfA5b2irfX5d8DwOmhutfl3wPq3Li91+XfA5CE2dPX5d8D5OqG2tfl3wMiGBBhdWRpb19hYWNfbG5fdmJyIjYAFAASWA5OT1RfQ0xBU1NJRklFRAA=\"><Period id=\"0\" duration=\"PT10.041667S\"><AdaptationSet id=\"0\" contentType=\"video\" frameRate=\"12288/512\" subsegmentAlignment=\"true\" par=\"5:9\"><SupplementalProperty schemeIdUri=\"urn:mpeg:mpegB:cicp:MatrixCoefficients\" value=\"1\"/><SupplementalProperty schemeIdUri=\"urn:mpeg:mpegB:cicp:ColourPrimaries\" value=\"1\"/><SupplementalProperty schemeIdUri=\"urn:mpeg:mpegB:cicp:TransferCharacteristics\" value=\"1\"/><Representation id=\"1055079077567154v\" bandwidth=\"363079\" codecs=\"av01.0.04M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q30\" FBPlaybackResolutionMos=\"0:100,360:40.8,480:36.4,720:33.9,845:33.8\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:94.3,473:90.9,709:83.3,832:80.1\" width=\"540\" height=\"976\" FBQualityClass=\"sd\" FBQualityLabel=\"360p\"><BaseURL>https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNpAEAnZ6x6_TmrG_DnV6n1WUqjVFgj-auPieMUWKOonx3h4eZ9DMRxnH8xhwc4luGur3mpUlxML1vPISQGZmmGeuhpFqHJqY_UGt4.mp4?_nc_cat=104&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-3.xx.fbcdn.net&amp;_nc_ohc=cmEsQZOVI4wQ7kNvwE5jkhj&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTMwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MzYzMDc5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQOm5LxrltbJPiJgG-laRR3vxQJor_u7jT3TTwcKYG5_qw&amp;oe=6AD0DA55</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-156512\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079044233824v\" bandwidth=\"357112\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q40\" FBPlaybackResolutionMos=\"0:100,360:38.8,480:35,720:33.1,846:33.2\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:94.3,473:91.1,709:84.2,832:81.2\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"270p\"><BaseURL>https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrtDhe1idV8BvtGHQ4F63omwqp4-ZwaHCPoUMbsSUR1wj0sxUOaQIdvPDfOrYFfakBNKpp4LBGAheu4wgmxhXTXWouCZN49BXJ-DY.mp4?_nc_cat=107&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-2.xx.fbcdn.net&amp;_nc_ohc=vAvdCQAtQnwQ7kNvwEdN8b1&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTQwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MzU3MTEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQNHinoMqoUBWJscDQpxtJIoh5PdFJjjXmHbs_1J9CuCVg&amp;oe=6AD0E9EC</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-161301\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079047567157v\" bandwidth=\"727056\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q50\" FBPlaybackResolutionMos=\"0:100,360:56.1,480:51.3,720:46.5,846:45.8\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:97.5,473:96.7,709:93.1,832:90.7\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"480p\"><BaseURL>https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQOclJvv_gJT4AJoUsJQNkptGHQUUwe26tKuIapYe-qZlEIVvP1-9P45nhz8utHg2p6e3ffKRh3ic1DTd27gO_KiH6r9EHK0k1w9peE.mp4?_nc_cat=106&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-3.xx.fbcdn.net&amp;_nc_ohc=nptj7Zk22cUQ7kNvwEN7thz&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTUwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6NzI3MDU2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQOD42jKH2HbtUt_T-OiYHVfvB9w_POHwGecHeRsYDvqZw&amp;oe=6AD0FBFB</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-297488\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079030900492v\" bandwidth=\"1050822\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q60\" FBPlaybackResolutionMos=\"0:100,360:64.5,480:59.4,720:54.6,846:53.6\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:98.36,473:97.8,709:96.2,832:95\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"540p\"><BaseURL>https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNJ_OyET229nFEWOfiyzzrD9MEaH9PWB8x0XAMb-AtT-VfH56tylU4vkrzydjNSnxBCr03APvWP-pNzSZgZ10Bjassg2Pcc2OIvDa4.mp4?_nc_cat=111&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-1.xx.fbcdn.net&amp;_nc_ohc=rQ_NEOLXmGQQ7kNvwHSHY21&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTYwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MTA1MDgyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQPzO27aeaxOPegMiOKwHFcZelaD4a5QD7KYl0a4EhsV8A&amp;oe=6AD0F660</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-421761\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079040900491v\" bandwidth=\"1382258\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q70\" FBPlaybackResolutionMos=\"0:100,360:69.9,480:65.1,720:59.8,846:58.6\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:98.94,473:98.57,709:97.5,832:96.6\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"640p\"><BaseURL>https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMkve7snTnMTtUa-HknweTAJjAEH5Jicmjc0xs2U-5jcHEdfa647EVUAUs8a5dKIFZfDb9LzGx3cmcyLKEZcmT59E2LIXm-A_D92qs.mp4?_nc_cat=111&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-1.xx.fbcdn.net&amp;_nc_ohc=O155drp2xJIQ7kNvwERd_LR&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTcwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MTM4MjI1OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQOBCoawLCUbd4Ond9mhhstDq306lSop6NgsxFI0ilRz8w&amp;oe=6AD0F034</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-548324\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079037567158v\" bandwidth=\"2010067\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q80\" FBPlaybackResolutionMos=\"0:100,360:75.7,480:71.4,720:66.3,846:65\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:99.336,473:99.282,709:98.79,832:98.3\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"720p\"><BaseURL>https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGQeEtUVvt0F-WvOYCyq8DSkMZB5zILXc4l_J4yrITOpACKkrRkYl0ZPWRSCmfqhkU5S2m78ERPn4INS5qypw5VL2d4soKi15MQNU.mp4?_nc_cat=106&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-3.xx.fbcdn.net&amp;_nc_ohc=UP2e1Yk3NXQQ7kNvwFEoG7g&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTgwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MjAxMDA2NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQNRyZbQll8P9GgU0EEd6nqDLa1mT6Q4BcPhwkzkEGNatw&amp;oe=6AD0F97B</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-787779\"><Initialization range=\"0-826\"/></SegmentBase></Representation><Representation id=\"1055079070900488v\" bandwidth=\"3161381\" codecs=\"av01.0.08M.08.0.111.01.01.01.0\" mimeType=\"video/mp4\" sar=\"1:1\" FBEncodingTag=\"dash_r2av1-r1gen2vp9-4_q90\" FBPlaybackResolutionMos=\"0:100,360:82.7,480:77.9,720:73.4,846:72.1\" FBPlaybackResolutionMosConfidenceLevel=\"high\" FBPlaybackResolutionCsvqm=\"0:100,355:99.67,473:99.679,709:99.64,832:99.544\" width=\"832\" height=\"1504\" FBQualityClass=\"hd\" FBQualityLabel=\"840p\"><BaseURL>https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM9Ib5bbkLoCr75tvrhZ5ngJV5Or9yFTUDrjtPKfJDC2vitlCFLxdjK6m1KOAcZmA7LbOSe5hvboHSHdQ2h3jp-MJ9rYUj8TcnnoTc.mp4?_nc_cat=111&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-1.xx.fbcdn.net&amp;_nc_ohc=W0KKJIGY5PEQ7kNvwGUDMJi&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfcjJhdjEtcjFnZW4ydnA5LTRfcTkwIiwidmlkZW9faWQiOjk2MTU4MzU2MDMzOTA3Miwib2lsX3VybGdlbl9hcHBfaWQiOjAsImNsaWVudF9uYW1lIjoidW5rbm93biIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MzE2MTM4MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQM4TP4JiqkQNQ43WGVTqbAFhHwAaHDr86lz4bJ87AX9Eg&amp;oe=6AD0F730</BaseURL><SegmentBase indexRange=\"827-894\" timescale=\"12288\" FBFirstSegmentRange=\"895-1252424\"><Initialization range=\"0-826\"/></SegmentBase></Representation></AdaptationSet><AdaptationSet id=\"1\" contentType=\"audio\" subsegmentStartsWithSAP=\"1\" subsegmentAlignment=\"true\"><Representation id=\"1054631830945212a\" bandwidth=\"58760\" codecs=\"mp4a.40.5\" mimeType=\"audio/mp4\" FBAvgBitrate=\"58760\" audioSamplingRate=\"48000\" FBEncodingTag=\"dash_ln_heaac_vbr3_audio\"><AudioChannelConfiguration schemeIdUri=\"urn:mpeg:dash:23003:3:audio_channel_configuration:2011\" value=\"2\"/><BaseURL>https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQNka_Nszp6pGqXQ7DJIymaEjyLByuH8DDFif2wJHxrXaoQEPmTQGuPLN208HT6Ak0RG9nFFl_wi-VZ_dnJOga56T0kM89CC1SVPeHU.mp4?_nc_cat=106&amp;_nc_sid=9ca052&amp;_nc_ht=video-lga3-3.xx.fbcdn.net&amp;_nc_ohc=cDg9W0m1SEwQ7kNvwGrtM_4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjo5NjE1ODM1NjAzMzkwNzIsIm9pbF91cmxnZW5fYXBwX2lkIjowLCJjbGllbnRfbmFtZSI6InVua25vd24iLCJ4cHZfYXNzZXRfaWQiOjEwNTQ2MzE3ODA5NDUyMTcsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEyMiwiZHVyYXRpb25fcyI6MTAsImJpdHJhdGUiOjU5NDkxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&amp;_nc_ss=73289&amp;_nc_zt=28&amp;oh=00_AQMJG0ZtcqYV_qvtybQwUwea71ewEAxNkm3OGqZOA9EURA&amp;oe=6AD0C76B</BaseURL><SegmentBase indexRange=\"824-915\" timescale=\"48000\" FBFirstSegmentRange=\"916-15051\"><Initialization range=\"0-823\"/></SegmentBase></Representation></AdaptationSet></Period></MPD>\n",
+     "dash_manifest_url": "https://www.facebook.com/dash_mpd_debug.mpd?v=961583560339072&dummy=.mpd",
+     "browser_native_sd_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM33ffhiQH5e3AeRMs9qY11ZxZ-VclaSD5SciVNe2RIYR89OruvtdG8OKFw1lXtS5r4T0onv0U3ZD12kG094O9Yh8Cnf4IxnpaR655zjQ.mp4?_nc_cat=103&_nc_sid=8bf8fe&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=obs9zYJgfeIQ7kNvwE2jcwI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuMzUyLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA1NDYzMTc4MDk0NTIxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&_nc_zt=28&oh=00_AQPeSs50FjnlOwCxl9mIO4b9fCGSQ4enR1RwUUgsIXll2A&oe=6AD0D7AF&bitrate=535383&tag=sve_sd",
+     "browser_native_hd_url": null,
+     "id": "961583560339072"
+    },
+    "videoDeliveryResponseFragment": null,
+    "is_gaming_video": false,
+    "is_latency_menu_enabled": false,
+    "fbls_tier": null,
+    "is_latency_sensitive_broadcast": false,
+    "video_player_shaka_performance_logger_init": {
+     "__typename": "VideoPlayerShakaPerformanceLoggerInit",
+     "__module_operation_useVideoPlayerShakaPerformanceLoggerRelayImpl_video": {
+      "__dr": "useVideoPlayerShakaPerformanceLoggerRelayImpl_init$normalization.graphql"
+     },
+     "__module_component_useVideoPlayerShakaPerformanceLoggerRelayImpl_video": {
+      "__dr": "VideoPlayerShakaPerformanceLogger"
+     }
+    },
+    "video_player_shaka_performance_logger_should_sample": false,
+    "video_player_shaka_performance_logger_init2": {
+     "__typename": "VideoPlayerShakaPerformanceLoggerInit",
+     "__module_operation_useVideoPlayerShakaPerformanceLoggerBuilder_video": {
+      "__dr": "useVideoPlayerShakaPerformanceLoggerBuilder_init$normalization.graphql"
+     },
+     "__module_component_useVideoPlayerShakaPerformanceLoggerBuilder_video": {
+      "__dr": "VideoPlayerShakaPerformanceLoggerBuilder"
+     },
+     "per_session_sampling_rate": null
+    },
+    "autoplay_gating_result": "all_page_organic_allowed",
+    "viewer_autoplay_setting": "default_autoplay",
+    "can_autoplay": true,
+    "drm_info": "{\"video_license_uri_map\":{},\"graph_api_video_license_uri\":null,\"fairplay_cert\":null,\"widevine_cert\":\"CsECCAMSEBcFuRfMEgSGiwYzOi93KowYgrSCkgUijgIwggEKAoIBAQCZ7Vs7Mn2rXiTvw7YqlbWYUgrVvMs3UD4GRbgU2Ha430BRBEGtjOOtsRu4jE5yWl5KngeVKR1YWEAjp+GvDjipEnk5MAhhC28VjIeMfiG\\/+\\/7qd+EBnh5XgeikX0YmPRTmDoBYqGB63OBPrIRXsTeo1nzN6zNwXZg6IftO7L1KEMpHSQykfqpdQ4IY3brxyt4zkvE9b\\/tkQv0x4b9AsMYE0cS6TJUgpL+X7r1gkpr87vVbuvVk4tDnbNfFXHOggrmWEguDWe3OJHBwgmgNb2fG2CxKxfMTRJCnTuw3r0svAQxZ6ChD4lgvC2ufXbD8Xm7fZPvTCLRxG88SUAGcn1oJAgMBAAE6FGxpY2Vuc2Uud2lkZXZpbmUuY29tEoADrjRzFLWoNSl\\/JxOI+3u4y1J30kmCPN3R2jC5MzlRHrPMveoEuUS5J8EhNG79verJ1BORfm7BdqEEOEYKUDvBlSubpOTOD8S\\/wgqYCKqvS\\/zRnB3PzfV0zKwo0bQQQWz53ogEMBy9szTK\\/NDUCXhCOmQuVGE98K\\/PlspKkknYVeQrOnA+8XZ\\/apvTbWv4K+drvwy6T95Z0qvMdv62Qke4XEMfvKUiZrYZ\\/DaXlUP8qcu9u\\/r6DhpV51Wjx7zmVflkb1gquc9wqgi5efhn9joLK3\\/bNixbxOzVVdhbyqnFk8ODyFfUnaq3fkC3hR3f0kmYgI41sljnXXjqwMoW9wRzBMINk+3k6P8cbxfmJD4\\/Paj8FwmHDsRfuoI6Jj8M76H3CTsZCZKDJjM3BQQ6Kb2m+bQ0LMjfVDyxoRgvfF\\/\\/M\\/EEkPrKWyU2C3YBXpxaBquO4C8A0ujVmGEEqsxN1HX9lu6c5OMm8huDxwWFd7OHMs3avGpr7RP7DUnTikXrh6X0\"}",
+    "p2p_settings": null,
+    "audio_settings": null,
+    "captions_settings": null,
+    "broadcast_low_latency_config": null,
+    "audio_availability": "AVAILABLE",
+    "muted_segments": [],
+    "spherical_video_renderer": null,
+    "preferred_thumbnail": {
+     "image": {
+      "uri": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/841603826_2293814691396774_772871174513895717_n.jpg?stp=dst-jpg_tt6&cstp=mx416x752&ctp=s416x752&_nc_cat=110&ccb=1-7&_nc_sid=50ce42&_nc_ohc=mqcpqWTcWFUQ7kNvwEzUEGR&_nc_oc=AdrLU7BnO2K5XIs47iB_K8ezMrdzWtCZ8tuji040soxk0kbE-I1rqSrxnxEkzOYe_-4&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQOfounGH7wGg2B_xV_8cOtMiAvt5kwMgs6MwqNdX9Z2Hg&oe=6AD0F9AC"
+     },
+     "image_preview_payload": null,
+     "id": "1054631977611864"
+    },
+    "video_imf_data": null,
+    "playback_language_on_comet": null,
+    "warning_screen_renderer": null,
+    "cix_screen": null
+   },
+   "video_owner": {
+    "__typename": "User",
+    "id": "61594823667553",
+    "__isActor": "User",
+    "name": "El Blog del Capo",
+    "enable_reels_tab_deeplink": true,
+    "is_verified": false,
+    "url": "https://www.facebook.com/people/El-Blog-del-Capo/61594823667553/",
+    "displayPicture": {
+     "uri": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/820294212_122095671297494122_2297263104975335045_n.jpg?stp=cp0_dst-jpg_tt6&cstp=mx1254x1254&ctp=s80x80&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=DPiJRD_PsFwQ7kNvwHjfB9S&_nc_oc=AdoCn4tuqWMlFrKBOSsW3wKglTr2j28qeLe1kj8pL67LFmL86IfX8L8GGhbJ0NTTd_A&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQMsjGuhc4-buxOFizlTa70_m9K9abX7Q0iZtts20GmdFg&oe=6AD0D37F"
+    },
+    "should_show_reels_follow_back_cta": false,
+    "subscribe_status": "CANNOT_SUBSCRIBE",
+    "delegate_page": {
+     "id": "1381316491723323",
+     "uri_token": "61594823667553",
+     "woodhenge_creator_info": null
+    }
+   },
+   "fb_shorts_reshare_context": {
+    "is_reshare": false,
+    "reshare_creator": {
+     "__typename": "User",
+     "__isActor": "User",
+     "id": "61594823667553",
+     "name": "El Blog del Capo",
+     "enable_reels_tab_deeplink": true,
+     "is_verified": false,
+     "url": "https://www.facebook.com/people/El-Blog-del-Capo/61594823667553/"
+    }
+   },
+   "remix_info": {
+    "is_remixable": true,
+    "status": "NOT_APPLICABLE"
+   },
+   "video_owner_type": "FACEBOOK_USER",
+   "soundtrack_info": {
+    "id": "28463601183281200",
+    "type": "CUSTOM_AUDIO"
+   },
+   "track_title": "El Blog del Capo · Original audio",
+   "music_album_art_uri": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/820294212_122095671297494122_2297263104975335045_n.jpg?stp=cp0_dst-jpg_tt6&cstp=mx1254x1254&ctp=s64x64&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=DPiJRD_PsFwQ7kNvwHjfB9S&_nc_oc=AdoCn4tuqWMlFrKBOSsW3wKglTr2j28qeLe1kj8pL67LFmL86IfX8L8GGhbJ0NTTd_A&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=7Wt1OrjeeLrXooXk4J3wwg&_nc_ss=73289&oh=00_AQMsjGuhc4-buxOFizlTa70_m9K9abX7Q0iZtts20GmdFg&oe=6AD0D37F",
+   "is_original_audio_on_facebook": true
+  },
+  "encrypted_tracking": "AZh3obMEKtvsjjclCHwLd6ot2E6cgXO8j4nZPaX62vTjk6Jls7uPwCdlzk1pRe44fT6VWEqJQ4u8w4pFSDWqA1DWQla6X9EFK7x2alwmRUWRciy6xrXaGMwUOnX12WUyvLCLN5gzzjQP3NCYiP1Wt5s5rx6BVmjHK2aIP33rB6d4GOYcRKZ2kXDGkf7iMrUrPMpSuu6blmmO3C9ZyVsxrDKEYafR_4XYdWijE--TrQcSH7AGZd3ovycFf_5GEkKlStNgavx4XDxd13_gAGZPoyj49ILnvVxFnzzYP6kZc3KHwmfk1rkr1TEBBTb2R2n3JmlRavtTZbW1vczUm6Vj_bkzLDEIJsJCrUxvlI7rWnkSluPcHfX7cTruoAUlaoW5fvRvaUeuNpesqwWgTFr9w4tIfMs_DWGLE74Kpt8gLg5p2y26kDgpcPy5Xl0LoohOeL39D1-NmYQNAOszSeHAwatMmFqynPZAf_wZDtlCVmupECJQ3C6J9FPRq_aNK2S6E2hlLJEd10oR16UE8DnC0bB0yEGu1X-gBMvVm2ykLhzVf-Z5vNsivKbtCnFVrMwaAf2cg21V03I74Om-8aknIdMyY_rWu5JAhw9wHnv4pVtdRevhTaqGhytGErppToWLg4ASpnKWdleHLEgyeH2e9sIAcHRG2N-LCDE86b30s3HQRjEe8ibn8vAbMw3W9HtLcsMic_8hCRHsnMtfa3SmiPxsuhtrca7_-ZP4HgpyRX365BkOVOIHgEI4OPPRzTufZshWIxhSafXUehL4MzTFrsAUE-AJF3wgEw1Zs9vXVxfUHdA8oh2XrU0LA93qk642dQrjBtH-eJ5chK7uxL15yxzsLv383n9V51GCPzvvq3OGQwBPoDq5TQiJ3w9LP1xAKOnIRee9ynFOT66jzO6a7KFBtwIskPHQ8ko7rLClGORcUfG1-dCgc7FFWvAfBhpR8zqn-bwsN5Dz6nsr4RaSj9KLlnv0nEup8jfprkcPJHjbrhjIPUrjaSg6uI00abMR08nIYzYGDNKSmM2eKShYR7mVzXD4pEZM-Ukzb1aqqgAS9_pcU-iQGGVKNh_1Fldg5gGb9fKo0lV9J3OuYelLM-0eelCxsRU0g79YikFennrbDOHKt5sb",
+  "encrypted_click_tracking": "AZjWD9PMKIblssqaK1iMrP3t8GDxqhH-jHGVJcgcD_Zq-xhkoqtFcPL1v1bs-q7PTdlMrliUNXHZPEXfrwLknQi2z6WNB-wx5r6gNE5Z9IoMR5MS2D_6uekf-2-sQaxGOpNElH_-fDZghc5OjbMz6g",
+  "click_tracking_linkshim_cb": "AUCGXCyPFJHjZzECfV82xOCpq10GCWKa8c9tQrRjXdcQnQBbxqBbDoCcQBONkpgMMGn-o6wH6tstJJ4V0er7_l6gDB__lSrSq3pHSA-TGJLcwtiuwP6xREJc1nI-niOMEYebQmCfm_7KDhqEuE5zUYH88RQ3UqbVn3jY46Cah3-TbhIeJQJ4",
+  "privacy_scope": {
+   "description": "Public",
+   "label": "Public",
+   "display_label": "Public",
+   "icon_image": {
+    "height": 36,
+    "scale": 3,
+    "uri": "https://static.xx.fbcdn.net/rsrc.php/yH/r/ckVwrvbnQCI.webp",
+    "width": 36
+   },
+   "privacy_scope_renderer": null
+  },
+  "post_id": "122108346879494122",
+  "creation_time": 1791608842,
+  "unpublished_content_type": "PUBLISHED",
+  "media_attribution_elements": [],
+  "attachments": [
+   {
+    "media": {
+     "__typename": "Video",
+     "is_made_with_meta_ai_app": false,
+     "__isNode": "Video",
+     "id": "961583560339072",
+     "video_delivery_response": {
+      "transcript_urls": [],
+      "id": "961583560339072"
+     }
+    },
+    "call_to_action_renderer": null
+   }
+  ],
+  "save_info": {
+   "viewer_save_state": "NOT_SAVED"
+  },
+  "video": {
+   "id": "961583560339072",
+   "owner": {
+    "__typename": "User",
+    "id": "61594823667553"
+   }
+  },
+  "transparency_ad_info": {
+   "menu_label": "Ad info",
+   "should_display_ad_info": false
+  },
+  "feedback": {
+   "associated_group": null,
+   "id": "ZmVlZGJhY2s6MTIyMTA4MzQ2ODc5NDk0MTIy"
+  },
+  "message": {
+   "text": "🚨 ¡PACTO DE TERROR Y CAFÉ! ¡LALO JIMÉNEZ Y EMILIO MONTERO EXPORTAN LA VIOLENCIA DEL ISTMO A TUXTEPEC! 🚨\n\n¡Alianzas oscuras al descubierto! El oficial mayor de la Secretaría de Seguridad Pública, Lalo Jiménez, y el ex titular de la AEPO, Emilio Montero, fueron capturados muy sonrientes tejiendo redes con la escuela de Juchitán y el grupo de Los Cromos.\n\n¡A por Tuxtepec! El plan del \"oficial\" es claro y cínico: llevar toda la inseguridad, los nexos con el crimen organizado y la violencia del Istmo directamente a gobernar San Juan Bautista Tuxtepec.\n\n¡El pueblo no tolerará que utilicen la estructura oficial para sembrar terror y chapulinear al poder! 🛑🔥",
+   "ranges": []
+  },
+  "contextualElementShortFormContext": {
+   "video_label": null
+  },
+  "likes": 1385,
+  "comments": 77,
+  "facebookId": "961583560339072",
+  "pageName": "61594823667553",
+  "pageAdLibrary": {
+   "id": "1381316491723323",
+   "uri_token": "61594823667553",
+   "woodhenge_creator_info": null
+  }
+ }
+]

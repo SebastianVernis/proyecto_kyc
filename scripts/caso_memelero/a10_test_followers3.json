@@ -1,0 +1,13 @@
+{
+ "parseforge2": [
+  {
+   "error": "https://www.facebook.com/100087551287379: Memelero Oaxaqueño has no followers to show"
+  }
+ ],
+ "thenetaji2": [
+  {
+   "error": "HTTP 400",
+   "body": "{\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Field input.page must be array\"\n  }\n}"
+  }
+ ]
+}

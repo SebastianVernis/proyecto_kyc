@@ -1,0 +1,37 @@
+[registros] 612,055
+[personas con CURP] 228,801  (padron 218,639 + covid nuevos 10,162)
+[sin CURP] identidades aprox (nombre+colonia)=145,972 | nombres distintos telco/banco/cfe=100,552
+[territorio] 63 CPs, 13806 colonias distintas
+
+== LOS 3 CP DEL DOSSIER ==
+   CP 68050: 53,198 registros | 15,734 CURP | 24,524 nombres distintos
+   CP 68044: 4,020 registros | 1,409 CURP | 1,931 nombres distintos
+   CP 68043: 373 registros | 107 CURP | 206 nombres distintos
+
+== TOP COLONIAS (normalizadas) ==
+   CENTRO                                    57,449
+   REFORMA                                   29,201
+   VOLCANES                                  13,975
+   SAN FELIPE DEL AGUA                        9,286
+   PUEBLO NUEVO                               8,066
+   EL ROSARIO                                 6,312
+   REFORMA AGRARIA                            6,223
+   CANDIANI                                   5,920
+   OAXACA CENTRO                              5,825
+   DEL MAESTRO                                5,046
+   DOLORES                                    4,698
+   LA CASCADA                                 4,453
+   TRINIDAD DE LAS HUERTAS                    4,149
+   LAS FLORES                                 4,140
+   BUGAMBILIAS                                4,132
+   JARDIN                                     4,079
+   MONTE ALBAN                                4,021
+   CUAUHTEMOC                                 4,018
+   AB RICARDO FLORES MAGON                    3,807
+   SAN JUAN CHAPULTEPEC                       3,794
+
+== MULTI-FUENTE (personas por nº de bases) ==
+   2 base(s): 8,713
+   1 base(s): 220,088
+
+[FIN] 2.7s

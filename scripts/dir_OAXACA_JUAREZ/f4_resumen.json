@@ -1,0 +1,551 @@
+{
+ "coordenada": "17.0606,-96.7254",
+ "registros": 612055,
+ "personas_curp_distintas": 228801,
+ "padron_curp": 218639,
+ "covid_curp": 18875,
+ "covid_curp_nuevos_vs_padron": 10162,
+ "sin_curp_identidades_aprox": 145972,
+ "sin_curp_nombres_distintos_telco_banco_cfe": 100552,
+ "colonias_distintas": 13806,
+ "cp_distintos": 63,
+ "cp3_dossier": {
+  "68043": {
+   "filas": 373,
+   "curp": 107,
+   "nombres": 206
+  },
+  "68044": {
+   "filas": 4020,
+   "curp": 1409,
+   "nombres": 1931
+  },
+  "68050": {
+   "filas": 53198,
+   "curp": 15734,
+   "nombres": 24524
+  }
+ },
+ "por_cp3": [
+  {
+   "cp": "68050",
+   "filas": 53198,
+   "curp": 15734,
+   "nombres": 24524
+  },
+  {
+   "cp": "68044",
+   "filas": 4020,
+   "curp": 1409,
+   "nombres": 1931
+  },
+  {
+   "cp": "68043",
+   "filas": 373,
+   "curp": 107,
+   "nombres": 206
+  }
+ ],
+ "cp3_detalle": [
+  {
+   "cp": "68043",
+   "base": "covid23_master",
+   "filas": 190
+  },
+  {
+   "cp": "68043",
+   "base": "padron",
+   "filas": 77
+  },
+  {
+   "cp": "68043",
+   "base": "cfe",
+   "filas": 39
+  },
+  {
+   "cp": "68043",
+   "base": "telcel",
+   "filas": 18
+  },
+  {
+   "cp": "68043",
+   "base": "telcel_master_v2",
+   "filas": 18
+  },
+  {
+   "cp": "68043",
+   "base": "telcel_mexico_master",
+   "filas": 17
+  },
+  {
+   "cp": "68043",
+   "base": "banorte_master",
+   "filas": 6
+  },
+  {
+   "cp": "68043",
+   "base": "citibanamex_master",
+   "filas": 2
+  },
+  {
+   "cp": "68043",
+   "base": "telcel1_master",
+   "filas": 2
+  },
+  {
+   "cp": "68043",
+   "base": "santander_7_master",
+   "filas": 1
+  },
+  {
+   "cp": "68043",
+   "base": "hsbc_master",
+   "filas": 1
+  },
+  {
+   "cp": "68043",
+   "base": "santander_1_master",
+   "filas": 1
+  },
+  {
+   "cp": "68043",
+   "base": "santander_5_master",
+   "filas": 1
+  },
+  {
+   "cp": "68044",
+   "base": "padron",
+   "filas": 1324
+  },
+  {
+   "cp": "68044",
+   "base": "covid23_master",
+   "filas": 640
+  },
+  {
+   "cp": "68044",
+   "base": "telcel",
+   "filas": 521
+  },
+  {
+   "cp": "68044",
+   "base": "telcel_master_v2",
+   "filas": 521
+  },
+  {
+   "cp": "68044",
+   "base": "telcel_mexico_master",
+   "filas": 468
+  },
+  {
+   "cp": "68044",
+   "base": "hsbc_master",
+   "filas": 74
+  },
+  {
+   "cp": "68044",
+   "base": "santander_6_master",
+   "filas": 69
+  },
+  {
+   "cp": "68044",
+   "base": "santander_7_master",
+   "filas": 67
+  },
+  {
+   "cp": "68044",
+   "base": "santander_5_master",
+   "filas": 67
+  },
+  {
+   "cp": "68044",
+   "base": "santander_1_master",
+   "filas": 64
+  },
+  {
+   "cp": "68044",
+   "base": "santander_3_master",
+   "filas": 60
+  },
+  {
+   "cp": "68044",
+   "base": "cfe",
+   "filas": 52
+  },
+  {
+   "cp": "68044",
+   "base": "santander_2_master",
+   "filas": 44
+  },
+  {
+   "cp": "68044",
+   "base": "citibanamex_master",
+   "filas": 40
+  },
+  {
+   "cp": "68044",
+   "base": "banorte_master",
+   "filas": 6
+  },
+  {
+   "cp": "68044",
+   "base": "hsbc_2_master",
+   "filas": 2
+  },
+  {
+   "cp": "68044",
+   "base": "telcel1_master",
+   "filas": 1
+  },
+  {
+   "cp": "68050",
+   "base": "padron",
+   "filas": 15346
+  },
+  {
+   "cp": "68050",
+   "base": "telcel",
+   "filas": 7591
+  },
+  {
+   "cp": "68050",
+   "base": "telcel_master_v2",
+   "filas": 7591
+  },
+  {
+   "cp": "68050",
+   "base": "covid23_master",
+   "filas": 7226
+  },
+  {
+   "cp": "68050",
+   "base": "telcel_mexico_master",
+   "filas": 6801
+  },
+  {
+   "cp": "68050",
+   "base": "cfe",
+   "filas": 2617
+  },
+  {
+   "cp": "68050",
+   "base": "banorte_master",
+   "filas": 1224
+  },
+  {
+   "cp": "68050",
+   "base": "santander_6_master",
+   "filas": 636
+  },
+  {
+   "cp": "68050",
+   "base": "santander_5_master",
+   "filas": 628
+  },
+  {
+   "cp": "68050",
+   "base": "santander_3_master",
+   "filas": 613
+  },
+  {
+   "cp": "68050",
+   "base": "hsbc_master",
+   "filas": 609
+  },
+  {
+   "cp": "68050",
+   "base": "santander_7_master",
+   "filas": 597
+  },
+  {
+   "cp": "68050",
+   "base": "santander_2_master",
+   "filas": 596
+  },
+  {
+   "cp": "68050",
+   "base": "santander_1_master",
+   "filas": 591
+  },
+  {
+   "cp": "68050",
+   "base": "citibanamex_master",
+   "filas": 482
+  },
+  {
+   "cp": "68050",
+   "base": "hsbc_2_master",
+   "filas": 26
+  },
+  {
+   "cp": "68050",
+   "base": "telcel1_master",
+   "filas": 18
+  },
+  {
+   "cp": "68050",
+   "base": "bancomer_master",
+   "filas": 5
+  },
+  {
+   "cp": "68050",
+   "base": "amex_master",
+   "filas": 1
+  }
+ ],
+ "top_colonias": [
+  {
+   "colonia": "CENTRO",
+   "n": 57449
+  },
+  {
+   "colonia": "REFORMA",
+   "n": 29201
+  },
+  {
+   "colonia": "VOLCANES",
+   "n": 13975
+  },
+  {
+   "colonia": "SAN FELIPE DEL AGUA",
+   "n": 9286
+  },
+  {
+   "colonia": "PUEBLO NUEVO",
+   "n": 8066
+  },
+  {
+   "colonia": "EL ROSARIO",
+   "n": 6312
+  },
+  {
+   "colonia": "REFORMA AGRARIA",
+   "n": 6223
+  },
+  {
+   "colonia": "CANDIANI",
+   "n": 5920
+  },
+  {
+   "colonia": "OAXACA CENTRO",
+   "n": 5825
+  },
+  {
+   "colonia": "DEL MAESTRO",
+   "n": 5046
+  },
+  {
+   "colonia": "DOLORES",
+   "n": 4698
+  },
+  {
+   "colonia": "LA CASCADA",
+   "n": 4453
+  },
+  {
+   "colonia": "TRINIDAD DE LAS HUERTAS",
+   "n": 4149
+  },
+  {
+   "colonia": "LAS FLORES",
+   "n": 4140
+  },
+  {
+   "colonia": "BUGAMBILIAS",
+   "n": 4132
+  },
+  {
+   "colonia": "JARDIN",
+   "n": 4079
+  },
+  {
+   "colonia": "MONTE ALBAN",
+   "n": 4021
+  },
+  {
+   "colonia": "CUAUHTEMOC",
+   "n": 4018
+  },
+  {
+   "colonia": "AB RICARDO FLORES MAGON",
+   "n": 3807
+  },
+  {
+   "colonia": "SAN JUAN CHAPULTEPEC",
+   "n": 3794
+  },
+  {
+   "colonia": "SIETE REGIONES",
+   "n": 3723
+  },
+  {
+   "colonia": "SANTA ROSA PANZACOLA",
+   "n": 3721
+  },
+  {
+   "colonia": "JALATLACO",
+   "n": 3502
+  },
+  {
+   "colonia": "MIGUEL ALEMAN",
+   "n": 3464
+  },
+  {
+   "colonia": "ELISEO JIMENEZ RUIZ",
+   "n": 3372
+  },
+  {
+   "colonia": "LOMAS DE SANTA ROSA",
+   "n": 3273
+  },
+  {
+   "colonia": "LIBERTAD",
+   "n": 3259
+  },
+  {
+   "colonia": "AURORA",
+   "n": 3157
+  },
+  {
+   "colonia": "SANTA ANITA",
+   "n": 3060
+  },
+  {
+   "colonia": "SANTA MARIA",
+   "n": 2934
+  }
+ ],
+ "top_cp": [
+  {
+   "cp": "68000",
+   "n": 101745
+  },
+  {
+   "cp": "68020",
+   "n": 93644
+  },
+  {
+   "cp": "68050",
+   "n": 53198
+  },
+  {
+   "cp": "68140",
+   "n": 48050
+  },
+  {
+   "cp": "68010",
+   "n": 44235
+  },
+  {
+   "cp": "68120",
+   "n": 30449
+  },
+  {
+   "cp": "68030",
+   "n": 28140
+  },
+  {
+   "cp": "68150",
+   "n": 27551
+  },
+  {
+   "cp": "68040",
+   "n": 27348
+  },
+  {
+   "cp": "68100",
+   "n": 18945
+  },
+  {
+   "cp": "68274",
+   "n": 18441
+  },
+  {
+   "cp": "68130",
+   "n": 17168
+  },
+  {
+   "cp": "68080",
+   "n": 10002
+  },
+  {
+   "cp": "68090",
+   "n": 8460
+  },
+  {
+   "cp": "68023",
+   "n": 6564
+  },
+  {
+   "cp": "68018",
+   "n": 5673
+  },
+  {
+   "cp": "68026",
+   "n": 5125
+  },
+  {
+   "cp": "68276",
+   "n": 4828
+  },
+  {
+   "cp": "68039",
+   "n": 4604
+  },
+  {
+   "cp": "68044",
+   "n": 4020
+  },
+  {
+   "cp": "68045",
+   "n": 3986
+  },
+  {
+   "cp": "68070",
+   "n": 3899
+  },
+  {
+   "cp": "68060",
+   "n": 3703
+  },
+  {
+   "cp": "68110",
+   "n": 3671
+  },
+  {
+   "cp": "68115",
+   "n": 3219
+  },
+  {
+   "cp": "68157",
+   "n": 2877
+  },
+  {
+   "cp": "68028",
+   "n": 2401
+  },
+  {
+   "cp": "68024",
+   "n": 2296
+  },
+  {
+   "cp": "68025",
+   "n": 2074
+  },
+  {
+   "cp": "68143",
+   "n": 1766
+  }
+ ],
+ "multi_fuente_curp": [
+  {
+   "bases": 2,
+   "personas": 8713
+  },
+  {
+   "bases": 1,
+   "personas": 220088
+  }
+ ],
+ "segundos": 2.7
+}

@@ -1,0 +1,33 @@
+    H2("Por qué pueden ser: coincidencias y contradicciones")
+    P("El perfil se identifica sólo como «llana Herrera» y declara vivir en Oaxaca de Juárez, CP 68050. Dos "
+      "personas reales compiten por corresponder a él, y cada una coincide en una parte distinta del mismo dato:")
+    P("a) Janeth Iliana Herrera Flores — coincide por nombre:")
+    TABLE(["Elemento del perfil", "Janeth Iliana Herrera Flores", "¿Coincide?"],
+          [["Nombre", "Janeth Iliana Herrera Flores", "Parcial: «Iliana Herrera» son 2 de sus 4 componentes"],
+           ["Municipio", "Oaxaca de Juárez (padrón y telefonía)", "Sí"],
+           ["CP declarado (68050)", "68120 — Fracc. Trinidad de las Huertas, su domicilio del padrón", "No"],
+           ["Identidad verificable", "CURP HEFJ670314MOCRLN01 en padrón; RFC HEFJ670314 en 3 bases de telefonía", "Sí: identidad plena"],
+           ["Teléfonos", "9515579981 y 9512273474, cada uno con un contacto distinto", "Aportan rastro"],
+           ["Patrimonio", "4 suministros de CFE a su nombre, en 3 zonas del municipio", "Aporta rastro"]],
+          [44, 86, 44])
+    if p.get_y() + 68 > BOT(): p.add_page()   # la tabla b) no se parte de su encabezado
+    P("b) Liliana Herrera Martínez — coincide por domicilio:")
+    TABLE(["Elemento del perfil", "Liliana Herrera Martínez", "¿Coincide?"],
+          [["Nombre", "Liliana Herrera Martínez", "Parcial: sólo el apellido Herrera"],
+           ["Municipio", "Oaxaca de Juárez", "Sí"],
+           ["CP declarado (68050)", "68050 — Col. Reforma, calle Almendros 721", "Sí, exacto"],
+           ["Identidad verificable", "RFC HEML890402 (nacida en 1989) en la base de telefonía", "Parcial: sólo telefonía"],
+           ["Padrón electoral", "No localizada en el padrón del municipio", "No"],
+           ["Otros registros", "Banca 0 · ATT 0 · COVID 0: sin rastro administrativo", "Rastro mínimo"]],
+          [44, 86, 44])
+    P("Cómo se lee: la primera coincide en el nombre y es la única de las dos con identidad plena —padrón, tres "
+      "bases de telefonía con el mismo RFC y cuatro suministros a su nombre—; la segunda coincide en el código "
+      "postal, que es justamente el dato que la plataforma declara. Una diferencia de código postal se explica "
+      "con facilidad (una dirección anterior, la casa de un familiar); un segundo apellido distinto, no.")
+    P("Por eso la primera se reporta como identificada y la segunda como no confirmada, y no al revés. Lo que "
+      "resolvería el punto es el teléfono o el correo asociado a la cuenta, o el registro de inicio de sesión "
+      "desde el que se administró: ninguno de los tres está en el expediente.")
+    P("Alejandrina Montaño Sánchez no compite por el perfil: es el contacto telefónico de una de las líneas de la "
+      "primera candidata. Su domicilio (Rufo Figueroa, unidades FOVISSSTE/ISSSTE, CP 68020) cae en la misma zona "
+      "donde la administradora tiene un cuarto suministro. Se reporta como vínculo de contacto, no como identidad "
+      "ni como parentesco.")

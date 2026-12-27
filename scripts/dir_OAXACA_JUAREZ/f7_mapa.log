@@ -1,0 +1,15 @@
+agregando universo normalizado por CP+colonia ...
+  19,919 combinaciones CP+colonia
+
+geocodificando (Nominatim, 1 req/s) ...
+   25/160 geocodificadas
+   50/160 geocodificadas
+   75/160 geocodificadas
+   100/160 geocodificadas
+   125/160 geocodificadas
+   150/160 geocodificadas
+  con coordenada: 159 | sin_geo: 1
+
+[FIN] puntos en el mapa: 168 (colonia 159 + fijos/ip 9)
+   CENTRO                             CP 68000  n= 56,350  aprox  quarter
+   REFORMA                            CP 68050  n= 28,285  aprox  residential

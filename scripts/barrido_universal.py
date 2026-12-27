@@ -72,25 +72,23 @@ EXCLUIR_FIJAS = {
     "auth.db", "oraculo_audit.db", "oraculo_mem_1.db", "singula_cache.db",
 }
 
-# Twins de contenido verificados (mismo n de filas y mismas tablas, 2026-10-08).
-# Se reportan igual, pero el resumen lo advierte para no leer el conteo doble.
-# 2026-12-26: los twins que eran copia REAL y redundante se borraron (telcel1_master,
-# telcel_master_v2, telcel_mexico_master, covid23_master) — el runtime ya usaba el
-# otro lado. Los pares `X` / `X_v1` siguen aquí porque `X_v1` es un SYMLINK a `X`:
-# son el mismo archivo y no se toca ninguno de los dos.
+# Twins de contenido verificados. Se reportan igual, pero el resumen lo advierte
+# para no leer el conteo doble.
+# 2026-12-26: aquí estaban los pares corte `*_master` / archivo en uso (att,
+# empleadores, banorte, hsbc, citibanamex, bancomer, bancoppel, amex, clavijero,
+# docentes, hospital_angeles, santander_1..7). Se comprobó fila a fila que eran el
+# MISMO universo (misma huella sobre las columnas compartidas) y que el archivo en
+# uso conserva todas sus columnas, así que se borraron los cortes. Los pares que
+# quedan abajo siguen en disco porque `X_v1` es un SYMLINK a `X`: es el mismo
+# archivo y no se toca ninguno de los dos.
 TWINS_CONOCIDOS = [
-    ("att_v1.duckdb", "att.duckdb"),
     ("repuve_v1.duckdb", "repuve.duckdb"),
-    ("empleadores_v1.duckdb", "empleadores.duckdb"),
-    ("banorte_v1.duckdb", "banorte_master.duckdb"),
-    ("hsbc_v1.duckdb", "hsbc_master.duckdb"),
-    ("citibanamex_v1.duckdb", "citibanamex_master.duckdb"),
-    ("bancomer_v1.duckdb", "bancomer_master.duckdb"),
-    ("bancoppel_v1.duckdb", "bancoppel_master.duckdb"),
-    ("amex_v1.duckdb", "amex_master.duckdb"),
-    ("clavijero_v1.duckdb", "clavijero_master.duckdb"),
-    ("docentes_v1.duckdb", "docentes_master.duckdb"),
-    ("hospital_angeles_v1.duckdb", "hospital_angeles_master.duckdb"),
+    ("cfe_v1.duckdb", "cfe.duckdb"),
+    ("padron_v1.duckdb", "padron.duckdb"),
+    ("telcel_v1.duckdb", "telcel.duckdb"),
+    ("issste_v1.duckdb", "issste.duckdb"),
+    ("imss_asegurados_v1.duckdb", "imss_asegurados.duckdb"),
+    ("imss_segmentacion_v1.duckdb", "imss_segmentacion.duckdb"),
 ]
 
 # ── clasificación de columnas ────────────────────────────────────────────────

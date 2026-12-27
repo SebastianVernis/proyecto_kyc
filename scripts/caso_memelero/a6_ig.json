@@ -1,0 +1,30 @@
+{
+ "objeto": "Memelero Oaxaqueño IG",
+ "ts": "2026-10-17T22:11:29",
+ "runs": {
+  "profile_retry": {
+   "actor": "apify~instagram-profile-scraper",
+   "n": 1,
+   "seg": 3.5,
+   "items": [
+    {
+     "url": "https://www.instagram.com/memelero_oaxaqueno",
+     "username": "memelero_oaxaqueno",
+     "error": "not_found",
+     "errorDescription": "Profile does not exist"
+    }
+   ]
+  },
+  "ig_scraper": {
+   "actor": "apify~instagram-scraper",
+   "n": 1,
+   "seg": 1.4,
+   "items": [
+    {
+     "error": "no_items",
+     "errorDescription": "Empty or private data for provided input"
+    }
+   ]
+  }
+ }
+}

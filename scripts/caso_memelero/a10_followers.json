@@ -1,0 +1,56 @@
+{
+ "objeto": "Seguidores de las páginas del caso (Apify, free tier)",
+ "ts": "2026-10-17T23:05:59",
+ "runs": [
+  {
+   "pagina": "Memelero Oaxaqueño (muestra)",
+   "url": "https://www.facebook.com/100087551287379",
+   "declarados": 36000,
+   "limite": 1000,
+   "n": 0,
+   "seg": 23.6,
+   "error": null,
+   "items": []
+  },
+  {
+   "pagina": "La Molienda",
+   "url": "https://www.facebook.com/1325966947268771",
+   "declarados": 6,
+   "limite": 50,
+   "n": 0,
+   "seg": 20.9,
+   "error": null,
+   "items": []
+  },
+  {
+   "pagina": "Uzeir Rustamoff (@RustamoV)",
+   "url": "https://www.facebook.com/100000391389136",
+   "declarados": null,
+   "limite": 200,
+   "n": 0,
+   "seg": 22.4,
+   "error": null,
+   "items": []
+  },
+  {
+   "pagina": "Зеленый чай +",
+   "url": "https://www.facebook.com/100066927231556",
+   "declarados": 543,
+   "limite": 250,
+   "n": 0,
+   "seg": 33.0,
+   "error": null,
+   "items": []
+  },
+  {
+   "pagina": "El Blog del Capo (retirada)",
+   "url": "https://www.facebook.com/1381316491723323",
+   "declarados": 769,
+   "limite": 50,
+   "n": 0,
+   "seg": 21.1,
+   "error": null,
+   "items": []
+  }
+ ]
+}

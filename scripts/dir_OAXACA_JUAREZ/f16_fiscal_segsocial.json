@@ -1,0 +1,96 @@
+{
+ "proveedor": "ConsultaÚnica v3 (sustituye a CheckID)",
+ "sujeto": {
+  "curp": "HEFJ670314MOCRLN01",
+  "rfc_local": "HEFJ670314",
+  "nombre": "JANETH ILIANA HERRERA FLORES",
+  "fecnac": "1967-03-14"
+ },
+ "resultados": {
+  "fiscal_rfc_search (SAT)": {
+   "ok": true,
+   "rfc": "HEFJ670314MA0",
+   "valido": true,
+   "raw": {
+    "variant": "rfc_search",
+    "rfcValidation": null,
+    "rfcSearch": {
+     "rfc": "HEFJ670314MA0",
+     "isValid": true
+    },
+    "taxPayerSearch": null,
+    "taxPayerValidation": null
+   }
+  },
+  "fiscal_rfc_validation (SAT)": {
+   "error": "ProviderError: [cu] rfc HTTP 409: {\"message\":\"Datos inválidos, favor de verificar la información ingresada\",\"description\":\"Alguno de los datos que enviaste tiene un formato incorrecto o falta información obligatoria.\",\"errorCode\":\"bad_request\",\"errors\":[{\"field\":\"body.rfcValidation.rfc\",\"error\":\"String should have"
+  },
+  "segsocial_nss (IMSS)": {
+   "error": "ProviderError: [cu] nss HTTP 500: {\"message\":\"Algo falló durante la consulta, favor de consultar nuevamente\",\"description\":\"\",\"errorCode\":\"\"}"
+  },
+  "segsocial_afore": {
+   "ok": true,
+   "curp": "HEFJ670314MOCRLN01",
+   "afore": "AFORE INVERCAP",
+   "name": "Janeth Iliana",
+   "paternalName": "Herrera",
+   "maternalName": "Flores",
+   "sex": "M",
+   "birthDate": "1967-03-14",
+   "phoneNumber": "9511306211",
+   "email": "iliana_flores67@hotmail.com",
+   "hasActiveApp": true,
+   "raw": {
+    "curp": "HEFJ670314MOCRLN01",
+    "afore": "AFORE INVERCAP",
+    "aforeKey": "562",
+    "name": "Janeth Iliana",
+    "paternalName": "Herrera",
+    "maternalName": "Flores",
+    "sex": "M",
+    "birthDate": "1967-03-14",
+    "phoneNumber": "9511306211",
+    "phoneCountryCode": "182",
+    "email": "iliana_flores67@hotmail.com",
+    "hasActiveApp": true
+   }
+  },
+  "ifetel_9515579981": {
+   "ok": true,
+   "phoneNumber": "9515579981",
+   "phoneType": "Móvil",
+   "phoneCompany": "TELCEL",
+   "registrationCity": "",
+   "lada": "",
+   "raw": {
+    "variant": "ifetel",
+    "ifetel": {
+     "phoneType": "Móvil",
+     "phoneCompany": "TELCEL",
+     "registrationCity": null,
+     "lada": null
+    }
+   }
+  },
+  "ifetel_9512273474": {
+   "ok": true,
+   "phoneNumber": "9512273474",
+   "phoneType": "Móvil",
+   "phoneCompany": "DIRI TELECOMUNICACIONES",
+   "registrationCity": "",
+   "lada": "",
+   "raw": {
+    "variant": "ifetel",
+    "ifetel": {
+     "phoneType": "Móvil",
+     "phoneCompany": "DIRI TELECOMUNICACIONES",
+     "registrationCity": null,
+     "lada": null
+    }
+   }
+  }
+ },
+ "creditos_antes": 247,
+ "creditos_despues": 243,
+ "gastados": 4
+}

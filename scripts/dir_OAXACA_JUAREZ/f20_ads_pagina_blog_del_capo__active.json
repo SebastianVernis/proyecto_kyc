@@ -1,0 +1,47 @@
+[
+ {
+  "inputUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1381316491723323&search_type=page&media_type=all",
+  "pageInfo": {
+   "adLibrarySystemStatus": {
+    "systemStatus": {
+     "status": "NO_KNOWN_ISSUES",
+     "activeIssues": [
+      {
+       "product": "Ad Library",
+       "status": "NO_KNOWN_ISSUES"
+      },
+      {
+       "product": "Ad Library Report",
+       "status": "NO_KNOWN_ISSUES"
+      },
+      {
+       "product": "Ad Library API",
+       "status": "NO_KNOWN_ISSUES"
+      },
+      {
+       "product": "Branded Content",
+       "status": "NO_KNOWN_ISSUES"
+      }
+     ]
+    }
+   },
+   "xfbAdLibraryIsCaptchaRequired": false,
+   "adLibraryPageInfo": {
+    "pageInfo": {
+     "relatedPages": [],
+     "hasBlankAds": false,
+     "hiddenAds": 0,
+     "pageIsDeleted": false
+    }
+   },
+   "page": {
+    "name": "El Blog del Capo",
+    "id": "1381316491723323"
+   },
+   "adLibraryUser": null
+  },
+  "isResultComplete": true,
+  "results": [],
+  "totalCount": 0
+ }
+]

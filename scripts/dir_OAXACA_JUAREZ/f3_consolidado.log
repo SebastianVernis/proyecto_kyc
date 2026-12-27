@@ -1,0 +1,7 @@
+[cols] ['tipo_fuente', 'base', 'curp', 'nombre_completo', 'domicilio', 'num_ext_int', 'colonia', 'cp', 'telefono', 'rfc', 'municipio', 'estado', 'estado_origen', 'extra_zona_nombre', 'extra_numero_servicio', 'extra_agencia_nombre', 'extra_edad', 'extra_sexo', 'extra_entidad', 'extra_fecnaci']
+[total] 612,055 registros de las 21 fuentes
+[curp] validos=266,069 (228,801 CURP distintos) | malformados=58,766 | vacios=287,220
+[consolidado] 228,801 personas distintas por CURP
+  -> PERSONAS_OAXACA_JUAREZ.csv
+  -> SIN_CURP_OAXACA_JUAREZ.csv  (345,986 filas)
+[FIN] {"registros_totales": 612055, "curp_distintos": 228801, "personas_consolidadas": 228801, "segundos": 1.5}

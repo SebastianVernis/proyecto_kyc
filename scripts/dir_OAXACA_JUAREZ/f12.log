@@ -1,0 +1,35 @@
+== imss_segmentacion.duckdb: tablas -> [('main', 'imss_personas')]
+== imss_asegurados.duckdb: tablas -> [('main', 'imss_2025')]
+== issste.duckdb: tablas -> [('main', 'cat_entidades'), ('main', 'cat_estados'), ('main', 'cat_modalidades'), ('main', 'cat_ramos'), ('main', 'cat_sectores'), ('main', 'empleados')]
+[segm.curp.imss_personas] 1 fila(s) en 0.4s
+[segm.rfc.imss_personas] 0 fila(s) en 0.3s
+[segm.nombre.imss_personas] 4 fila(s) en 14.4s
+[segm.curp.imss_personas_valid] 1 fila(s) en 0.3s
+[segm.rfc.imss_personas_valid] 0 fila(s) en 0.2s
+[segm.nombre.imss_personas_valid] 4 fila(s) en 0.9s
+[aseg.curp.imss_2025] 2 fila(s) en 0.7s
+[aseg.nombre.imss_2025] 3 fila(s) en 1.0s
+[aseg.curp.imss_valid] 2 fila(s) en 0.7s
+[aseg.nombre.imss_valid] 3 fila(s) en 0.6s
+[issste.nombre] 117 fila(s) en 0.7s
+
+JSON -> /mnt/disco2/projects/kyc/proyecto_kyc/scripts/dir_OAXACA_JUAREZ/f12_seg_social.json
+RESUMEN: {
+ "imss_segmentacion.duckdb": {
+  "curp:imss_personas": 1,
+  "rfc:imss_personas": 0,
+  "nombre:imss_personas": 4,
+  "curp:imss_personas_valid": 1,
+  "rfc:imss_personas_valid": 0,
+  "nombre:imss_personas_valid": 4
+ },
+ "imss_asegurados.duckdb": {
+  "curp:imss_2025": 2,
+  "nombre:imss_2025": 3,
+  "curp:imss_valid": 2,
+  "nombre:imss_valid": 3
+ },
+ "issste.duckdb": {
+  "nombre": 117
+ }
+}

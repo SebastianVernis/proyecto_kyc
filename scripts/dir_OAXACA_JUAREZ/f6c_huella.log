@@ -1,0 +1,36 @@
+=== 1. TELCEL (esquemas por base) ===
+   telcel v1 [ILIANA HERRERA en 68xxx o RFC HEFJ670314]      3
+   telcel 46m [ILIANA HERRERA en 68xxx o RFC HEFJ670314]      3
+   telcel mx [ILIANA HERRERA en 68xxx o RFC HEFJ670314]      3
+   telcel1 [ILIANA HERRERA en 68xxx o RFC HEFJ670314]      0
+
+=== 2. CFE — titulares ILIANA+HERRERA en Oaxaca ===
+   CFE titulares ILIANA HERRERA en Oaxaca                  4
+
+=== 3. Hogar de las candidatas (padron) ===
+   hogar consec 26850472 (JANETH ILIANA)                   1
+   hogar consec 98662253 (ILIANA IRAIS)                    2
+   hogar consec 97937480 (ILIANA DE JESUS)                 1
+
+=== 4. Telefonos de JANETH ILIANA en el corpus ===
+   telcel v1 [telefonos]                                   4
+   telcel 46m [telefonos]                                  2
+   telcel mx [telefonos]                                   2
+   telcel1 [telefonos]                                     0
+   att [telefonos]                                         0
+   banorte [telefonos]                                     0
+   citibanamex [telefonos]                                 0
+   hsbc [telefonos]                                        0
+   bancomer [telefonos]                                    0
+   amex [telefonos]                                        0
+
+=== 5. RFC HEFJ670314 en bancos ===
+   banorte [RFC]                                           0
+   citibanamex [RFC]                                       0
+   hsbc [RFC]                                              0
+   bancomer [RFC]                                          0
+   amex [RFC]                                              0
+   santander1 [RFC]                                        0
+   santander3 [RFC]                                        0
+
+[FIN] 42.6s
