@@ -11578,25 +11578,34 @@ def _init_extended_con():
     reinicio manual del contenedor. Ahora se detecta con un SELECT 1 y se
     reconstruye sola. El lock evita que dos requests en frío construyan dos
     motores a la vez sobre los mismos archivos.
+
+    Devuelve un CURSOR, no la conexión compartida: DuckDB guarda el resultado
+    de la última sentencia en la conexión, así que con dos peticiones a la vez
+    el `fetchall()` de una puede devolver las filas de la otra (visto en
+    producción: filas de `PRAGMA table_info` colándose en un lookup — columna
+    'cid' y "'int' object has no attribute 'strip'"). El cursor comparte el
+    catálogo pero aísla el resultado.
     """
     global _extended_con
     if _extended_con is not None:
         try:
-            _extended_con.execute("SELECT 1")
-            return _extended_con
+            cur = _extended_con.cursor()
+            cur.execute("SELECT 1")
+            return cur
         except Exception:
             print("[!] conexión DuckDB invalidada por error fatal; se reconstruye", file=sys.stderr)
     with _extended_con_lock:
         # Doble chequeo: otro hilo pudo reconstruirla mientras esperábamos.
         if _extended_con is not None:
             try:
-                _extended_con.execute("SELECT 1")
-                return _extended_con
+                cur = _extended_con.cursor()
+                cur.execute("SELECT 1")
+                return cur
             except Exception:
                 _extended_con = None
         con = _construir_extended_con()
         _extended_con = con
-        return con
+        return con.cursor()
 
 
 def _construir_extended_con():
@@ -12383,6 +12392,13 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
     con = _init_extended_con()
     if con is None:
         return {"error": "extendido no inicializado"}
+    # Cursor por petición: `con` se comparte entre hilos y DuckDB guarda el
+    # resultado de la última sentencia EN la conexión, así que un
+    # `con.execute(...).fetchall()` puede devolver las filas de otra petición
+    # (visto: filas de `PRAGMA table_info` — de ahí una columna 'cid' y el
+    # error "'int' object has no attribute 'strip'" al desalinearse las
+    # columnas). Un cursor propio aísla el resultado.
+    con = con.cursor()
 
     aliases = ENTITY_TO_BASES[entidad]
     # Para telcel+imss las bases tienen esquemas distintos. Las bases nuevas
@@ -12421,8 +12437,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {alias}.{table_name} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias == "b_emp":
                 # Tabla main.empleadores — sin curp/rfc, solo rfc patron + nombre
                 # Lo omitimos aquí: requiere nombre + razón social.
@@ -12442,8 +12459,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {alias}.{table_name} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias == "b_telcel":
                 # b_telcel.main.telcel — schema variable según la versión.
                 qualified = f"{alias}.{table_name}"
@@ -12451,8 +12469,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias in ("b_telcel_1", "b_telcel_mx", "b_telcel_2"):
                 # Master telcel: schema main.personas (47 cols) o telcel_46m_proc.
                 # Las vistas api.*_lineas_full ya normalizan; usamos _adaptativo
@@ -12470,8 +12489,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias in ("b_bancoppel", "b_amex", "b_bancomer", "b_clavijero",
                           "b_docentes", "b_covid23", "b_hospital_ang"):
                 # Master varias: schema main.personas, vista api.<name>_full
@@ -12490,8 +12510,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias.startswith("b_santander_") or alias.startswith("b_hsbc_") \
                     or alias == "b_citibanamex" or alias == "b_banorte":
                 # Master bancarias: vista api.<name>_full
@@ -12513,8 +12534,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             elif alias in ("b_infonavit", "b_control_vehicular", "b_visa"):
                 # 2026-12-24: bundle nuevo. Las vistas api.*_persona ya exponen
                 # rfc/curp/telefono/celular normalizados, así que el WHERE
@@ -12530,8 +12552,9 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {qualified} {where} LIMIT {limit}"
-                rows = con.execute(sql, params).fetchall()
-                cols = [d[0] for d in con.execute(sql, params).description] if rows else []
+                _cur = con.execute(sql, params)
+                rows = _cur.fetchall()
+                cols = [d[0] for d in _cur.description] if rows else []
             else:
                 continue
             # Convertir rows a dicts y etiquetar con la base
