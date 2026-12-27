@@ -12685,7 +12685,11 @@ def _build_where_adaptativo(con, qualified_name: str, curp: str, rfc: str,
         params.extend([rfc, rfc10])
     # CURP
     if curp and ("curp" in cols or "curp_clean" in cols):
-        curp_col = "curp" if "curp" in cols else "curp_clean"
+        # 2026-12-26: se prefiere la columna NORMALIZADA. Es la que llevan los
+        # índices ART de estas bases y, además, la comparación contra la cruda
+        # puede fallar por mayúsculas/espacios. Verificado contra la cruda con 20
+        # claves por base en imss_asegurados y imss_segmentacion: mismo resultado.
+        curp_col = "curp_clean" if "curp_clean" in cols else "curp"
         # Solo si es CURP completa (18 chars); si no, no buscar (muchas bases
         # tienen CURP truncada o vacía).
         if len(curp) == 18:
@@ -12699,13 +12703,27 @@ def _build_where_adaptativo(con, qualified_name: str, curp: str, rfc: str,
     # ("6643861456   ") y chars raros, así que normalizamos ambos lados con
     # REGEXP_REPLACE. Antes se usaba `telefono = ?` que fallaba si el input
     # venía limpio sin padding.
+    # 2026-12-26: si la tabla trae columna normalizada (`telefono_clean`), se
+    # consulta ESA con igualdad directa — es la que tiene índice ART. Envolver la
+    # columna en REGEXP_REPLACE anula el índice: medido en telcel_v3 (44.6M), 2.25s
+    # contra 0.17s, y el endpoint tardaba 26s. Verificado con 20 claves por base en
+    # telcel_v2/v3/v4: idéntico resultado. La ruta con REGEXP_REPLACE se conserva
+    # para las bases que no traen la columna normalizada.
     if telefono:
-        tel_candidates = [c for c in ("telefono", "tel1", "celular", "tc") if c in cols]
-        if tel_candidates:
-            conds = " OR ".join(f"REGEXP_REPLACE(TRIM({c}), '[^0-9]', '', 'g') = ?" for c in tel_candidates)
+        tel_digits = re.sub(r"\D", "", telefono) or telefono.strip()
+        clean_candidates = [c for c in ("telefono_clean", "tel_clean", "celular_clean")
+                            if c in cols]
+        if clean_candidates:
+            conds = " OR ".join(f"{c} = ?" for c in clean_candidates)
             clauses.append(f"({conds})")
-            for _ in tel_candidates:
-                params.append(telefono)
+            params.extend([tel_digits] * len(clean_candidates))
+        else:
+            tel_candidates = [c for c in ("telefono", "tel1", "celular", "tc") if c in cols]
+            if tel_candidates:
+                conds = " OR ".join(f"REGEXP_REPLACE(TRIM({c}), '[^0-9]', '', 'g') = ?" for c in tel_candidates)
+                clauses.append(f"({conds})")
+                for _ in tel_candidates:
+                    params.append(tel_digits)
     if not clauses:
         return None, None
     return "WHERE " + " OR ".join(clauses), params
