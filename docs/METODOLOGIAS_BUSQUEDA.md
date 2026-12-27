@@ -212,9 +212,9 @@ conteo verificado, nunca por nombre de archivo.
 ### 4.7 Bases que sí están cubiertas
 
 `geo.db` y `sepomex.db` ya se usan (`/api/sepomex/cp/<cp>`,
-`/api/sepomex/search`, `/api/v1/geo/parse`). `bases/Tecamac/` son copias de
-bases ya montadas y `bases/zip-drive/` es respaldo comprimido: ninguno es
-fuente nueva.
+`/api/sepomex/search`, `/api/v1/geo/parse`). `bases/Tecamac/` eran copias
+verificadas de bases ya montadas (md5 idéntico) y se borraron el 2026-12-26;
+`bases/zip-drive/` es respaldo comprimido: ninguno es fuente nueva.
 
 ---
 

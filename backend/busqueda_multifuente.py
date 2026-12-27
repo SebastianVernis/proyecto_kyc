@@ -16,7 +16,7 @@ Por qué existen (sesiones 2026-10-08, casos 5540553398 y 5613772366):
    (sección/manzana/consecutivo/folio/credencial). Sirve para el caso
    "no empadronado" del padrón fusionado que sí aparece en 2018.
 
-2. ``covid23_master.duckdb`` — expone DOS tablas de 19 609 795 filas:
+2. ``covid_v1.duckdb`` — expone DOS tablas de 19 609 795 filas:
    ``covid_clinico`` (130 columnas: CURP, domicilio, teléfono, DIAGPROB,
    FECINGRE, unidad) y ``personas`` (48 columnas que NO son COVID: es un
    volcado TELEFÓNICO con RFC/CURP/teléfono). El runtime attachea el archivo
@@ -25,7 +25,7 @@ Por qué existen (sesiones 2026-10-08, casos 5540553398 y 5613772366):
 
 3. Telefonía adicional — cruce por teléfono en una sola pasada, normalizando
    a dígitos (las columnas traen padding de espacios y a veces LADA).
-   ``telcel_master_v2`` (44.6M) es el mismo corpus que ``telcel_v3``: se
+   ``telcel_v3`` (44.6M) es el mismo corpus que el antiguo ``telcel_master_v2``: se
    incluye solo con ``incluir_46m=1`` porque su primer escaneo en frío tarda
    ~20 s y no conviene por defecto en un endpoint HTTP.
 
@@ -46,7 +46,10 @@ import duckdb
 BASES_DIR = Path(__file__).resolve().parent.parent / "bases"
 
 INE2018_DB = BASES_DIR / "ine_2018.duckdb"
-COVID_DB = BASES_DIR / "covid23_master.duckdb"
+# 2026-12-26: covid23_master.duckdb era copia byte a byte de covid_v1.duckdb
+# (md5 7416066048 B idénticos). Se conserva covid_v1.duckdb —el que attachea
+# EXTENDED_DBS— y el duplicado se borró.
+COVID_DB = BASES_DIR / "covid_v1.duckdb"
 
 # Columnas de identidad electoral, iguales en las 34 tablas de ine_2018.
 INE2018_COLS = ("cve", "edad", "nombre", "paterno", "materno", "fecnac", "sexo",
@@ -54,13 +57,18 @@ INE2018_COLS = ("cve", "edad", "nombre", "paterno", "materno", "fecnac", "sexo",
                  "mza", "consec", "cred", "folio", "nac", "curp")
 
 # Telefonía con CURP/RFC. Se evita el twin *_v1 y el 46M por defecto.
+# 2026-12-26: los *_master eran duplicados reales de los archivos que ya usa el
+# runtime (misma huella sobre telefono||cuenta, y el superviviente conserva
+# todas sus columnas). Se borraron y aquí se apunta al superviviente:
+#   telcel_mexico_master -> telcel_v4 | telcel1_master -> telcel_v2
+#   covid23_master       -> covid_v1 | telcel_master_v2 -> telcel_v3
 TELEFONIA = [
     ("telcel.duckdb", "telcel"),
-    ("telcel_mexico_master.duckdb", "personas"),
-    ("telcel1_master.duckdb", "personas"),
-    ("covid23_master.duckdb", "personas"),
+    ("telcel_v4.duckdb", "personas"),
+    ("telcel_v2.duckdb", "personas"),
+    ("covid_v1.duckdb", "personas"),
 ]
-TELEFONIA_46M = [("telcel_master_v2.duckdb", "telcel_46m_proc")]
+TELEFONIA_46M = [("telcel_v3.duckdb", "telcel_46m_proc")]
 
 STMT_TIMEOUT = "90s"
 _ine_tablas: Optional[list] = None
@@ -278,7 +286,7 @@ def buscar_covid(curp: str = "", nombre: str = "", paterno: str = "",
                       "diagnostico": diagnostico},
             "candidates": cands, "count": len(cands),
             "segundos": round(time.time() - t0, 2),
-            "nota": "covid23_master.duckdb::covid_clinico — 19.6M registros con "
+            "nota": "covid_v1.duckdb::covid_clinico — 19.6M registros con "
                     "CURP, domicilio, teléfono y diagnóstico. La tabla personas "
                     "del mismo archivo es un volcado telefónico, no clínico."}
 
@@ -371,7 +379,7 @@ def buscar_telefonia(telefono: str = "", rfc: str = "", curp: str = "",
             "bases": [a for a, _ in fuentes],
             "errores": errores[:10],
             "segundos": round(time.time() - t0, 2),
-            "nota": "telcel_master_v2 (44.6M) solo con incluir_46m=1: mismo "
+            "nota": "telcel_v3 (44.6M) solo con incluir_46m=1: mismo "
                     "corpus que telcel_v3 y ~20s en el primer escaneo."}
 
 

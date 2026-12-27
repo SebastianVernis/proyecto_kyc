@@ -74,14 +74,14 @@ EXCLUIR_FIJAS = {
 
 # Twins de contenido verificados (mismo n de filas y mismas tablas, 2026-10-08).
 # Se reportan igual, pero el resumen lo advierte para no leer el conteo doble.
+# 2026-12-26: los twins que eran copia REAL y redundante se borraron (telcel1_master,
+# telcel_master_v2, telcel_mexico_master, covid23_master) — el runtime ya usaba el
+# otro lado. Los pares `X` / `X_v1` siguen aquí porque `X_v1` es un SYMLINK a `X`:
+# son el mismo archivo y no se toca ninguno de los dos.
 TWINS_CONOCIDOS = [
     ("att_v1.duckdb", "att.duckdb"),
     ("repuve_v1.duckdb", "repuve.duckdb"),
     ("empleadores_v1.duckdb", "empleadores.duckdb"),
-    ("telcel_v2.duckdb", "telcel1_master.duckdb"),
-    ("telcel_v3.duckdb", "telcel_master_v2.duckdb"),
-    ("telcel_v4.duckdb", "telcel_mexico_master.duckdb"),
-    ("covid_v1.duckdb", "covid23_master.duckdb"),
     ("banorte_v1.duckdb", "banorte_master.duckdb"),
     ("hsbc_v1.duckdb", "hsbc_master.duckdb"),
     ("citibanamex_v1.duckdb", "citibanamex_master.duckdb"),
