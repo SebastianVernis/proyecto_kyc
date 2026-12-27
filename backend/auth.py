@@ -611,8 +611,22 @@ def delete_user(username: str) -> dict:
     return {"deleted": username}
 
 
-def ensure_default_admin() -> dict:
-    return set_user_password("admin", "admin123")
+def ensure_default_admin() -> Optional[dict]:
+    """Crea el admin de fábrica SÓLO si no existe o si quedó sin contraseña.
+
+    Antes esto era `set_user_password("admin", "admin123")` sin condición, y
+    `auth.py` lo corre al importarse (y `servir.py` al arrancar): cada reinicio
+    del backend reescribía la contraseña del admin a la de fábrica, así que
+    cualquier rotación se perdía en silencio. La contraseña inicial sale de
+    `KYC_ADMIN_PW` si está en el entorno.
+    """
+    with _db() as conn:
+        row = conn.execute(
+            "SELECT id, password_hash FROM users WHERE username='admin'"
+        ).fetchone()
+    if row and (row["password_hash"] or "").strip():
+        return None
+    return set_user_password("admin", os.environ.get("KYC_ADMIN_PW", "admin123"))
 
 
 def _now() -> float:
