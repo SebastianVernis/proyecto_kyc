@@ -12432,8 +12432,12 @@ def _search_entity_bases(entidad: str, *, curp: str = "", rfc: str = "", telefon
                 continue
             # Algunas bases no usan main.personas. Por alias:
             if alias == "b_att":
-                # Tabla main.att con rfc, curp, telefono
-                where, params = _build_where_att(curp_clean, rfc_clean, rfc10, telefono_clean)
+                # Tabla main.att: tiene rfc, tel1 y celular, pero NO curp (su
+                # nombre va en nombres/pat/may). Antes se agregaba `curp = ?` sin
+                # mirar: la consulta moría con Binder Error y la entidad att
+                # devolvía error para cualquier sujeto.
+                where, params = _build_where_att(con, f"{alias}.{table_name}",
+                                                 curp_clean, rfc_clean, rfc10, telefono_clean)
                 if where is None:
                     continue
                 sql = f"SELECT * FROM {alias}.{table_name} {where} LIMIT {limit}"
@@ -12632,18 +12636,25 @@ def _build_where_bancaria(curp: str, rfc: str, rfc10: str, telefono: str):
     return "WHERE " + " OR ".join(clauses), params
 
 
-def _build_where_att(curp: str, rfc: str, rfc10: str, telefono: str):
-    """b_att.main.att: tiene rfc, curp, tel1, celular. Búsqueda por RFC + telefono."""
+def _build_where_att(con, qualified_name: str, curp: str, rfc: str, rfc10: str, telefono: str):
+    """b_att.main.att: rfc, tel1, celular (NO tiene curp).
+
+    Las cláusulas se agregan sólo si la columna existe: la tabla no tiene curp y
+    agregarla igual mataba la consulta entera con Binder Error.
+    """
+    cols = _get_columns(con, qualified_name)
     clauses = []
     params = []
-    if rfc10:
-        # b_att tiene rfc_limpio o rfc original
-        clauses.append("(rfc = ? OR rfc LIKE ? || '%')")
+    if rfc10 and ("rfc" in cols or "rfc_clean" in cols):
+        rfc_col = "rfc_clean" if "rfc_clean" in cols else "rfc"
+        clauses.append(f"({rfc_col} = ? OR {rfc_col} LIKE ? || '%')")
         params.extend([rfc, rfc10])
     if telefono:
-        clauses.append("(tel1 = ? OR celular = ?)")
-        params.extend([telefono, telefono])
-    if curp:
+        tel_cols = [c for c in ("tel1", "celular") if c in cols]
+        if tel_cols:
+            clauses.append("(" + " OR ".join(f"{c} = ?" for c in tel_cols) + ")")
+            params.extend([telefono] * len(tel_cols))
+    if curp and "curp" in cols:
         clauses.append("curp = ?")
         params.append(curp)
     if not clauses:
@@ -12711,7 +12722,11 @@ def _build_where_adaptativo(con, qualified_name: str, curp: str, rfc: str,
     # para las bases que no traen la columna normalizada.
     if telefono:
         tel_digits = re.sub(r"\D", "", telefono) or telefono.strip()
-        clean_candidates = [c for c in ("telefono_clean", "tel_clean", "celular_clean")
+        # El OR viejo cubría `telefono` Y `tc` (el campo de 16 dígitos que casi
+        # siempre viene en ceros, pero que en alguna fila trae el teléfono real:
+        # 1 en telcel_v4). Por eso `tc_clean` va en la lista: sin él se perdía esa
+        # fila al consultar solo la columna normalizada.
+        clean_candidates = [c for c in ("telefono_clean", "tel_clean", "celular_clean", "tc_clean")
                             if c in cols]
         if clean_candidates:
             conds = " OR ".join(f"{c} = ?" for c in clean_candidates)
